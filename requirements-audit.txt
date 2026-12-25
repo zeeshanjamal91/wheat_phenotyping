@@ -1,0 +1,12 @@
+anyio==4.16.0
+certifi==2026.11.20
+duckdb==2.0.1
+h11==0.16.0
+httpcore==1.0.9
+httpx==0.29.0
+idna==3.22
+pillow==13.0.0
+polars==2.2.0
+polars-runtime-32==2.2.0
+pyarrow==27.0.0
+typing-extensions==4.16.0

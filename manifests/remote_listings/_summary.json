@@ -1,0 +1,906 @@
+{
+  "run_at_utc": "2026-12-25T03:37:57.965617+00:00",
+  "hf_fip1": {
+    "status": "ok",
+    "cardData": {
+      "license": "cc-by-4.0",
+      "size_categories": [
+        "1K<n<10K"
+      ],
+      "dataset_info": {
+        "features": [
+          {
+            "name": "plot_uid",
+            "dtype": "string"
+          },
+          {
+            "name": "yearsite_uid",
+            "dtype": "string"
+          },
+          {
+            "name": "crop_type",
+            "dtype": "string"
+          },
+          {
+            "name": "experiment_number",
+            "dtype": "uint8"
+          },
+          {
+            "name": "plot_number",
+            "dtype": "int16"
+          },
+          {
+            "name": "range",
+            "dtype": "uint8"
+          },
+          {
+            "name": "row",
+            "dtype": "uint8"
+          },
+          {
+            "name": "lot",
+            "dtype": "uint8"
+          },
+          {
+            "name": "latitude",
+            "dtype": "float64"
+          },
+          {
+            "name": "longitude",
+            "dtype": "float64"
+          },
+          {
+            "name": "spatial_check",
+            "dtype": "int32"
+          },
+          {
+            "name": "sowing_date",
+            "dtype": "date32"
+          },
+          {
+            "name": "harvest_date",
+            "dtype": "date32"
+          },
+          {
+            "name": "harvest_year",
+            "dtype": "uint16"
+          },
+          {
+            "name": "images",
+            "sequence": "string"
+          },
+          {
+            "name": "image_dates",
+            "sequence": "date32"
+          },
+          {
+            "name": "image_times",
+            "sequence": "time32[s]"
+          },
+          {
+            "name": "alignment_plot_soil_polygons",
+            "sequence": {
+              "sequence": {
+                "sequence": "float16"
+              }
+            }
+          },
+          {
+            "name": "alignment_num_steps",
+            "sequence": "uint8"
+          },
+          {
+            "name": "alignment_dates",
+            "sequence": "date32"
+          },
+          {
+            "name": "alignment_times",
+            "sequence": "time32[s]"
+          },
+          {
+            "name": "alignment_initial_date",
+            "dtype": "date32"
+          },
+          {
+            "name": "alignment_inner_plot_transform",
+            "sequence": {
+              "sequence": "float16"
+            }
+          },
+          {
+            "name": "inner_plot_images",
+            "sequence": "string"
+          },
+          {
+            "name": "image_inner_plot_transforms",
+            "sequence": {
+              "sequence": {
+                "sequence": "float16"
+              }
+            }
+          },
+          {
+            "name": "genotype_id",
+            "dtype": "string"
+          },
+          {
+            "name": "marker_biallelic_codes",
+            "sequence": "uint8"
+          },
+          {
+            "name": "marker_metadata_strings",
+            "sequence": "string"
+          },
+          {
+            "name": "canopy_cover_values",
+            "sequence": "float16"
+          },
+          {
+            "name": "canopy_cover_dates",
+            "sequence": "date32"
+          },
+          {
+            "name": "canopy_cover_trait_id",
+            "dtype": "uint8"
+          },
+          {
+            "name": "canopy_cover_trait_name",
+            "dtype": "string"
+          },
+          {
+            "name": "canopy_cover_method_id",
+            "dtype": "uint16"
+          },
+          {
+            "name": "canopy_cover_method_name",
+            "dtype": "string"
+          },
+          {
+            "name": "canopy_cover_si_unit",
+            "dtype": "string"
+          },
+          {
+            "name": "canopy_cover_responsible",
+            "dtype": "string"
+          },
+          {
+            "name": "height_values",
+            "sequence": "float16"
+          },
+          {
+            "name": "height_dates",
+            "sequence": "date32"
+          },
+          {
+            "name": "height_trait_id",
+            "dtype": "uint8"
+          },
+          {
+            "name": "height_trait_name",
+            "dtype": "string"
+          },
+          {
+            "name": "height_method_id",
+            "dtype": "uint16"
+          },
+          {
+            "name": "height_method_name",
+            "dtype": "string"
+          },
+          {
+            "name": "height_si_unit",
+            "dtype": "string"
+          },
+          {
+            "name": "height_responsible",
+            "dtype": "string"
+          },
+          {
+            "name": "spike_count_values",
+            "sequence": "float16"
+          },
+          {
+            "name": "spike_count_dates",
+            "sequence": "date32"
+          },
+          {
+            "name": "spike_count_trait_id",
+            "dtype": "uint8"
+          },
+          {
+            "name": "spike_count_trait_name",
+            "dtype": "string"
+          },
+          {
+            "name": "spike_count_method_id",
+            "dtype": "uint16"
+          },
+          {
+            "name": "spike_count_method_name",
+            "dtype": "string"
+          },
+          {
+            "name": "spike_count_si_unit",
+            "dtype": "string"
+          },
+          {
+            "name": "spike_count_responsible",
+            "dtype": "string"
+          },
+          {
+            "name": "senescence_values",
+            "sequence": "float16"
+          },
+          {
+            "name": "senescence_dates",
+            "sequence": "date32"
+          },
+          {
+            "name": "senescence_trait_id",
+            "dtype": "uint8"
+          },
+          {
+            "name": "senescence_trait_name",
+            "dtype": "string"
+          },
+          {
+            "name": "senescence_method_id",
+            "dtype": "uint16"
+          },
+          {
+            "name": "senescence_method_name",
+            "dtype": "string"
+          },
+          {
+            "name": "senescence_si_unit",
+            "dtype": "string"
+          },
+          {
+            "name": "senescence_responsible",
+            "dtype": "string"
+          },
+          {
+            "name": "heading_value",
+            "dtype": "float16"
+          },
+          {
+            "name": "heading_date",
+            "dtype": "date32"
+          },
+          {
+            "name": "heading_blue",
+            "dtype": "float16"
+          },
+          {
+            "name": "heading_heritability",
+            "dtype": "float16"
+          },
+          {
+            "name": "heading_trait_id",
+            "dtype": "uint8"
+          },
+          {
+            "name": "heading_trait_name",
+            "dtype": "string"
+          },
+          {
+            "name": "heading_method_id",
+            "dtype": "uint16"
+          },
+          {
+            "name": "heading_method_name",
+            "dtype": "string"
+          },
+          {
+            "name": "heading_si_unit",
+            "dtype": "string"
+          },
+          {
+            "name": "heading_responsible",
+            "dtype": "string"
+          },
+          {
+            "name": "height_final_value",
+            "dtype": "float16"
+          },
+          {
+            "name": "height_final_date",
+            "dtype": "date32"
+          },
+          {
+            "name": "height_final_blue",
+            "dtype": "float16"
+          },
+          {
+            "name": "height_final_heritability",
+            "dtype": "float16"
+          },
+          {
+            "name": "height_final_trait_id",
+            "dtype": "uint8"
+          },
+          {
+            "name": "height_final_trait_name",
+            "dtype": "string"
+          },
+          {
+            "name": "height_final_method_id",
+            "dtype": "uint16"
+          },
+          {
+            "name": "height_final_method_name",
+            "dtype": "string"
+          },
+          {
+            "name": "height_final_si_unit",
+            "dtype": "string"
+          },
+          {
+            "name": "height_final_responsible",
+            "dtype": "string"
+          },
+          {
+            "name": "yield_value",
+            "dtype": "float16"
+          },
+          {
+            "name": "yield_date",
+            "dtype": "date32"
+          },
+          {
+            "name": "yield_blue",
+            "dtype": "float16"
+          },
+          {
+            "name": "yield_heritability",
+            "dtype": "float16"
+          },
+          {
+            "name": "yield_trait_id",
+            "dtype": "uint8"
+          },
+          {
+            "name": "yield_trait_name",
+            "dtype": "string"
+          },
+          {
+            "name": "yield_method_id",
+            "dtype": "uint16"
+          },
+          {
+            "name": "yield_method_name",
+            "dtype": "string"
+          },
+          {
+            "name": "yield_si_unit",
+            "dtype": "string"
+          },
+          {
+            "name": "yield_responsible",
+            "dtype": "string"
+          },
+          {
+            "name": "yield_adjusted_value",
+            "dtype": "float16"
+          },
+          {
+            "name": "yield_adjusted_date",
+            "dtype": "date32"
+          },
+          {
+            "name": "yield_adjusted_blue",
+            "dtype": "float16"
+          },
+          {
+            "name": "yield_adjusted_heritability",
+            "dtype": "float16"
+          },
+          {
+            "name": "yield_adjusted_trait_id",
+            "dtype": "uint8"
+          },
+          {
+            "name": "yield_adjusted_trait_name",
+            "dtype": "string"
+          },
+          {
+            "name": "yield_adjusted_method_id",
+            "dtype": "uint16"
+          },
+          {
+            "name": "yield_adjusted_method_name",
+            "dtype": "string"
+          },
+          {
+            "name": "yield_adjusted_si_unit",
+            "dtype": "string"
+          },
+          {
+            "name": "yield_adjusted_responsible",
+            "dtype": "string"
+          },
+          {
+            "name": "protein_value",
+            "dtype": "float16"
+          },
+          {
+            "name": "protein_date",
+            "dtype": "date32"
+          },
+          {
+            "name": "protein_blue",
+            "dtype": "float16"
+          },
+          {
+            "name": "protein_heritability",
+            "dtype": "float16"
+          },
+          {
+            "name": "protein_trait_id",
+            "dtype": "uint8"
+          },
+          {
+            "name": "protein_trait_name",
+            "dtype": "string"
+          },
+          {
+            "name": "protein_method_id",
+            "dtype": "uint16"
+          },
+          {
+            "name": "protein_method_name",
+            "dtype": "string"
+          },
+          {
+            "name": "protein_si_unit",
+            "dtype": "string"
+          },
+          {
+            "name": "protein_responsible",
+            "dtype": "string"
+          },
+          {
+            "name": "temperature_air_10cm_values",
+            "sequence": "float16"
+          },
+          {
+            "name": "temperature_air_10cm_dates",
+            "sequence": "date32"
+          },
+          {
+            "name": "temperature_air_10cm_times",
+            "sequence": "time32[s]"
+          },
+          {
+            "name": "temperature_air_200cm_values",
+            "sequence": "float16"
+          },
+          {
+            "name": "temperature_air_200cm_dates",
+            "sequence": "date32"
+          },
+          {
+            "name": "temperature_air_200cm_times",
+            "sequence": "time32[s]"
+          },
+          {
+            "name": "temperature_soil_5cm_values",
+            "sequence": "float16"
+          },
+          {
+            "name": "temperature_soil_5cm_dates",
+            "sequence": "date32"
+          },
+          {
+            "name": "temperature_soil_5cm_times",
+            "sequence": "time32[s]"
+          },
+          {
+            "name": "humidity_air_10cm_values",
+            "sequence": "float16"
+          },
+          {
+            "name": "humidity_air_10cm_dates",
+            "sequence": "date32"
+          },
+          {
+            "name": "humidity_air_10cm_times",
+            "sequence": "time32[s]"
+          },
+          {
+            "name": "humidity_air_200cm_values",
+            "sequence": "float16"
+          },
+          {
+            "name": "humidity_air_200cm_dates",
+            "sequence": "date32"
+          },
+          {
+            "name": "humidity_air_200cm_times",
+            "sequence": "time32[s]"
+          },
+          {
+            "name": "precipitation_200cm_values",
+            "sequence": "float16"
+          },
+          {
+            "name": "precipitation_200cm_dates",
+            "sequence": "date32"
+          },
+          {
+            "name": "precipitation_200cm_times",
+            "sequence": "time32[s]"
+          },
+          {
+            "name": "irradiance_solar_200cm_values",
+            "sequence": "float16"
+          },
+          {
+            "name": "irradiance_solar_200cm_dates",
+            "sequence": "date32"
+          },
+          {
+            "name": "irradiance_solar_200cm_times",
+            "sequence": "time32[s]"
+          }
+        ],
+        "splits": [
+          {
+            "name": "train",
+            "num_bytes": 3196739955,
+            "num_examples": 2930
+          },
+          {
+            "name": "validation",
+            "num_bytes": 673590123,
+            "num_examples": 380
+          },
+          {
+            "name": "test_plot",
+            "num_bytes": 443129462,
+            "num_examples": 250
+          },
+          {
+            "name": "test_genotype",
+            "num_bytes": 436342825,
+            "num_examples": 246
+          },
+          {
+            "name": "test_environment",
+            "num_bytes": 161988920,
+            "num_examples": 190
+          },
+          {
+            "name": "test_genotype_environment",
+            "num_bytes": 109816426,
+            "num_examples": 62
+          }
+        ],
+        "download_size": 1375668510,
+        "dataset_size": 5021607711
+      },
+      "configs": [
+        {
+          "config_name": "default",
+          "data_files": [
+            {
+              "split": "train",
+              "path": "data/train-*"
+            },
+            {
+              "split": "validation",
+              "path": "data/validation-*"
+            },
+            {
+              "split": "test_plot",
+              "path": "data/test_plot-*"
+            },
+            {
+              "split": "test_genotype",
+              "path": "data/test_genotype-*"
+            },
+            {
+              "split": "test_environment",
+              "path": "data/test_environment-*"
+            },
+            {
+              "split": "test_genotype_environment",
+              "path": "data/test_genotype_environment-*"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "phenotyping",
+        "wheat",
+        "plant",
+        "regression",
+        "trait",
+        "pheno"
+      ],
+      "task_categories": [
+        "time-series-forecasting",
+        "feature-extraction",
+        "tabular-regression"
+      ]
+    },
+    "lastModified": "2025-10-01T08:38:58.000Z",
+    "sha": "11cdd84bc0ba8d5c6641ea7b53550b1658527e1c",
+    "tags": [
+      "task_categories:time-series-forecasting",
+      "task_categories:feature-extraction",
+      "task_categories:tabular-regression",
+      "license:cc-by-4.0",
+      "size_categories:1K<n<10K",
+      "format:parquet",
+      "modality:image",
+      "modality:tabular",
+      "modality:text",
+      "library:datasets",
+      "library:dask",
+      "library:polars",
+      "library:mlcroissant",
+      "doi:10.57967/hf/3191",
+      "region:us",
+      "phenotyping",
+      "wheat",
+      "plant",
+      "regression",
+      "trait",
+      "pheno"
+    ],
+    "sibling_count": 100000,
+    "tree_files": 151171,
+    "tree_total_bytes": 169868113475,
+    "tree_pages": 156,
+    "readme_bytes": 16496
+  },
+  "eth_datacite": {
+    "status": "ok",
+    "title": [
+      {
+        "lang": "en-US",
+        "title": "FIP 1.0 data"
+      }
+    ],
+    "publicationYear": 2024,
+    "version": null,
+    "rightsList": [
+      {
+        "rights": "Creative Commons Zero v1.0 Universal",
+        "rightsUri": "https://creativecommons.org/publicdomain/zero/1.0/legalcode",
+        "schemeUri": "https://spdx.org/licenses/",
+        "rightsIdentifier": "cc0-1.0",
+        "rightsIdentifierScheme": "SPDX"
+      },
+      {
+        "rights": "CC0 1.0 Universal"
+      }
+    ],
+    "url": "https://www.research-collection.ethz.ch/handle/20.500.11850/697773",
+    "sizes": [],
+    "formats": [
+      "CR2",
+      "text/csv",
+      "image/png",
+      "application/geo+json",
+      "text/plain"
+    ]
+  },
+  "eth_dspace": {
+    "status": "ok",
+    "name": "FIP 1.0 data",
+    "dc_rights": null,
+    "dc_rights_uri": [
+      {
+        "value": "http://creativecommons.org/publicdomain/zero/1.0/",
+        "language": null,
+        "authority": null,
+        "confidence": -1,
+        "place": 0
+      }
+    ],
+    "dc_date_issued": [
+      {
+        "value": "2024-10-18",
+        "language": null,
+        "authority": null,
+        "confidence": -1,
+        "place": 0
+      }
+    ],
+    "dc_identifier_doi": [
+      {
+        "value": "https://doi.org/10.3929/ethz-b-000697773",
+        "language": null,
+        "authority": null,
+        "confidence": -1,
+        "place": 0
+      }
+    ],
+    "dc_relation": null,
+    "bitstream_count": 4,
+    "original_total_bytes": 610
+  },
+  "fip_paper": {
+    "status": "ok",
+    "title": [
+      "The FIP 1.0 Data Set: Highly resolved annotated image time series of 4,000 wheat plots grown in 6 years"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2025,
+              6,
+              11
+            ]
+          ],
+          "date-time": "2025-06-11T00:00:00Z",
+          "timestamp": 1749600000000
+        },
+        "content-version": "vor",
+        "delay-in-days": 161,
+        "URL": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    ],
+    "URL": "https://doi.org/10.1093/gigascience/giaf051",
+    "pmcid": "PMC12153353",
+    "license_epmc": "cc by",
+    "fulltext_xml_bytes": 218393
+  },
+  "gwhd_paper": {
+    "status": "ok",
+    "title": [
+      "Global Wheat Head Detection 2021: An Improved Dataset for Benchmarking Wheat Head Detection Methods"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2021,
+              1,
+              1
+            ]
+          ],
+          "date-time": "2021-01-01T00:00:00Z",
+          "timestamp": 1609459200000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2021,
+              1,
+              1
+            ]
+          ],
+          "date-time": "2021-01-01T00:00:00Z",
+          "timestamp": 1609459200000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://www.elsevier.com/legal/tdmrep-license"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2021,
+              9,
+              22
+            ]
+          ],
+          "date-time": "2021-09-22T00:00:00Z",
+          "timestamp": 1632268800000
+        },
+        "content-version": "vor",
+        "delay-in-days": 264,
+        "URL": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    ],
+    "URL": "https://doi.org/10.34133/2021/9846158"
+  },
+  "gitlab_fip1": {
+    "status": "error",
+    "error": "JSONDecodeError('Expecting value: line 1 column 1 (char 0)')"
+  },
+  "gwhd_zenodo": {
+    "status": "ok",
+    "title": "Global Wheat Head Dataset 2021",
+    "version": "1.0",
+    "doi": "10.5281/zenodo.5092309",
+    "license": {
+      "id": "cc-by-4.0"
+    },
+    "access_right": "open",
+    "files": [
+      {
+        "key": "gwhd_2021.zip",
+        "size": 10215190132,
+        "checksum": "md5:22b4b542c9ae7e056d7fcdeae9ecaed5",
+        "self": "https://zenodo.org/api/records/5092309/files/gwhd_2021.zip/content"
+      }
+    ]
+  },
+  "soilgrids_docs": {
+    "soilgrids_index.html": {
+      "status": "ok",
+      "bytes": 35038,
+      "final_url": "https://docs.isric.org/globaldata/soilgrids/"
+    },
+    "soilgrids_faq_04.html": {
+      "status": "ok",
+      "bytes": 37243,
+      "final_url": "https://docs.isric.org/globaldata/soilgrids/SoilGrids_faqs_04.html"
+    },
+    "soilgrids_wcs.html": {
+      "status": "ok",
+      "bytes": 33763,
+      "final_url": "https://docs.isric.org/globaldata/soilgrids/wcs.html"
+    },
+    "soilgrids_webdav.html": {
+      "status": "ok",
+      "bytes": 30335,
+      "final_url": "https://docs.isric.org/globaldata/soilgrids/WebDav.html"
+    }
+  },
+  "yolo_licenses": {
+    "ultralytics": {
+      "status": "ok",
+      "url": "https://raw.githubusercontent.com/ultralytics/ultralytics/main/LICENSE",
+      "bytes": 34523,
+      "header_preview": "GNU AFFERO GENERAL PUBLIC LICENSE | Version 3, 19 November 2007 | Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/> | Everyone is permitted to copy and distribute verbatim copies"
+    },
+    "yolox": {
+      "status": "ok",
+      "url": "https://raw.githubusercontent.com/Megvii-BaseDetection/YOLOX/main/LICENSE",
+      "bytes": 11371,
+      "header_preview": "Apache License | Version 2.0, January 2004 | http://www.apache.org/licenses/ | TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION"
+    },
+    "rtdetr": {
+      "status": "ok",
+      "url": "https://raw.githubusercontent.com/lyuwenyu/RT-DETR/main/LICENSE",
+      "bytes": 11357,
+      "header_preview": "Apache License | Version 2.0, January 2004 | http://www.apache.org/licenses/ | TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION"
+    },
+    "yolov9": {
+      "status": "ok",
+      "url": "https://raw.githubusercontent.com/WongKinYiu/yolov9/main/LICENSE.md",
+      "bytes": 35149,
+      "header_preview": "GNU GENERAL PUBLIC LICENSE | Version 3, 29 June 2007 | Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/> | Everyone is permitted to copy and distribute verbatim copies"
+    },
+    "transformers": {
+      "status": "ok",
+      "url": "https://raw.githubusercontent.com/huggingface/transformers/main/LICENSE",
+      "bytes": 11418,
+      "header_preview": "Copyright 2018- The Hugging Face team. All rights reserved. | Apache License | Version 2.0, January 2004 | http://www.apache.org/licenses/"
+    },
+    "torchvision": {
+      "status": "ok",
+      "url": "https://raw.githubusercontent.com/pytorch/vision/main/LICENSE",
+      "bytes": 1517,
+      "header_preview": "BSD 3-Clause License | Copyright (c) Soumith Chintala 2016, | All rights reserved."
+    }
+  }
+}

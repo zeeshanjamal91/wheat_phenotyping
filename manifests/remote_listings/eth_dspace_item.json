@@ -1,0 +1,574 @@
+{
+  "meta": {
+    "url": "https://www.research-collection.ethz.ch/server/api/core/items/2c0eef10-3eed-41e2-ab6e-63bfec8af01c",
+    "final_url": "https://www.research-collection.ethz.ch/server/api/core/items/2c0eef10-3eed-41e2-ab6e-63bfec8af01c",
+    "status_code": 200,
+    "fetched_at_utc": "2026-12-25T03:39:35.874042+00:00"
+  },
+  "data": {
+    "id": "2c0eef10-3eed-41e2-ab6e-63bfec8af01c",
+    "uuid": "2c0eef10-3eed-41e2-ab6e-63bfec8af01c",
+    "name": "FIP 1.0 data",
+    "handle": "20.500.11850/697773",
+    "metadata": {
+      "dc.contributor.author": [
+        {
+          "value": "Boss, Mike",
+          "language": null,
+          "authority": null,
+          "confidence": -1,
+          "place": 0
+        },
+        {
+          "value": "Roth, Lukas",
+          "language": null,
+          "authority": "virtual::382335",
+          "confidence": -1,
+          "place": 1
+        },
+        {
+          "value": "Kirchgessner, Norbert",
+          "language": null,
+          "authority": "virtual::382336",
+          "confidence": -1,
+          "place": 2
+        }
+      ],
+      "dc.contributor.contactPerson": [
+        {
+          "value": "Kirchgessner, Norbert",
+          "language": null,
+          "authority": null,
+          "confidence": -1,
+          "place": 0
+        }
+      ],
+      "dc.contributor.researchGroup": [
+        {
+          "value": "Walter, Achim",
+          "language": null,
+          "authority": null,
+          "confidence": -1,
+          "place": 0
+        }
+      ],
+      "dc.date.accessioned": [
+        {
+          "value": "2025-12-15T06:47:23Z",
+          "language": null,
+          "authority": null,
+          "confidence": -1,
+          "place": 0
+        }
+      ],
+      "dc.date.available": [
+        {
+          "value": "2024-10-03T11:48:03Z",
+          "language": null,
+          "authority": null,
+          "confidence": -1,
+          "place": 0
+        },
+        {
+          "value": "2024-10-03T13:22:49Z",
+          "language": null,
+          "authority": null,
+          "confidence": -1,
+          "place": 1
+        },
+        {
+          "value": "2024-10-18T10:48:27Z",
+          "language": null,
+          "authority": null,
+          "confidence": -1,
+          "place": 2
+        },
+        {
+          "value": "2024-10-18T10:49:19Z",
+          "language": null,
+          "authority": null,
+          "confidence": -1,
+          "place": 3
+        },
+        {
+          "value": "2024-10-18T14:27:40Z",
+          "language": null,
+          "authority": null,
+          "confidence": -1,
+          "place": 4
+        },
+        {
+          "value": "2024-10-21T05:13:19Z",
+          "language": null,
+          "authority": null,
+          "confidence": -1,
+          "place": 5
+        },
+        {
+          "value": "2024-10-31T14:08:36Z",
+          "language": null,
+          "authority": null,
+          "confidence": -1,
+          "place": 6
+        },
+        {
+          "value": "2024-10-31T14:29:35Z",
+          "language": null,
+          "authority": null,
+          "confidence": -1,
+          "place": 7
+        },
+        {
+          "value": "2024-10-31T16:07:30Z",
+          "language": null,
+          "authority": null,
+          "confidence": -1,
+          "place": 8
+        },
+        {
+          "value": "2024-11-04T15:32:49Z",
+          "language": null,
+          "authority": null,
+          "confidence": -1,
+          "place": 9
+        },
+        {
+          "value": "2025-12-15T06:47:23Z",
+          "language": null,
+          "authority": null,
+          "confidence": -1,
+          "place": 10
+        }
+      ],
+      "dc.date.issued": [
+        {
+          "value": "2024-10-18",
+          "language": null,
+          "authority": null,
+          "confidence": -1,
+          "place": 0
+        }
+      ],
+      "dc.description.abstract": [
+        {
+          "value": "Background: Understanding genotype-environment interactions of plants is crucial for crop improvement, yet limited by the scarcity of quality phenotyping data. This data note presents the Field Phenotyping Platform 1.0 dataset, a comprehensive resource for winter wheat research that combines imaging, trait, environmental, and genetic data.\r\nFindings: We provide time series data for more than 4,000 wheat plots, including aligned high-resolution image sequences totaling more than 148,000 images across six years. Measurement data for eight key wheat traits is included, namely canopy cover values, plant heights, wheat head counts, senescence ratings, heading date, final plant height, grain yield, and protein content. Genetic marker information and environmental data complement the time series. Data quality is demonstrated through heritability analyses and genomic prediction models, achieving accuracies aligned with previous research.\r\nConclusions: This extensive dataset offers opportunities for advancing crop modeling and phenotyping techniques, enabling researchers to develop novel approaches for understanding genotype-environment interactions, analyzing growth dynamics, and predicting crop performance. By making this resource publicly available, we aim to accelerate research in climate-adaptive agriculture and foster collaboration between plant science and computer vision communities.",
+          "language": "en_US",
+          "authority": null,
+          "confidence": -1,
+          "place": 0
+        }
+      ],
+      "dc.format": [
+        {
+          "value": "CR2",
+          "language": "en_US",
+          "authority": null,
+          "confidence": -1,
+          "place": 0
+        },
+        {
+          "value": "text/csv",
+          "language": "en_US",
+          "authority": null,
+          "confidence": -1,
+          "place": 1
+        },
+        {
+          "value": "image/png",
+          "language": "en_US",
+          "authority": null,
+          "confidence": -1,
+          "place": 2
+        },
+        {
+          "value": "application/geo+json",
+          "language": "en_US",
+          "authority": null,
+          "confidence": -1,
+          "place": 3
+        },
+        {
+          "value": "text/plain",
+          "language": "en_US",
+          "authority": null,
+          "confidence": -1,
+          "place": 4
+        }
+      ],
+      "dc.identifier.doi": [
+        {
+          "value": "https://doi.org/10.3929/ethz-b-000697773",
+          "language": null,
+          "authority": null,
+          "confidence": -1,
+          "place": 0
+        }
+      ],
+      "dc.identifier.uri": [
+        {
+          "value": "http://hdl.handle.net/20.500.11850/697773",
+          "language": null,
+          "authority": null,
+          "confidence": -1,
+          "place": 0
+        }
+      ],
+      "dc.language.iso": [
+        {
+          "value": "en",
+          "language": "en_US",
+          "authority": null,
+          "confidence": -1,
+          "place": 0
+        }
+      ],
+      "dc.publisher": [
+        {
+          "value": "ETH Zurich",
+          "language": "en_US",
+          "authority": null,
+          "confidence": 600,
+          "place": 0
+        }
+      ],
+      "dc.rights.license": [
+        {
+          "value": "CC0 1.0 Universal",
+          "language": null,
+          "authority": null,
+          "confidence": -1,
+          "place": 0
+        }
+      ],
+      "dc.rights.uri": [
+        {
+          "value": "http://creativecommons.org/publicdomain/zero/1.0/",
+          "language": null,
+          "authority": null,
+          "confidence": -1,
+          "place": 0
+        }
+      ],
+      "dc.subject": [
+        {
+          "value": "Winter wheat; High-throughput phenotyping; Field phenotyping platform; Yield; Protein content; Image time series; Deep learning data set",
+          "language": "en_US",
+          "authority": null,
+          "confidence": 600,
+          "place": 0
+        }
+      ],
+      "dc.title": [
+        {
+          "value": "FIP 1.0 data",
+          "language": "en_US",
+          "authority": null,
+          "confidence": -1,
+          "place": 0
+        }
+      ],
+      "dc.type": [
+        {
+          "value": "Data Collection",
+          "language": null,
+          "authority": null,
+          "confidence": -1,
+          "place": 0
+        }
+      ],
+      "dspace.entity.type": [
+        {
+          "value": "ResearchData",
+          "language": null,
+          "authority": null,
+          "confidence": -1,
+          "place": 0
+        }
+      ],
+      "ethz.availability": [
+        {
+          "value": "Open access",
+          "language": "en_US",
+          "authority": null,
+          "confidence": -1,
+          "place": 0
+        }
+      ],
+      "ethz.code.ddc": [
+        {
+          "value": "DDC - DDC::0 - Computer science, information & general works::004 - Data processing, computer science",
+          "language": "en_US",
+          "authority": null,
+          "confidence": -1,
+          "place": 0
+        }
+      ],
+      "ethz.date.collected": [
+        {
+          "value": "2016-2022",
+          "language": "en_US",
+          "authority": null,
+          "confidence": -1,
+          "place": 0
+        }
+      ],
+      "ethz.date.deposited": [
+        {
+          "value": "2024-10-03T11:48:04Z",
+          "language": null,
+          "authority": null,
+          "confidence": -1,
+          "place": 0
+        }
+      ],
+      "ethz.date.retentionend": [
+        {
+          "value": "10 years",
+          "language": "en_US",
+          "authority": null,
+          "confidence": -1,
+          "place": 0
+        }
+      ],
+      "ethz.date.retentionendDate": [
+        {
+          "value": "2034-10-03T13:22:50Z",
+          "language": null,
+          "authority": null,
+          "confidence": -1,
+          "place": 0
+        }
+      ],
+      "ethz.edit.status": [
+        {
+          "value": "QS6",
+          "language": "en_US",
+          "authority": null,
+          "confidence": -1,
+          "place": 0
+        }
+      ],
+      "ethz.eth": [
+        {
+          "value": "yes",
+          "language": "en_US",
+          "authority": null,
+          "confidence": -1,
+          "place": 0
+        }
+      ],
+      "ethz.grant": [
+        {
+          "value": "PhenoCOOL: Wheat and soybean phenotyping under cold conditions using growth as a dynamic trait",
+          "language": null,
+          "authority": "1efd2f20fc4c68811a4335e17d0f2d62810bd86b",
+          "confidence": 600,
+          "place": 0
+        },
+        {
+          "value": "PHENOFLOW: A multifaceted workflow of high-throughput field phenotyping for improved prediction of wheat performance in future climate scenarios based on assessment of dynamic changes of phenology",
+          "language": null,
+          "authority": "8e64328e1e43c4fa17731d03e7b634bfa46b80dd",
+          "confidence": 600,
+          "place": 1
+        }
+      ],
+      "ethz.leitzahl": [
+        {
+          "value": "ETH Zürich::00002 - ETH Zürich::00012 - Lehre und Forschung::00007 - Departemente::02350 - Dep. Umweltsystemwissenschaften / Dep. of Environmental Systems Science::02703 - Institut für Agrarwissenschaften / Institute of Agricultural Sciences::03894 - Walter, Achim / Walter, Achim",
+          "language": "en_US",
+          "authority": "03894",
+          "confidence": 600,
+          "place": 0
+        }
+      ],
+      "ethz.leitzahl.certified": [
+        {
+          "value": "ETH Zürich::00002 - ETH Zürich::00012 - Lehre und Forschung::00007 - Departemente::02350 - Dep. Umweltsystemwissenschaften / Dep. of Environmental Systems Science::02703 - Institut für Agrarwissenschaften / Institute of Agricultural Sciences::03894 - Walter, Achim / Walter, Achim",
+          "language": "en_US",
+          "authority": "03894",
+          "confidence": 600,
+          "place": 0
+        }
+      ],
+      "ethz.libdrive.url": [
+        {
+          "value": "https://libdrive.ethz.ch/index.php/s/74XopnjjYZzXGd7",
+          "language": "en_US",
+          "authority": null,
+          "confidence": -1,
+          "place": 0
+        }
+      ],
+      "ethz.publication.place": [
+        {
+          "value": "Zurich",
+          "language": "en_US",
+          "authority": null,
+          "confidence": 600,
+          "place": 0
+        }
+      ],
+      "ethz.relation.isSupplementTo": [
+        {
+          "value": "10.1101/2024.10.04.616624v1",
+          "language": null,
+          "authority": null,
+          "confidence": -1,
+          "place": 0
+        }
+      ],
+      "ethz.rosetta.exportRequired": [
+        {
+          "value": "true",
+          "language": null,
+          "authority": null,
+          "confidence": -1,
+          "place": 0
+        }
+      ],
+      "ethz.rosetta.installDate": [
+        {
+          "value": "2024-10-21T05:13:26Z",
+          "language": null,
+          "authority": null,
+          "confidence": -1,
+          "place": 0
+        }
+      ],
+      "ethz.rosetta.lastUpdated": [
+        {
+          "value": "2025-02-14T15:23:55Z",
+          "language": null,
+          "authority": null,
+          "confidence": -1,
+          "place": 0
+        }
+      ],
+      "ethz.rosetta.versionExported": [
+        {
+          "value": "true",
+          "language": null,
+          "authority": null,
+          "confidence": -1,
+          "place": 0
+        }
+      ],
+      "ethz.size": [
+        {
+          "value": "6.5 TB",
+          "language": "en_US",
+          "authority": null,
+          "confidence": -1,
+          "place": 0
+        }
+      ],
+      "ethz.source": [
+        {
+          "value": "FORM",
+          "language": null,
+          "authority": null,
+          "confidence": -1,
+          "place": 0
+        }
+      ],
+      "person.identifier.orcid": [
+        {
+          "value": "0000-0003-1435-9535",
+          "language": null,
+          "authority": "virtual::382335",
+          "confidence": -1,
+          "place": 1
+        },
+        {
+          "value": "0000-0001-8517-6555",
+          "language": null,
+          "authority": "virtual::382336",
+          "confidence": -1,
+          "place": 2
+        }
+      ],
+      "relation.isAuthorOfResearchData": [
+        {
+          "value": "fdc4ad02-3281-43a4-8cc0-507b940ddf2e",
+          "language": null,
+          "authority": "virtual::382335",
+          "confidence": -1,
+          "place": 1
+        },
+        {
+          "value": "aa632da5-6958-4e6b-aae6-9230cb1672bf",
+          "language": null,
+          "authority": "virtual::382336",
+          "confidence": -1,
+          "place": 2
+        }
+      ],
+      "relation.isAuthorOfResearchData.latestForDiscovery": [
+        {
+          "value": "fdc4ad02-3281-43a4-8cc0-507b940ddf2e",
+          "language": null,
+          "authority": "virtual::382335",
+          "confidence": -1,
+          "place": -1
+        }
+      ]
+    },
+    "inArchive": true,
+    "discoverable": true,
+    "withdrawn": false,
+    "lastModified": "2025-12-15T07:17:51.775+00:00",
+    "entityType": "ResearchData",
+    "type": "item",
+    "_links": {
+      "accessStatus": {
+        "href": "https://www.research-collection.ethz.ch/server/api/core/items/2c0eef10-3eed-41e2-ab6e-63bfec8af01c/accessStatus"
+      },
+      "bundles": {
+        "href": "https://www.research-collection.ethz.ch/server/api/core/items/2c0eef10-3eed-41e2-ab6e-63bfec8af01c/bundles"
+      },
+      "identifiers": {
+        "href": "https://www.research-collection.ethz.ch/server/api/core/items/2c0eef10-3eed-41e2-ab6e-63bfec8af01c/identifiers"
+      },
+      "mappedCollections": {
+        "href": "https://www.research-collection.ethz.ch/server/api/core/items/2c0eef10-3eed-41e2-ab6e-63bfec8af01c/mappedCollections"
+      },
+      "owningCollection": {
+        "href": "https://www.research-collection.ethz.ch/server/api/core/items/2c0eef10-3eed-41e2-ab6e-63bfec8af01c/owningCollection"
+      },
+      "relationships": {
+        "href": "https://www.research-collection.ethz.ch/server/api/core/items/2c0eef10-3eed-41e2-ab6e-63bfec8af01c/relationships"
+      },
+      "version": {
+        "href": "https://www.research-collection.ethz.ch/server/api/core/items/2c0eef10-3eed-41e2-ab6e-63bfec8af01c/version"
+      },
+      "templateItemOf": {
+        "href": "https://www.research-collection.ethz.ch/server/api/core/items/2c0eef10-3eed-41e2-ab6e-63bfec8af01c/templateItemOf"
+      },
+      "thumbnail": {
+        "href": "https://www.research-collection.ethz.ch/server/api/core/items/2c0eef10-3eed-41e2-ab6e-63bfec8af01c/thumbnail"
+      },
+      "leitzahl": {
+        "href": "https://www.research-collection.ethz.ch/server/api/core/items/2c0eef10-3eed-41e2-ab6e-63bfec8af01c/leitzahl"
+      },
+      "entityLinkingCandidates": {
+        "href": "https://www.research-collection.ethz.ch/server/api/core/items/2c0eef10-3eed-41e2-ab6e-63bfec8af01c/entityLinkingCandidates"
+      },
+      "coins": {
+        "href": "https://www.research-collection.ethz.ch/server/api/core/items/2c0eef10-3eed-41e2-ab6e-63bfec8af01c/coins"
+      },
+      "citations": {
+        "href": "https://www.research-collection.ethz.ch/server/api/core/items/2c0eef10-3eed-41e2-ab6e-63bfec8af01c/citations"
+      },
+      "accessConditionsOptions": {
+        "href": "https://www.research-collection.ethz.ch/server/api/core/items/2c0eef10-3eed-41e2-ab6e-63bfec8af01c/accessConditionsOptions"
+      },
+      "accessConditions": {
+        "href": "https://www.research-collection.ethz.ch/server/api/core/items/2c0eef10-3eed-41e2-ab6e-63bfec8af01c/accessConditions"
+      },
+      "self": {
+        "href": "https://www.research-collection.ethz.ch/server/api/core/items/2c0eef10-3eed-41e2-ab6e-63bfec8af01c"
+      }
+    }
+  }
+}

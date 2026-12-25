@@ -1,0 +1,243 @@
+{
+  "meta": {
+    "url": "https://api.datacite.org/dois/10.3929/ethz-b-000697773",
+    "final_url": "https://api.datacite.org/dois/10.3929/ethz-b-000697773",
+    "status_code": 200,
+    "fetched_at_utc": "2026-12-25T03:39:34.880537+00:00"
+  },
+  "data": {
+    "data": {
+      "id": "10.3929/ethz-b-000697773",
+      "type": "dois",
+      "attributes": {
+        "doi": "10.3929/ethz-b-000697773",
+        "prefix": "10.3929",
+        "suffix": "ethz-b-000697773",
+        "identifiers": [
+          {
+            "identifier": "http://hdl.handle.net/20.500.11850/697773",
+            "identifierType": "uri"
+          }
+        ],
+        "alternateIdentifiers": [
+          {
+            "alternateIdentifierType": "uri",
+            "alternateIdentifier": "http://hdl.handle.net/20.500.11850/697773"
+          }
+        ],
+        "creators": [
+          {
+            "name": "Boss, Mike",
+            "nameType": "Personal",
+            "givenName": "Mike",
+            "familyName": "Boss",
+            "affiliation": [],
+            "nameIdentifiers": []
+          },
+          {
+            "name": "Roth, Lukas",
+            "nameType": "Personal",
+            "givenName": "Lukas",
+            "familyName": "Roth",
+            "affiliation": [],
+            "nameIdentifiers": []
+          },
+          {
+            "name": "Kirchgessner, Norbert",
+            "nameType": "Personal",
+            "givenName": "Norbert",
+            "familyName": "Kirchgessner",
+            "affiliation": [],
+            "nameIdentifiers": []
+          }
+        ],
+        "titles": [
+          {
+            "lang": "en-US",
+            "title": "FIP 1.0 data"
+          }
+        ],
+        "publisher": "ETH Zurich",
+        "container": {},
+        "publicationYear": 2024,
+        "subjects": [
+          {
+            "lang": "en-US",
+            "subject": "Winter wheat; High-throughput phenotyping; Field phenotyping platform; Yield; Protein content; Image time series; Deep learning data set"
+          }
+        ],
+        "contributors": [
+          {
+            "name": "ETH Zurich",
+            "affiliation": [],
+            "contributorType": "DataManager",
+            "nameIdentifiers": []
+          },
+          {
+            "name": "ETH Zurich",
+            "affiliation": [],
+            "contributorType": "HostingInstitution",
+            "nameIdentifiers": []
+          }
+        ],
+        "dates": [
+          {
+            "date": "2025-12-15",
+            "dateType": "Accepted"
+          },
+          {
+            "date": "2024-10-03",
+            "dateType": "Available"
+          },
+          {
+            "date": "2024-10-03",
+            "dateType": "Available"
+          },
+          {
+            "date": "2024-10-18",
+            "dateType": "Available"
+          },
+          {
+            "date": "2024-10-18",
+            "dateType": "Available"
+          },
+          {
+            "date": "2024-10-18",
+            "dateType": "Available"
+          },
+          {
+            "date": "2024-10-21",
+            "dateType": "Available"
+          },
+          {
+            "date": "2024-10-31",
+            "dateType": "Available"
+          },
+          {
+            "date": "2024-10-31",
+            "dateType": "Available"
+          },
+          {
+            "date": "2024-10-31",
+            "dateType": "Available"
+          },
+          {
+            "date": "2024-11-04",
+            "dateType": "Available"
+          },
+          {
+            "date": "2025-12-15",
+            "dateType": "Available"
+          },
+          {
+            "date": "2024-10-18",
+            "dateType": "Issued"
+          }
+        ],
+        "language": "en",
+        "types": {
+          "ris": "GEN",
+          "bibtex": "misc",
+          "citeproc": "article",
+          "schemaOrg": "CreativeWork",
+          "resourceType": "Data Collection",
+          "resourceTypeGeneral": "Other"
+        },
+        "relatedIdentifiers": [],
+        "relatedItems": [],
+        "sizes": [],
+        "formats": [
+          "CR2",
+          "text/csv",
+          "image/png",
+          "application/geo+json",
+          "text/plain"
+        ],
+        "version": null,
+        "rightsList": [
+          {
+            "rights": "Creative Commons Zero v1.0 Universal",
+            "rightsUri": "https://creativecommons.org/publicdomain/zero/1.0/legalcode",
+            "schemeUri": "https://spdx.org/licenses/",
+            "rightsIdentifier": "cc0-1.0",
+            "rightsIdentifierScheme": "SPDX"
+          },
+          {
+            "rights": "CC0 1.0 Universal"
+          }
+        ],
+        "descriptions": [
+          {
+            "lang": "en-US",
+            "description": "Background: Understanding genotype-environment interactions of plants is crucial for crop improvement, yet limited by the scarcity of quality phenotyping data. This data note presents the Field Phenotyping Platform 1.0 dataset, a comprehensive resource for winter wheat research that combines imaging, trait, environmental, and genetic data. Findings: We provide time series data for more than 4,000 wheat plots, including aligned high-resolution image sequences totaling more than 148,000 images across six years. Measurement data for eight key wheat traits is included, namely canopy cover values, plant heights, wheat head counts, senescence ratings, heading date, final plant height, grain yield, and protein content. Genetic marker information and environmental data complement the time series. Data quality is demonstrated through heritability analyses and genomic prediction models, achieving accuracies aligned with previous research. Conclusions: This extensive dataset offers opportunities for advancing crop modeling and phenotyping techniques, enabling researchers to develop novel approaches for understanding genotype-environment interactions, analyzing growth dynamics, and predicting crop performance. By making this resource publicly available, we aim to accelerate research in climate-adaptive agriculture and foster collaboration between plant science and computer vision communities.",
+            "descriptionType": "Abstract"
+          }
+        ],
+        "geoLocations": [],
+        "fundingReferences": [],
+        "xml": "PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHJlc291cmNlIHhtbG5zPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCIgeG1sbnM6ZHNwYWNlPSJodHRwOi8vd3d3LmRzcGFjZS5vcmcveG1sbnMvZHNwYWNlL2RpbSIgeG1sbnM6eHNpPSJodHRwOi8vd3d3LnczLm9yZy8yMDAxL1hNTFNjaGVtYS1pbnN0YW5jZSIgeHNpOnNjaGVtYUxvY2F0aW9uPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCBodHRwOi8vc2NoZW1hLmRhdGFjaXRlLm9yZy9tZXRhL2tlcm5lbC00L21ldGFkYXRhLnhzZCI+CiAgPGlkZW50aWZpZXIgaWRlbnRpZmllclR5cGU9IkRPSSI+MTAuMzkyOS9FVEhaLUItMDAwNjk3NzczPC9pZGVudGlmaWVyPgogIDxjcmVhdG9ycz4KICAgIDxjcmVhdG9yPgogICAgICA8Y3JlYXRvck5hbWU+Qm9zcywgTWlrZTwvY3JlYXRvck5hbWU+CiAgICA8L2NyZWF0b3I+CiAgICA8Y3JlYXRvcj4KICAgICAgPGNyZWF0b3JOYW1lPlJvdGgsIEx1a2FzPC9jcmVhdG9yTmFtZT4KICAgIDwvY3JlYXRvcj4KICAgIDxjcmVhdG9yPgogICAgICA8Y3JlYXRvck5hbWU+S2lyY2hnZXNzbmVyLCBOb3JiZXJ0PC9jcmVhdG9yTmFtZT4KICAgIDwvY3JlYXRvcj4KICA8L2NyZWF0b3JzPgogIDx0aXRsZXM+CiAgICA8dGl0bGUgeG1sOmxhbmc9ImVuLVVTIj5GSVAgMS4wIGRhdGE8L3RpdGxlPgogIDwvdGl0bGVzPgogIDxwdWJsaXNoZXI+RVRIIFp1cmljaDwvcHVibGlzaGVyPgogIDxwdWJsaWNhdGlvblllYXI+MjAyNDwvcHVibGljYXRpb25ZZWFyPgogIDxzdWJqZWN0cz4KICAgIDxzdWJqZWN0IHhtbDpsYW5nPSJlbi1VUyI+V2ludGVyIHdoZWF0OyBIaWdoLXRocm91Z2hwdXQgcGhlbm90eXBpbmc7IEZpZWxkIHBoZW5vdHlwaW5nIHBsYXRmb3JtOyBZaWVsZDsgUHJvdGVpbiBjb250ZW50OyBJbWFnZSB0aW1lIHNlcmllczsgRGVlcCBsZWFybmluZyBkYXRhIHNldDwvc3ViamVjdD4KICA8L3N1YmplY3RzPgogIDxjb250cmlidXRvcnM+CiAgICA8Y29udHJpYnV0b3IgY29udHJpYnV0b3JUeXBlPSJEYXRhTWFuYWdlciI+CiAgICAgIDxjb250cmlidXRvck5hbWU+RVRIIFp1cmljaDwvY29udHJpYnV0b3JOYW1lPgogICAgPC9jb250cmlidXRvcj4KICAgIDxjb250cmlidXRvciBjb250cmlidXRvclR5cGU9Ikhvc3RpbmdJbnN0aXR1dGlvbiI+CiAgICAgIDxjb250cmlidXRvck5hbWU+RVRIIFp1cmljaDwvY29udHJpYnV0b3JOYW1lPgogICAgPC9jb250cmlidXRvcj4KICA8L2NvbnRyaWJ1dG9ycz4KICA8ZGF0ZXM+CiAgICA8ZGF0ZSBkYXRlVHlwZT0iQWNjZXB0ZWQiPjIwMjUtMTItMTU8L2RhdGU+CiAgICA8ZGF0ZSBkYXRlVHlwZT0iQXZhaWxhYmxlIj4yMDI0LTEwLTAzPC9kYXRlPgogICAgPGRhdGUgZGF0ZVR5cGU9IkF2YWlsYWJsZSI+MjAyNC0xMC0wMzwvZGF0ZT4KICAgIDxkYXRlIGRhdGVUeXBlPSJBdmFpbGFibGUiPjIwMjQtMTAtMTg8L2RhdGU+CiAgICA8ZGF0ZSBkYXRlVHlwZT0iQXZhaWxhYmxlIj4yMDI0LTEwLTE4PC9kYXRlPgogICAgPGRhdGUgZGF0ZVR5cGU9IkF2YWlsYWJsZSI+MjAyNC0xMC0xODwvZGF0ZT4KICAgIDxkYXRlIGRhdGVUeXBlPSJBdmFpbGFibGUiPjIwMjQtMTAtMjE8L2RhdGU+CiAgICA8ZGF0ZSBkYXRlVHlwZT0iQXZhaWxhYmxlIj4yMDI0LTEwLTMxPC9kYXRlPgogICAgPGRhdGUgZGF0ZVR5cGU9IkF2YWlsYWJsZSI+MjAyNC0xMC0zMTwvZGF0ZT4KICAgIDxkYXRlIGRhdGVUeXBlPSJBdmFpbGFibGUiPjIwMjQtMTAtMzE8L2RhdGU+CiAgICA8ZGF0ZSBkYXRlVHlwZT0iQXZhaWxhYmxlIj4yMDI0LTExLTA0PC9kYXRlPgogICAgPGRhdGUgZGF0ZVR5cGU9IkF2YWlsYWJsZSI+MjAyNS0xMi0xNTwvZGF0ZT4KICAgIDxkYXRlIGRhdGVUeXBlPSJJc3N1ZWQiPjIwMjQtMTAtMTg8L2RhdGU+CiAgPC9kYXRlcz4KICA8bGFuZ3VhZ2U+ZW48L2xhbmd1YWdlPgogIDxyZXNvdXJjZVR5cGUgcmVzb3VyY2VUeXBlR2VuZXJhbD0iT3RoZXIiPkRhdGEgQ29sbGVjdGlvbjwvcmVzb3VyY2VUeXBlPgogIDxhbHRlcm5hdGVJZGVudGlmaWVycz4KICAgIDxhbHRlcm5hdGVJZGVudGlmaWVyIGFsdGVybmF0ZUlkZW50aWZpZXJUeXBlPSJ1cmkiPmh0dHA6Ly9oZGwuaGFuZGxlLm5ldC8yMC41MDAuMTE4NTAvNjk3NzczPC9hbHRlcm5hdGVJZGVudGlmaWVyPgogIDwvYWx0ZXJuYXRlSWRlbnRpZmllcnM+CiAgPGZvcm1hdHM+CiAgICA8Zm9ybWF0PkNSMjwvZm9ybWF0PgogICAgPGZvcm1hdD50ZXh0L2NzdjwvZm9ybWF0PgogICAgPGZvcm1hdD5pbWFnZS9wbmc8L2Zvcm1hdD4KICAgIDxmb3JtYXQ+YXBwbGljYXRpb24vZ2VvK2pzb248L2Zvcm1hdD4KICAgIDxmb3JtYXQ+dGV4dC9wbGFpbjwvZm9ybWF0PgogIDwvZm9ybWF0cz4KICA8cmlnaHRzTGlzdD4KICAgIDxyaWdodHM+aHR0cDovL2NyZWF0aXZlY29tbW9ucy5vcmcvcHVibGljZG9tYWluL3plcm8vMS4wLzwvcmlnaHRzPgogICAgPHJpZ2h0cz5DQzAgMS4wIFVuaXZlcnNhbDwvcmlnaHRzPgogIDwvcmlnaHRzTGlzdD4KICA8ZGVzY3JpcHRpb25zPgogICAgPGRlc2NyaXB0aW9uIHhtbDpsYW5nPSJlbi1VUyIgZGVzY3JpcHRpb25UeXBlPSJBYnN0cmFjdCI+QmFja2dyb3VuZDogVW5kZXJzdGFuZGluZyBnZW5vdHlwZS1lbnZpcm9ubWVudCBpbnRlcmFjdGlvbnMgb2YgcGxhbnRzIGlzIGNydWNpYWwgZm9yIGNyb3AgaW1wcm92ZW1lbnQsIHlldCBsaW1pdGVkIGJ5IHRoZSBzY2FyY2l0eSBvZiBxdWFsaXR5IHBoZW5vdHlwaW5nIGRhdGEuIFRoaXMgZGF0YSBub3RlIHByZXNlbnRzIHRoZSBGaWVsZCBQaGVub3R5cGluZyBQbGF0Zm9ybSAxLjAgZGF0YXNldCwgYSBjb21wcmVoZW5zaXZlIHJlc291cmNlIGZvciB3aW50ZXIgd2hlYXQgcmVzZWFyY2ggdGhhdCBjb21iaW5lcyBpbWFnaW5nLCB0cmFpdCwgZW52aXJvbm1lbnRhbCwgYW5kIGdlbmV0aWMgZGF0YS4gRmluZGluZ3M6IFdlIHByb3ZpZGUgdGltZSBzZXJpZXMgZGF0YSBmb3IgbW9yZSB0aGFuIDQsMDAwIHdoZWF0IHBsb3RzLCBpbmNsdWRpbmcgYWxpZ25lZCBoaWdoLXJlc29sdXRpb24gaW1hZ2Ugc2VxdWVuY2VzIHRvdGFsaW5nIG1vcmUgdGhhbiAxNDgsMDAwIGltYWdlcyBhY3Jvc3Mgc2l4IHllYXJzLiBNZWFzdXJlbWVudCBkYXRhIGZvciBlaWdodCBrZXkgd2hlYXQgdHJhaXRzIGlzIGluY2x1ZGVkLCBuYW1lbHkgY2Fub3B5IGNvdmVyIHZhbHVlcywgcGxhbnQgaGVpZ2h0cywgd2hlYXQgaGVhZCBjb3VudHMsIHNlbmVzY2VuY2UgcmF0aW5ncywgaGVhZGluZyBkYXRlLCBmaW5hbCBwbGFudCBoZWlnaHQsIGdyYWluIHlpZWxkLCBhbmQgcHJvdGVpbiBjb250ZW50LiBHZW5ldGljIG1hcmtlciBpbmZvcm1hdGlvbiBhbmQgZW52aXJvbm1lbnRhbCBkYXRhIGNvbXBsZW1lbnQgdGhlIHRpbWUgc2VyaWVzLiBEYXRhIHF1YWxpdHkgaXMgZGVtb25zdHJhdGVkIHRocm91Z2ggaGVyaXRhYmlsaXR5IGFuYWx5c2VzIGFuZCBnZW5vbWljIHByZWRpY3Rpb24gbW9kZWxzLCBhY2hpZXZpbmcgYWNjdXJhY2llcyBhbGlnbmVkIHdpdGggcHJldmlvdXMgcmVzZWFyY2guIENvbmNsdXNpb25zOiBUaGlzIGV4dGVuc2l2ZSBkYXRhc2V0IG9mZmVycyBvcHBvcnR1bml0aWVzIGZvciBhZHZhbmNpbmcgY3JvcCBtb2RlbGluZyBhbmQgcGhlbm90eXBpbmcgdGVjaG5pcXVlcywgZW5hYmxpbmcgcmVzZWFyY2hlcnMgdG8gZGV2ZWxvcCBub3ZlbCBhcHByb2FjaGVzIGZvciB1bmRlcnN0YW5kaW5nIGdlbm90eXBlLWVudmlyb25tZW50IGludGVyYWN0aW9ucywgYW5hbHl6aW5nIGdyb3d0aCBkeW5hbWljcywgYW5kIHByZWRpY3RpbmcgY3JvcCBwZXJmb3JtYW5jZS4gQnkgbWFraW5nIHRoaXMgcmVzb3VyY2UgcHVibGljbHkgYXZhaWxhYmxlLCB3ZSBhaW0gdG8gYWNjZWxlcmF0ZSByZXNlYXJjaCBpbiBjbGltYXRlLWFkYXB0aXZlIGFncmljdWx0dXJlIGFuZCBmb3N0ZXIgY29sbGFib3JhdGlvbiBiZXR3ZWVuIHBsYW50IHNjaWVuY2UgYW5kIGNvbXB1dGVyIHZpc2lvbiBjb21tdW5pdGllcy48L2Rlc2NyaXB0aW9uPgogIDwvZGVzY3JpcHRpb25zPgo8L3Jlc291cmNlPg==",
+        "url": "https://www.research-collection.ethz.ch/handle/20.500.11850/697773",
+        "contentUrl": null,
+        "metadataVersion": 1,
+        "schemaVersion": "http://datacite.org/schema/kernel-4",
+        "source": "mds",
+        "isActive": true,
+        "state": "findable",
+        "reason": null,
+        "viewCount": 0,
+        "viewsOverTime": [],
+        "downloadCount": 0,
+        "downloadsOverTime": [],
+        "referenceCount": 0,
+        "citationCount": 0,
+        "citationsOverTime": [],
+        "partCount": 0,
+        "partOfCount": 0,
+        "versionCount": 0,
+        "versionOfCount": 0,
+        "created": "2024-10-22T03:02:45.000Z",
+        "registered": "2024-10-22T03:02:46.000Z",
+        "published": "2024",
+        "updated": "2025-12-15T08:17:19.000Z"
+      },
+      "relationships": {
+        "client": {
+          "data": {
+            "id": "ethz.e-coll",
+            "type": "clients"
+          }
+        },
+        "provider": {
+          "data": {
+            "id": "stdp",
+            "type": "providers"
+          }
+        },
+        "media": {
+          "data": {
+            "id": "10.3929/ethz-b-000697773",
+            "type": "media"
+          }
+        },
+        "references": {
+          "data": []
+        },
+        "citations": {
+          "data": []
+        },
+        "parts": {
+          "data": []
+        },
+        "partOf": {
+          "data": []
+        },
+        "versions": {
+          "data": []
+        },
+        "versionOf": {
+          "data": []
+        }
+      }
+    }
+  }
+}

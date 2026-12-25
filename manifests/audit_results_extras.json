@@ -1,0 +1,307 @@
+{
+  "coordinates_epsg3395_to_wgs84": {
+    "raw_latitude_easting_m_range": [
+      966418.362,
+      966611.039
+    ],
+    "raw_longitude_northing_m_range": [
+      5984347.345,
+      5984552.803
+    ],
+    "field_span_m": [
+      192.68,
+      205.46
+    ],
+    "wgs84_lat_range": [
+      47.450018,
+      47.45127
+    ],
+    "wgs84_lon_range": [
+      8.681484,
+      8.683215
+    ],
+    "wgs84_centroid": [
+      47.450644,
+      8.682349
+    ],
+    "paper_claimed_centroid": [
+      47.449,
+      8.682
+    ]
+  },
+  "inner_plot_images_verification": {
+    "unique_parquet_refs": 151150,
+    "total_parquet_refs": 153022,
+    "hf_tree_png_count": 151150,
+    "matched_after_url_strip": 151150,
+    "in_parquet_not_tree": 0,
+    "in_tree_not_parquet": 0,
+    "duplicate_paths": 1843,
+    "extra_duplicate_refs": 1872,
+    "same_plot_dups": 1843,
+    "cross_plot_dups": 0,
+    "duplicate_paths_by_yearsite": {
+      "FPWW022": 161,
+      "FPWW024": 19,
+      "FPWW028": 35,
+      "FPWW032": 1229,
+      "FPWW033": 399
+    },
+    "duplicate_extra_refs_by_yearsite": {
+      "FPWW022": 161,
+      "FPWW024": 34,
+      "FPWW028": 49,
+      "FPWW032": 1229,
+      "FPWW033": 399
+    }
+  },
+  "date_array_alignment_audit": {
+    "plots_len_inner_ne_image_dates": 1773,
+    "plots_len_inner_ne_image_dates_pct": 43.69,
+    "plots_len_inner_ne_alignment_dates": 0,
+    "naive_zip_inner_image_dates_errors": 21966,
+    "alignment_dates_vs_filename_errors": 0
+  },
+  "yield_ratio_by_yearsite": [
+    {
+      "harvest_year": 2016,
+      "yearsite_uid": "FPWW012",
+      "n": 710,
+      "ratio_min": 0.66067,
+      "ratio_med": 0.66115,
+      "ratio_max": 0.66162,
+      "raw_med": 10.188,
+      "adj_med": 6.736
+    },
+    {
+      "harvest_year": 2017,
+      "yearsite_uid": "FPWW018",
+      "n": 754,
+      "ratio_min": 0.66073,
+      "ratio_med": 0.66116,
+      "ratio_max": 0.66164,
+      "raw_med": 11.863,
+      "adj_med": 7.844
+    },
+    {
+      "harvest_year": 2018,
+      "yearsite_uid": "FPWW022",
+      "n": 756,
+      "ratio_min": 0.66067,
+      "ratio_med": 0.66116,
+      "ratio_max": 0.66162,
+      "raw_med": 12.328,
+      "adj_med": 8.148
+    },
+    {
+      "harvest_year": 2019,
+      "yearsite_uid": "FPWW024",
+      "n": 140,
+      "ratio_min": 1.0,
+      "ratio_med": 1.0,
+      "ratio_max": 1.0,
+      "raw_med": 8.84,
+      "adj_med": 8.84
+    },
+    {
+      "harvest_year": 2019,
+      "yearsite_uid": "FPWW028",
+      "n": 108,
+      "ratio_min": 0.66077,
+      "ratio_med": 0.66118,
+      "ratio_max": 0.66159,
+      "raw_med": 13.0,
+      "adj_med": 8.594
+    },
+    {
+      "harvest_year": 2021,
+      "yearsite_uid": "FPWW032",
+      "n": 661,
+      "ratio_min": 0.66065,
+      "ratio_med": 0.66112,
+      "ratio_max": 0.66162,
+      "raw_med": 8.688,
+      "adj_med": 5.746
+    },
+    {
+      "harvest_year": 2022,
+      "yearsite_uid": "FPWW033",
+      "n": 744,
+      "ratio_min": 0.66065,
+      "ratio_med": 0.66116,
+      "ratio_max": 0.66164,
+      "raw_med": 10.23,
+      "adj_med": 6.764
+    }
+  ],
+  "missingness_by_yearsite": [
+    {
+      "harvest_year": 2016,
+      "yearsite_uid": "FPWW012",
+      "plots": 710,
+      "checks": 42,
+      "orig_img_refs": 26237,
+      "inner_img_refs": 25566,
+      "canopy": 710,
+      "height": 710,
+      "spike": 710,
+      "senescence": 703,
+      "heading": 710,
+      "height_final": 710,
+      "yield": 710,
+      "protein": 685,
+      "distinct_weather_vecs": 1
+    },
+    {
+      "harvest_year": 2017,
+      "yearsite_uid": "FPWW018",
+      "plots": 756,
+      "checks": 54,
+      "orig_img_refs": 19717,
+      "inner_img_refs": 14534,
+      "canopy": 756,
+      "height": 756,
+      "spike": 756,
+      "senescence": 756,
+      "heading": 377,
+      "height_final": 756,
+      "yield": 754,
+      "protein": 0,
+      "distinct_weather_vecs": 1
+    },
+    {
+      "harvest_year": 2018,
+      "yearsite_uid": "FPWW022",
+      "plots": 756,
+      "checks": 54,
+      "orig_img_refs": 21642,
+      "inner_img_refs": 21266,
+      "canopy": 756,
+      "height": 756,
+      "spike": 755,
+      "senescence": 756,
+      "heading": 369,
+      "height_final": 756,
+      "yield": 756,
+      "protein": 674,
+      "distinct_weather_vecs": 1
+    },
+    {
+      "harvest_year": 2019,
+      "yearsite_uid": "FPWW024",
+      "plots": 144,
+      "checks": 12,
+      "orig_img_refs": 4270,
+      "inner_img_refs": 3484,
+      "canopy": 144,
+      "height": 144,
+      "spike": 124,
+      "senescence": 0,
+      "heading": 71,
+      "height_final": 144,
+      "yield": 140,
+      "protein": 36,
+      "distinct_weather_vecs": 1
+    },
+    {
+      "harvest_year": 2019,
+      "yearsite_uid": "FPWW028",
+      "plots": 108,
+      "checks": 8,
+      "orig_img_refs": 3181,
+      "inner_img_refs": 2961,
+      "canopy": 108,
+      "height": 108,
+      "spike": 104,
+      "senescence": 0,
+      "heading": 106,
+      "height_final": 108,
+      "yield": 108,
+      "protein": 108,
+      "distinct_weather_vecs": 1
+    },
+    {
+      "harvest_year": 2021,
+      "yearsite_uid": "FPWW032",
+      "plots": 792,
+      "checks": 77,
+      "orig_img_refs": 48451,
+      "inner_img_refs": 48285,
+      "canopy": 792,
+      "height": 792,
+      "spike": 792,
+      "senescence": 0,
+      "heading": 453,
+      "height_final": 792,
+      "yield": 661,
+      "protein": 781,
+      "distinct_weather_vecs": 1
+    },
+    {
+      "harvest_year": 2022,
+      "yearsite_uid": "FPWW033",
+      "plots": 792,
+      "checks": 58,
+      "orig_img_refs": 37274,
+      "inner_img_refs": 36926,
+      "canopy": 792,
+      "height": 792,
+      "spike": 792,
+      "senescence": 0,
+      "heading": 719,
+      "height_final": 792,
+      "yield": 744,
+      "protein": 792,
+      "distinct_weather_vecs": 1
+    }
+  ],
+  "distinct_weather_vectors_total": 6,
+  "checks_by_split": [
+    {
+      "split": "test_environment",
+      "spatial_check": 0,
+      "len": 170
+    },
+    {
+      "split": "test_environment",
+      "spatial_check": 1,
+      "len": 20
+    },
+    {
+      "split": "test_genotype",
+      "spatial_check": 0,
+      "len": 246
+    },
+    {
+      "split": "test_genotype_environment",
+      "spatial_check": 0,
+      "len": 62
+    },
+    {
+      "split": "test_plot",
+      "spatial_check": 0,
+      "len": 250
+    },
+    {
+      "split": "train",
+      "spatial_check": 0,
+      "len": 2645
+    },
+    {
+      "split": "train",
+      "spatial_check": 1,
+      "len": 285
+    },
+    {
+      "split": "validation",
+      "spatial_check": 0,
+      "len": 380
+    }
+  ],
+  "miappe_obsUnitId_join": {
+    "miappe_rows": 4058,
+    "miappe_unique_obsUnitId": 4058,
+    "parquet_unique_plot_uid": 4058,
+    "overlap": 4058
+  }
+}

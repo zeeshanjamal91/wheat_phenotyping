@@ -1,0 +1,3296 @@
+{
+  "schema_columns": [
+    {
+      "name": "plot_uid",
+      "arrow_type": "string",
+      "nullable": true
+    },
+    {
+      "name": "yearsite_uid",
+      "arrow_type": "string",
+      "nullable": true
+    },
+    {
+      "name": "crop_type",
+      "arrow_type": "string",
+      "nullable": true
+    },
+    {
+      "name": "experiment_number",
+      "arrow_type": "uint8",
+      "nullable": true
+    },
+    {
+      "name": "plot_number",
+      "arrow_type": "int16",
+      "nullable": true
+    },
+    {
+      "name": "range",
+      "arrow_type": "uint8",
+      "nullable": true
+    },
+    {
+      "name": "row",
+      "arrow_type": "uint8",
+      "nullable": true
+    },
+    {
+      "name": "lot",
+      "arrow_type": "uint8",
+      "nullable": true
+    },
+    {
+      "name": "latitude",
+      "arrow_type": "double",
+      "nullable": true
+    },
+    {
+      "name": "longitude",
+      "arrow_type": "double",
+      "nullable": true
+    },
+    {
+      "name": "spatial_check",
+      "arrow_type": "int32",
+      "nullable": true
+    },
+    {
+      "name": "sowing_date",
+      "arrow_type": "date32[day]",
+      "nullable": true
+    },
+    {
+      "name": "harvest_date",
+      "arrow_type": "date32[day]",
+      "nullable": true
+    },
+    {
+      "name": "harvest_year",
+      "arrow_type": "uint16",
+      "nullable": true
+    },
+    {
+      "name": "images",
+      "arrow_type": "list<element: string>",
+      "nullable": true
+    },
+    {
+      "name": "image_dates",
+      "arrow_type": "list<element: date32[day]>",
+      "nullable": true
+    },
+    {
+      "name": "image_times",
+      "arrow_type": "list<element: time32[ms]>",
+      "nullable": true
+    },
+    {
+      "name": "alignment_plot_soil_polygons",
+      "arrow_type": "list<element: list<element: list<element: halffloat>>>",
+      "nullable": true
+    },
+    {
+      "name": "alignment_num_steps",
+      "arrow_type": "list<element: uint8>",
+      "nullable": true
+    },
+    {
+      "name": "alignment_dates",
+      "arrow_type": "list<element: date32[day]>",
+      "nullable": true
+    },
+    {
+      "name": "alignment_times",
+      "arrow_type": "list<element: time32[ms]>",
+      "nullable": true
+    },
+    {
+      "name": "alignment_initial_date",
+      "arrow_type": "date32[day]",
+      "nullable": true
+    },
+    {
+      "name": "alignment_inner_plot_transform",
+      "arrow_type": "list<element: list<element: halffloat>>",
+      "nullable": true
+    },
+    {
+      "name": "inner_plot_images",
+      "arrow_type": "list<element: string>",
+      "nullable": true
+    },
+    {
+      "name": "image_inner_plot_transforms",
+      "arrow_type": "list<element: list<element: list<element: halffloat>>>",
+      "nullable": true
+    },
+    {
+      "name": "genotype_id",
+      "arrow_type": "string",
+      "nullable": true
+    },
+    {
+      "name": "marker_biallelic_codes",
+      "arrow_type": "list<element: uint8>",
+      "nullable": true
+    },
+    {
+      "name": "marker_metadata_strings",
+      "arrow_type": "list<element: string>",
+      "nullable": true
+    },
+    {
+      "name": "canopy_cover_values",
+      "arrow_type": "list<element: halffloat>",
+      "nullable": true
+    },
+    {
+      "name": "canopy_cover_dates",
+      "arrow_type": "list<element: date32[day]>",
+      "nullable": true
+    },
+    {
+      "name": "canopy_cover_trait_id",
+      "arrow_type": "uint8",
+      "nullable": true
+    },
+    {
+      "name": "canopy_cover_trait_name",
+      "arrow_type": "string",
+      "nullable": true
+    },
+    {
+      "name": "canopy_cover_method_id",
+      "arrow_type": "uint16",
+      "nullable": true
+    },
+    {
+      "name": "canopy_cover_method_name",
+      "arrow_type": "string",
+      "nullable": true
+    },
+    {
+      "name": "canopy_cover_si_unit",
+      "arrow_type": "string",
+      "nullable": true
+    },
+    {
+      "name": "canopy_cover_responsible",
+      "arrow_type": "string",
+      "nullable": true
+    },
+    {
+      "name": "height_values",
+      "arrow_type": "list<element: halffloat>",
+      "nullable": true
+    },
+    {
+      "name": "height_dates",
+      "arrow_type": "list<element: date32[day]>",
+      "nullable": true
+    },
+    {
+      "name": "height_trait_id",
+      "arrow_type": "uint8",
+      "nullable": true
+    },
+    {
+      "name": "height_trait_name",
+      "arrow_type": "string",
+      "nullable": true
+    },
+    {
+      "name": "height_method_id",
+      "arrow_type": "uint16",
+      "nullable": true
+    },
+    {
+      "name": "height_method_name",
+      "arrow_type": "string",
+      "nullable": true
+    },
+    {
+      "name": "height_si_unit",
+      "arrow_type": "string",
+      "nullable": true
+    },
+    {
+      "name": "height_responsible",
+      "arrow_type": "string",
+      "nullable": true
+    },
+    {
+      "name": "spike_count_values",
+      "arrow_type": "list<element: halffloat>",
+      "nullable": true
+    },
+    {
+      "name": "spike_count_dates",
+      "arrow_type": "list<element: date32[day]>",
+      "nullable": true
+    },
+    {
+      "name": "spike_count_trait_id",
+      "arrow_type": "uint8",
+      "nullable": true
+    },
+    {
+      "name": "spike_count_trait_name",
+      "arrow_type": "string",
+      "nullable": true
+    },
+    {
+      "name": "spike_count_method_id",
+      "arrow_type": "uint16",
+      "nullable": true
+    },
+    {
+      "name": "spike_count_method_name",
+      "arrow_type": "string",
+      "nullable": true
+    },
+    {
+      "name": "spike_count_si_unit",
+      "arrow_type": "string",
+      "nullable": true
+    },
+    {
+      "name": "spike_count_responsible",
+      "arrow_type": "string",
+      "nullable": true
+    },
+    {
+      "name": "senescence_values",
+      "arrow_type": "list<element: halffloat>",
+      "nullable": true
+    },
+    {
+      "name": "senescence_dates",
+      "arrow_type": "list<element: date32[day]>",
+      "nullable": true
+    },
+    {
+      "name": "senescence_trait_id",
+      "arrow_type": "uint8",
+      "nullable": true
+    },
+    {
+      "name": "senescence_trait_name",
+      "arrow_type": "string",
+      "nullable": true
+    },
+    {
+      "name": "senescence_method_id",
+      "arrow_type": "uint16",
+      "nullable": true
+    },
+    {
+      "name": "senescence_method_name",
+      "arrow_type": "string",
+      "nullable": true
+    },
+    {
+      "name": "senescence_si_unit",
+      "arrow_type": "string",
+      "nullable": true
+    },
+    {
+      "name": "senescence_responsible",
+      "arrow_type": "string",
+      "nullable": true
+    },
+    {
+      "name": "heading_value",
+      "arrow_type": "halffloat",
+      "nullable": true
+    },
+    {
+      "name": "heading_date",
+      "arrow_type": "date32[day]",
+      "nullable": true
+    },
+    {
+      "name": "heading_blue",
+      "arrow_type": "halffloat",
+      "nullable": true
+    },
+    {
+      "name": "heading_heritability",
+      "arrow_type": "halffloat",
+      "nullable": true
+    },
+    {
+      "name": "heading_trait_id",
+      "arrow_type": "uint8",
+      "nullable": true
+    },
+    {
+      "name": "heading_trait_name",
+      "arrow_type": "string",
+      "nullable": true
+    },
+    {
+      "name": "heading_method_id",
+      "arrow_type": "uint16",
+      "nullable": true
+    },
+    {
+      "name": "heading_method_name",
+      "arrow_type": "string",
+      "nullable": true
+    },
+    {
+      "name": "heading_si_unit",
+      "arrow_type": "string",
+      "nullable": true
+    },
+    {
+      "name": "heading_responsible",
+      "arrow_type": "string",
+      "nullable": true
+    },
+    {
+      "name": "height_final_value",
+      "arrow_type": "halffloat",
+      "nullable": true
+    },
+    {
+      "name": "height_final_date",
+      "arrow_type": "date32[day]",
+      "nullable": true
+    },
+    {
+      "name": "height_final_blue",
+      "arrow_type": "halffloat",
+      "nullable": true
+    },
+    {
+      "name": "height_final_heritability",
+      "arrow_type": "halffloat",
+      "nullable": true
+    },
+    {
+      "name": "height_final_trait_id",
+      "arrow_type": "uint8",
+      "nullable": true
+    },
+    {
+      "name": "height_final_trait_name",
+      "arrow_type": "string",
+      "nullable": true
+    },
+    {
+      "name": "height_final_method_id",
+      "arrow_type": "uint16",
+      "nullable": true
+    },
+    {
+      "name": "height_final_method_name",
+      "arrow_type": "string",
+      "nullable": true
+    },
+    {
+      "name": "height_final_si_unit",
+      "arrow_type": "string",
+      "nullable": true
+    },
+    {
+      "name": "height_final_responsible",
+      "arrow_type": "string",
+      "nullable": true
+    },
+    {
+      "name": "yield_value",
+      "arrow_type": "halffloat",
+      "nullable": true
+    },
+    {
+      "name": "yield_date",
+      "arrow_type": "date32[day]",
+      "nullable": true
+    },
+    {
+      "name": "yield_blue",
+      "arrow_type": "halffloat",
+      "nullable": true
+    },
+    {
+      "name": "yield_heritability",
+      "arrow_type": "halffloat",
+      "nullable": true
+    },
+    {
+      "name": "yield_trait_id",
+      "arrow_type": "uint8",
+      "nullable": true
+    },
+    {
+      "name": "yield_trait_name",
+      "arrow_type": "string",
+      "nullable": true
+    },
+    {
+      "name": "yield_method_id",
+      "arrow_type": "uint16",
+      "nullable": true
+    },
+    {
+      "name": "yield_method_name",
+      "arrow_type": "string",
+      "nullable": true
+    },
+    {
+      "name": "yield_si_unit",
+      "arrow_type": "string",
+      "nullable": true
+    },
+    {
+      "name": "yield_responsible",
+      "arrow_type": "string",
+      "nullable": true
+    },
+    {
+      "name": "yield_adjusted_value",
+      "arrow_type": "halffloat",
+      "nullable": true
+    },
+    {
+      "name": "yield_adjusted_date",
+      "arrow_type": "date32[day]",
+      "nullable": true
+    },
+    {
+      "name": "yield_adjusted_blue",
+      "arrow_type": "halffloat",
+      "nullable": true
+    },
+    {
+      "name": "yield_adjusted_heritability",
+      "arrow_type": "halffloat",
+      "nullable": true
+    },
+    {
+      "name": "yield_adjusted_trait_id",
+      "arrow_type": "uint8",
+      "nullable": true
+    },
+    {
+      "name": "yield_adjusted_trait_name",
+      "arrow_type": "string",
+      "nullable": true
+    },
+    {
+      "name": "yield_adjusted_method_id",
+      "arrow_type": "uint16",
+      "nullable": true
+    },
+    {
+      "name": "yield_adjusted_method_name",
+      "arrow_type": "string",
+      "nullable": true
+    },
+    {
+      "name": "yield_adjusted_si_unit",
+      "arrow_type": "string",
+      "nullable": true
+    },
+    {
+      "name": "yield_adjusted_responsible",
+      "arrow_type": "string",
+      "nullable": true
+    },
+    {
+      "name": "protein_value",
+      "arrow_type": "halffloat",
+      "nullable": true
+    },
+    {
+      "name": "protein_date",
+      "arrow_type": "date32[day]",
+      "nullable": true
+    },
+    {
+      "name": "protein_blue",
+      "arrow_type": "halffloat",
+      "nullable": true
+    },
+    {
+      "name": "protein_heritability",
+      "arrow_type": "halffloat",
+      "nullable": true
+    },
+    {
+      "name": "protein_trait_id",
+      "arrow_type": "uint8",
+      "nullable": true
+    },
+    {
+      "name": "protein_trait_name",
+      "arrow_type": "string",
+      "nullable": true
+    },
+    {
+      "name": "protein_method_id",
+      "arrow_type": "uint16",
+      "nullable": true
+    },
+    {
+      "name": "protein_method_name",
+      "arrow_type": "string",
+      "nullable": true
+    },
+    {
+      "name": "protein_si_unit",
+      "arrow_type": "string",
+      "nullable": true
+    },
+    {
+      "name": "protein_responsible",
+      "arrow_type": "string",
+      "nullable": true
+    },
+    {
+      "name": "temperature_air_10cm_values",
+      "arrow_type": "list<element: halffloat>",
+      "nullable": true
+    },
+    {
+      "name": "temperature_air_10cm_dates",
+      "arrow_type": "list<element: date32[day]>",
+      "nullable": true
+    },
+    {
+      "name": "temperature_air_10cm_times",
+      "arrow_type": "list<element: time32[ms]>",
+      "nullable": true
+    },
+    {
+      "name": "temperature_air_200cm_values",
+      "arrow_type": "list<element: halffloat>",
+      "nullable": true
+    },
+    {
+      "name": "temperature_air_200cm_dates",
+      "arrow_type": "list<element: date32[day]>",
+      "nullable": true
+    },
+    {
+      "name": "temperature_air_200cm_times",
+      "arrow_type": "list<element: time32[ms]>",
+      "nullable": true
+    },
+    {
+      "name": "temperature_soil_5cm_values",
+      "arrow_type": "list<element: halffloat>",
+      "nullable": true
+    },
+    {
+      "name": "temperature_soil_5cm_dates",
+      "arrow_type": "list<element: date32[day]>",
+      "nullable": true
+    },
+    {
+      "name": "temperature_soil_5cm_times",
+      "arrow_type": "list<element: time32[ms]>",
+      "nullable": true
+    },
+    {
+      "name": "humidity_air_10cm_values",
+      "arrow_type": "list<element: halffloat>",
+      "nullable": true
+    },
+    {
+      "name": "humidity_air_10cm_dates",
+      "arrow_type": "list<element: date32[day]>",
+      "nullable": true
+    },
+    {
+      "name": "humidity_air_10cm_times",
+      "arrow_type": "list<element: time32[ms]>",
+      "nullable": true
+    },
+    {
+      "name": "humidity_air_200cm_values",
+      "arrow_type": "list<element: halffloat>",
+      "nullable": true
+    },
+    {
+      "name": "humidity_air_200cm_dates",
+      "arrow_type": "list<element: date32[day]>",
+      "nullable": true
+    },
+    {
+      "name": "humidity_air_200cm_times",
+      "arrow_type": "list<element: time32[ms]>",
+      "nullable": true
+    },
+    {
+      "name": "precipitation_200cm_values",
+      "arrow_type": "list<element: halffloat>",
+      "nullable": true
+    },
+    {
+      "name": "precipitation_200cm_dates",
+      "arrow_type": "list<element: date32[day]>",
+      "nullable": true
+    },
+    {
+      "name": "precipitation_200cm_times",
+      "arrow_type": "list<element: time32[ms]>",
+      "nullable": true
+    },
+    {
+      "name": "irradiance_solar_200cm_values",
+      "arrow_type": "list<element: halffloat>",
+      "nullable": true
+    },
+    {
+      "name": "irradiance_solar_200cm_dates",
+      "arrow_type": "list<element: date32[day]>",
+      "nullable": true
+    },
+    {
+      "name": "irradiance_solar_200cm_times",
+      "arrow_type": "list<element: time32[ms]>",
+      "nullable": true
+    }
+  ],
+  "schema_column_count": 131,
+  "schema_diffs_across_shards": [],
+  "parquet_files": [
+    {
+      "file": "test_environment-00000-of-00001.parquet",
+      "split": "test_environment",
+      "rows": 190,
+      "row_groups": 1,
+      "size_bytes": 27529156
+    },
+    {
+      "file": "test_genotype-00000-of-00001.parquet",
+      "split": "test_genotype",
+      "rows": 246,
+      "row_groups": 1,
+      "size_bytes": 151265501
+    },
+    {
+      "file": "test_genotype_environment-00000-of-00001.parquet",
+      "split": "test_genotype_environment",
+      "rows": 62,
+      "row_groups": 1,
+      "size_bytes": 38305429
+    },
+    {
+      "file": "test_plot-00000-of-00001.parquet",
+      "split": "test_plot",
+      "rows": 250,
+      "row_groups": 1,
+      "size_bytes": 153525540
+    },
+    {
+      "file": "train-00000-of-00007.parquet",
+      "split": "train",
+      "rows": 419,
+      "row_groups": 1,
+      "size_bytes": 207898052
+    },
+    {
+      "file": "train-00001-of-00007.parquet",
+      "split": "train",
+      "rows": 419,
+      "row_groups": 1,
+      "size_bytes": 189211287
+    },
+    {
+      "file": "train-00002-of-00007.parquet",
+      "split": "train",
+      "rows": 419,
+      "row_groups": 1,
+      "size_bytes": 182674719
+    },
+    {
+      "file": "train-00003-of-00007.parquet",
+      "split": "train",
+      "rows": 419,
+      "row_groups": 1,
+      "size_bytes": 114834185
+    },
+    {
+      "file": "train-00004-of-00007.parquet",
+      "split": "train",
+      "rows": 418,
+      "row_groups": 1,
+      "size_bytes": 10339036
+    },
+    {
+      "file": "train-00005-of-00007.parquet",
+      "split": "train",
+      "rows": 418,
+      "row_groups": 1,
+      "size_bytes": 36758958
+    },
+    {
+      "file": "train-00006-of-00007.parquet",
+      "split": "train",
+      "rows": 418,
+      "row_groups": 1,
+      "size_bytes": 30366420
+    },
+    {
+      "file": "validation-00000-of-00002.parquet",
+      "split": "validation",
+      "rows": 190,
+      "row_groups": 1,
+      "size_bytes": 116556393
+    },
+    {
+      "file": "validation-00001-of-00002.parquet",
+      "split": "validation",
+      "rows": 190,
+      "row_groups": 1,
+      "size_bytes": 116403834
+    }
+  ],
+  "totals": {
+    "rows": 4058,
+    "unique_plot_uid": 4058,
+    "duplicate_plot_uids": 0,
+    "duplicate_plot_uid_examples": [],
+    "plots_with_sowing_date": 4058,
+    "plots_with_harvest_date": 4058,
+    "plots_with_lat_lon": 4058,
+    "plots_with_genotype_id": 4058,
+    "plots_with_orig_image_refs": 4058,
+    "plots_with_inner_image_refs": 4058,
+    "total_orig_image_refs": 160772,
+    "total_inner_image_refs": 153022,
+    "unique_inner_image_refs": 151150
+  },
+  "hf_tree_overlap": {
+    "parquet_unique_inner_refs": 151150,
+    "hf_tree_png_count": 151150,
+    "exact_match_count": 0,
+    "data_prefixed_match_count": 0,
+    "sample_parquet_paths": [
+      "https://huggingface.co/datasets/mikeboss/FIP1/resolve/main/data/inner_plot_image/WW012/0001/FPWW0120001_RGB1_20151109_155007.png",
+      "https://huggingface.co/datasets/mikeboss/FIP1/resolve/main/data/inner_plot_image/WW012/0001/FPWW0120001_RGB1_20151116_095307.png",
+      "https://huggingface.co/datasets/mikeboss/FIP1/resolve/main/data/inner_plot_image/WW012/0001/FPWW0120001_RGB1_20151119_144306.png",
+      "https://huggingface.co/datasets/mikeboss/FIP1/resolve/main/data/inner_plot_image/WW012/0001/FPWW0120001_RGB1_20151127_123739.png",
+      "https://huggingface.co/datasets/mikeboss/FIP1/resolve/main/data/inner_plot_image/WW012/0001/FPWW0120001_RGB1_20151202_150655.png"
+    ],
+    "sample_hf_tree_paths": [
+      "data/inner_plot_image/WW012/0001/FPWW0120001_RGB1_20151109_155007.png",
+      "data/inner_plot_image/WW012/0001/FPWW0120001_RGB1_20151116_095307.png",
+      "data/inner_plot_image/WW012/0001/FPWW0120001_RGB1_20151119_144306.png",
+      "data/inner_plot_image/WW012/0001/FPWW0120001_RGB1_20151127_123739.png",
+      "data/inner_plot_image/WW012/0001/FPWW0120001_RGB1_20151202_150655.png"
+    ],
+    "in_parquet_not_hf_tree": 151150,
+    "in_hf_tree_not_parquet": 151150
+  },
+  "inner_image_refs_by_year": {
+    "2016": 25566,
+    "2017": 14534,
+    "2018": 21266,
+    "2019": 6445,
+    "2021": 48285,
+    "2022": 36926
+  },
+  "orig_image_refs_by_year": {
+    "2016": 26237,
+    "2017": 19717,
+    "2018": 21642,
+    "2019": 7451,
+    "2021": 48451,
+    "2022": 37274
+  },
+  "inner_image_refs_by_prefix": {
+    "https://huggingface.co": 153022
+  },
+  "miappe_summary": {
+    "biological_material.tsv": {
+      "rows": 1074,
+      "cols": [
+        "studyId",
+        "biologicalMaterialId",
+        "biologicalMaterialExtId",
+        "genus",
+        "species"
+      ],
+      "sample_row": {
+        "studyId": "FPWWGABI",
+        "biologicalMaterialId": "71ecbcf7f8bdae5370ff21a9ea623a452eeb90b34cd25e8216e2d01c3682a824",
+        "biologicalMaterialExtId": "GW0088",
+        "genus": "Triticum",
+        "species": "Triticum aestivum"
+      }
+    },
+    "investigation.tsv": {
+      "rows": 1,
+      "cols": [
+        "investigationId",
+        "investigationTitle",
+        "investigationDescription",
+        "submissionDate",
+        "publicReleaseDate",
+        "license",
+        "miappeVersion",
+        "associatedPublication"
+      ],
+      "sample_row": {
+        "investigationId": null,
+        "investigationTitle": "The FIP 1.0 Data Set: Highly Resolved Annotated Image Time Series of 4,000 Wheat Plots Grown in Six Years",
+        "investigationDescription": "For further details of the FIP project see https://kp.ethz.ch/infrastructure/FIP.html",
+        "submissionDate": null,
+        "publicReleaseDate": "26/10/2024",
+        "license": "CC BY 4.0",
+        "miappeVersion": 1.1,
+        "associatedPublication": "https://doi.org/10.1101/2024.10.04.616624"
+      }
+    },
+    "observation_unit.tsv": {
+      "rows": 4058,
+      "cols": [
+        "biologicalMaterialId",
+        "obsUnitId",
+        "obsUnitType"
+      ],
+      "sample_row": {
+        "biologicalMaterialId": "71ecbcf7f8bdae5370ff21a9ea623a452eeb90b34cd25e8216e2d01c3682a824",
+        "obsUnitId": "FPWW0120001",
+        "obsUnitType": "plot"
+      },
+      "id_col_checked": "biologicalMaterialId",
+      "unique_ids": 904,
+      "overlap_with_parquet_plot_uid": 0
+    },
+    "observed_variable.tsv": {
+      "rows": 29,
+      "cols": [
+        "studyId",
+        "variableId",
+        "traitName",
+        "methodName",
+        "scaleName"
+      ],
+      "sample_row": {
+        "studyId": "FPWWGABI",
+        "variableId": "canopy_cover_values",
+        "traitName": "Canopy coverage",
+        "methodName": "Canopy cover calculation based on FIP image and Zenkel et al. segmentation",
+        "scaleName": "%"
+      }
+    },
+    "person.tsv": {
+      "rows": 28,
+      "cols": [
+        "studyId",
+        "personName",
+        "personEmail",
+        "personId",
+        "personRole",
+        "personAffiliation"
+      ],
+      "sample_row": {
+        "studyId": null,
+        "personName": "Andreas Hund",
+        "personEmail": null,
+        "personId": null,
+        "personRole": "PI, data collector ; author ",
+        "personAffiliation": "ETHZ"
+      }
+    },
+    "study.tsv": {
+      "rows": 4,
+      "cols": [
+        "studyId",
+        "studyTitle",
+        "studyDescription",
+        "studyStartDate",
+        "studyEndDate",
+        "contactInst",
+        "locationCountry",
+        "siteName",
+        "locationLatitude",
+        "locationLongitude",
+        "locationAltitude",
+        "expeDesignDesc",
+        "expeDesignType",
+        "obsUnitLevelHierarchy",
+        "obsUnitDesc",
+        "growthFacilityDesc",
+        "growthFacilityType",
+        "culturalPractice",
+        "expeDesignMap"
+      ],
+      "sample_row": {
+        "studyId": "FPWWGABI",
+        "studyTitle": "GABI wheat panel",
+        "studyDescription": "GABI-WHEAT panel",
+        "studyStartDate": 2015,
+        "studyEndDate": 2018,
+        "contactInst": "ETHZ",
+        "locationCountry": "CH",
+        "siteName": "FIP, Eschikon 33, 8315 Lindau",
+        "locationLatitude": 47449,
+        "locationLongitude": 8682,
+        "locationAltitude": 520,
+        "expeDesignDesc": "The described panels of, on average, 350 genotypes per year were replicated once, each replication was randomized and grown on a different lot in the FIP area. Each replication was augmented with checks in a 3×3 block arrangemen",
+        "expeDesignType": "Row - and column design with spatial checks",
+        "obsUnitLevelHierarchy": null,
+        "obsUnitDesc": "Plots of 1 x 1.5 m size",
+        "growthFacilityDesc": "field environment condition ",
+        "growthFacilityType": null,
+        "culturalPractice": null,
+        "expeDesignMap": null
+      }
+    }
+  },
+  "seasons": [
+    {
+      "harvest_year": 2016,
+      "yearsite_uid": "FPWW012",
+      "experiment_number": 12,
+      "plots": 710,
+      "unique_plots": 710,
+      "unique_genotypes": 335,
+      "unique_lots": 2,
+      "sowing_min": "2015-10-13",
+      "sowing_max": "2015-10-13",
+      "harvest_min": "2016-07-27",
+      "harvest_max": "2016-07-27",
+      "has_yield": 710,
+      "has_yield_adjusted": 710,
+      "has_heading": 710,
+      "has_protein": 685,
+      "has_height_final": 710,
+      "non_null_spatial_check": 710,
+      "spatial_check_gt0": 42
+    },
+    {
+      "harvest_year": 2017,
+      "yearsite_uid": "FPWW018",
+      "experiment_number": 18,
+      "plots": 756,
+      "unique_plots": 756,
+      "unique_genotypes": 352,
+      "unique_lots": 2,
+      "sowing_min": "2016-11-01",
+      "sowing_max": "2016-11-01",
+      "harvest_min": "2017-07-18",
+      "harvest_max": "2017-07-18",
+      "has_yield": 754,
+      "has_yield_adjusted": 754,
+      "has_heading": 377,
+      "has_protein": 0,
+      "has_height_final": 756,
+      "non_null_spatial_check": 756,
+      "spatial_check_gt0": 54
+    },
+    {
+      "harvest_year": 2018,
+      "yearsite_uid": "FPWW022",
+      "experiment_number": 22,
+      "plots": 756,
+      "unique_plots": 756,
+      "unique_genotypes": 353,
+      "unique_lots": 2,
+      "sowing_min": "2017-10-17",
+      "sowing_max": "2017-10-17",
+      "harvest_min": "2018-07-13",
+      "harvest_max": "2018-07-13",
+      "has_yield": 756,
+      "has_yield_adjusted": 756,
+      "has_heading": 369,
+      "has_protein": 674,
+      "has_height_final": 756,
+      "non_null_spatial_check": 756,
+      "spatial_check_gt0": 54
+    },
+    {
+      "harvest_year": 2019,
+      "yearsite_uid": "FPWW024",
+      "experiment_number": 24,
+      "plots": 144,
+      "unique_plots": 144,
+      "unique_genotypes": 36,
+      "unique_lots": 2,
+      "sowing_min": "2018-10-17",
+      "sowing_max": "2018-10-17",
+      "harvest_min": "2019-07-23",
+      "harvest_max": "2019-07-23",
+      "has_yield": 140,
+      "has_yield_adjusted": 140,
+      "has_heading": 71,
+      "has_protein": 36,
+      "has_height_final": 144,
+      "non_null_spatial_check": 144,
+      "spatial_check_gt0": 12
+    },
+    {
+      "harvest_year": 2019,
+      "yearsite_uid": "FPWW028",
+      "experiment_number": 28,
+      "plots": 108,
+      "unique_plots": 108,
+      "unique_genotypes": 54,
+      "unique_lots": 2,
+      "sowing_min": "2018-10-17",
+      "sowing_max": "2018-10-17",
+      "harvest_min": "2019-07-23",
+      "harvest_max": "2019-07-23",
+      "has_yield": 108,
+      "has_yield_adjusted": 108,
+      "has_heading": 106,
+      "has_protein": 108,
+      "has_height_final": 108,
+      "non_null_spatial_check": 108,
+      "spatial_check_gt0": 8
+    },
+    {
+      "harvest_year": 2021,
+      "yearsite_uid": "FPWW032",
+      "experiment_number": 32,
+      "plots": 792,
+      "unique_plots": 792,
+      "unique_genotypes": 346,
+      "unique_lots": 2,
+      "sowing_min": "2020-10-21",
+      "sowing_max": "2020-10-21",
+      "harvest_min": "2021-07-29",
+      "harvest_max": "2021-07-29",
+      "has_yield": 661,
+      "has_yield_adjusted": 661,
+      "has_heading": 453,
+      "has_protein": 781,
+      "has_height_final": 792,
+      "non_null_spatial_check": 792,
+      "spatial_check_gt0": 77
+    },
+    {
+      "harvest_year": 2022,
+      "yearsite_uid": "FPWW033",
+      "experiment_number": 33,
+      "plots": 792,
+      "unique_plots": 792,
+      "unique_genotypes": 373,
+      "unique_lots": 2,
+      "sowing_min": "2021-10-25",
+      "sowing_max": "2021-10-25",
+      "harvest_min": "2022-07-19",
+      "harvest_max": "2022-07-19",
+      "has_yield": 744,
+      "has_yield_adjusted": 744,
+      "has_heading": 719,
+      "has_protein": 792,
+      "has_height_final": 792,
+      "non_null_spatial_check": 792,
+      "spatial_check_gt0": 58
+    }
+  ],
+  "splits": [
+    {
+      "_split": "test_environment",
+      "plots": 190,
+      "years": [
+        2019
+      ],
+      "unique_genotypes": 48,
+      "has_yield": 186,
+      "has_yield_adjusted": 186
+    },
+    {
+      "_split": "test_genotype",
+      "plots": 246,
+      "years": [
+        2016,
+        2017,
+        2018,
+        2021,
+        2022
+      ],
+      "unique_genotypes": 30,
+      "has_yield": 245,
+      "has_yield_adjusted": 245
+    },
+    {
+      "_split": "test_genotype_environment",
+      "plots": 62,
+      "years": [
+        2019
+      ],
+      "unique_genotypes": 30,
+      "has_yield": 62,
+      "has_yield_adjusted": 62
+    },
+    {
+      "_split": "test_plot",
+      "plots": 250,
+      "years": [
+        2016,
+        2017,
+        2018,
+        2021,
+        2022
+      ],
+      "unique_genotypes": 164,
+      "has_yield": 249,
+      "has_yield_adjusted": 249
+    },
+    {
+      "_split": "train",
+      "plots": 2930,
+      "years": [
+        2016,
+        2017,
+        2018,
+        2021,
+        2022
+      ],
+      "unique_genotypes": 849,
+      "has_yield": 2751,
+      "has_yield_adjusted": 2751
+    },
+    {
+      "_split": "validation",
+      "plots": 380,
+      "years": [
+        2016,
+        2017,
+        2018,
+        2021,
+        2022
+      ],
+      "unique_genotypes": 183,
+      "has_yield": 380,
+      "has_yield_adjusted": 380
+    }
+  ],
+  "missing_overall": {
+    "plot_uid": {
+      "non_null": 4058,
+      "null": 0,
+      "non_null_pct": 100.0
+    },
+    "yearsite_uid": {
+      "non_null": 4058,
+      "null": 0,
+      "non_null_pct": 100.0
+    },
+    "genotype_id": {
+      "non_null": 4058,
+      "null": 0,
+      "non_null_pct": 100.0
+    },
+    "latitude": {
+      "non_null": 4058,
+      "null": 0,
+      "non_null_pct": 100.0
+    },
+    "longitude": {
+      "non_null": 4058,
+      "null": 0,
+      "non_null_pct": 100.0
+    },
+    "sowing_date": {
+      "non_null": 4058,
+      "null": 0,
+      "non_null_pct": 100.0
+    },
+    "harvest_date": {
+      "non_null": 4058,
+      "null": 0,
+      "non_null_pct": 100.0
+    },
+    "spatial_check": {
+      "non_null": 4058,
+      "null": 0,
+      "non_null_pct": 100.0
+    },
+    "heading_value": {
+      "non_null": 2805,
+      "null": 1253,
+      "non_null_pct": 69.12
+    },
+    "height_final_value": {
+      "non_null": 4058,
+      "null": 0,
+      "non_null_pct": 100.0
+    },
+    "yield_value": {
+      "non_null": 3873,
+      "null": 185,
+      "non_null_pct": 95.44
+    },
+    "yield_adjusted_value": {
+      "non_null": 3873,
+      "null": 185,
+      "non_null_pct": 95.44
+    },
+    "protein_value": {
+      "non_null": 3076,
+      "null": 982,
+      "non_null_pct": 75.8
+    }
+  },
+  "scalar_traits": {
+    "yield": {
+      "non_null_value": 3873,
+      "non_null_pct": 95.44,
+      "non_null_date": 3873,
+      "non_null_blue": 4046,
+      "non_null_heritability": 4046,
+      "metadata": {
+        "trait_id": [
+          8
+        ],
+        "trait_name": [
+          "Yield"
+        ],
+        "method_id": [
+          352
+        ],
+        "method_name": [
+          "Grain yield determination with balance and moisture correction 14 %"
+        ],
+        "si_unit": [
+          "t ha^{-1}"
+        ],
+        "responsible": [
+          "hundan",
+          "barendregt@dsp-delley.ch",
+          "anjonas"
+        ]
+      },
+      "value_stats": {
+        "n": 3873,
+        "min": 0.0668,
+        "p05": 7.4062,
+        "p25": 9.2109,
+        "median": 10.6562,
+        "mean": 10.6986,
+        "p75": 12.1328,
+        "p95": 14.2344,
+        "max": 18.6094,
+        "std": 2.1316
+      },
+      "blue_stats": {
+        "n": 4046,
+        "min": 0.0566,
+        "p05": 7.5781,
+        "p25": 9.3125,
+        "median": 10.7188,
+        "mean": 10.668,
+        "p75": 11.9297,
+        "p95": 13.7891,
+        "max": 16.375,
+        "std": 1.9075
+      },
+      "heritability_stats": {
+        "n": 4046,
+        "min": 0.3301,
+        "p05": 0.3301,
+        "p25": 0.3601,
+        "median": 0.4099,
+        "mean": 0.4529,
+        "p75": 0.48,
+        "p95": 0.79,
+        "max": 0.79,
+        "std": 0.1219
+      },
+      "by_year": {
+        "2016": {
+          "n": 710,
+          "min": 1.7656,
+          "p05": 7.5898,
+          "p25": 9.1406,
+          "median": 10.1875,
+          "mean": 10.1603,
+          "p75": 11.1719,
+          "p95": 12.5859,
+          "max": 18.6094,
+          "std": 1.5972
+        },
+        "2017": {
+          "n": 754,
+          "min": 4.9844,
+          "p05": 9.125,
+          "p25": 10.7031,
+          "median": 11.8633,
+          "mean": 11.8746,
+          "p75": 12.9531,
+          "p95": 14.7188,
+          "max": 17.6719,
+          "std": 1.719
+        },
+        "2018": {
+          "n": 756,
+          "min": 6.4062,
+          "p05": 9.6328,
+          "p25": 11.1641,
+          "median": 12.3281,
+          "mean": 12.3588,
+          "p75": 13.5547,
+          "p95": 15.3047,
+          "max": 17.9062,
+          "std": 1.7413
+        },
+        "2019": {
+          "n": 248,
+          "min": 6.668,
+          "p05": 7.6289,
+          "p25": 8.7656,
+          "median": 9.7617,
+          "mean": 10.5995,
+          "p75": 12.6328,
+          "p95": 14.8203,
+          "max": 15.8281,
+          "std": 2.3356
+        },
+        "2021": {
+          "n": 661,
+          "min": 0.0668,
+          "p05": 6.0703,
+          "p25": 7.6914,
+          "median": 8.6875,
+          "mean": 8.6165,
+          "p75": 9.6094,
+          "p95": 11.1641,
+          "max": 14.0547,
+          "std": 1.7018
+        },
+        "2022": {
+          "n": 744,
+          "min": 5.2188,
+          "p05": 7.7891,
+          "p25": 9.2031,
+          "median": 10.2305,
+          "mean": 10.2166,
+          "p75": 11.1953,
+          "p95": 12.5625,
+          "max": 14.9219,
+          "std": 1.4849
+        }
+      }
+    },
+    "yield_adjusted": {
+      "non_null_value": 3873,
+      "non_null_pct": 95.44,
+      "non_null_date": 3873,
+      "non_null_blue": 4046,
+      "non_null_heritability": 4046,
+      "metadata": {
+        "trait_id": [
+          8
+        ],
+        "trait_name": [
+          "Yield adjusted"
+        ],
+        "method_id": [
+          381
+        ],
+        "method_name": [
+          "Adjusted grain yield downscaled to larger plot size used in WW024"
+        ],
+        "si_unit": [
+          "t ha^{-1}"
+        ],
+        "responsible": [
+          "barendregt@dsp-delley.ch",
+          "anjonas",
+          "hundan"
+        ]
+      },
+      "value_stats": {
+        "n": 3873,
+        "min": 0.0441,
+        "p05": 4.9141,
+        "p25": 6.1992,
+        "median": 7.1719,
+        "mean": 7.1817,
+        "p75": 8.1484,
+        "p95": 9.5469,
+        "max": 12.3047,
+        "std": 1.4311
+      },
+      "blue_stats": {
+        "n": 4046,
+        "min": 0.0374,
+        "p05": 5.0117,
+        "p25": 6.1602,
+        "median": 7.1172,
+        "mean": 7.1287,
+        "p75": 8.0547,
+        "p95": 9.2891,
+        "max": 10.8281,
+        "std": 1.3277
+      },
+      "heritability_stats": {
+        "n": 4046,
+        "min": 0.3301,
+        "p05": 0.3301,
+        "p25": 0.3601,
+        "median": 0.4099,
+        "mean": 0.4554,
+        "p75": 0.48,
+        "p95": 0.8301,
+        "max": 0.8301,
+        "std": 0.1289
+      },
+      "by_year": {
+        "2016": {
+          "n": 710,
+          "min": 1.168,
+          "p05": 5.0195,
+          "p25": 6.043,
+          "median": 6.7363,
+          "mean": 6.7174,
+          "p75": 7.3906,
+          "p95": 8.3203,
+          "max": 12.3047,
+          "std": 1.0558
+        },
+        "2017": {
+          "n": 754,
+          "min": 3.2949,
+          "p05": 6.0312,
+          "p25": 7.0742,
+          "median": 7.8438,
+          "mean": 7.851,
+          "p75": 8.5703,
+          "p95": 9.7344,
+          "max": 11.6875,
+          "std": 1.1365
+        },
+        "2018": {
+          "n": 756,
+          "min": 4.2344,
+          "p05": 6.3672,
+          "p25": 7.3828,
+          "median": 8.1484,
+          "mean": 8.1712,
+          "p75": 8.9609,
+          "p95": 10.1172,
+          "max": 11.8359,
+          "std": 1.1513
+        },
+        "2019": {
+          "n": 248,
+          "min": 6.1172,
+          "p05": 6.9102,
+          "p25": 8.1797,
+          "median": 8.7617,
+          "mean": 8.6991,
+          "p75": 9.4062,
+          "p95": 10.1719,
+          "max": 10.9766,
+          "std": 0.9412
+        },
+        "2021": {
+          "n": 661,
+          "min": 0.0441,
+          "p05": 4.0117,
+          "p25": 5.0859,
+          "median": 5.7461,
+          "mean": 5.6967,
+          "p75": 6.3555,
+          "p95": 7.3828,
+          "max": 9.2891,
+          "std": 1.1252
+        },
+        "2022": {
+          "n": 744,
+          "min": 3.4512,
+          "p05": 5.1484,
+          "p25": 6.0859,
+          "median": 6.7637,
+          "mean": 6.7547,
+          "p75": 7.4023,
+          "p95": 8.3047,
+          "max": 9.8672,
+          "std": 0.9817
+        }
+      }
+    },
+    "protein": {
+      "non_null_value": 3076,
+      "non_null_pct": 75.8,
+      "non_null_date": 3076,
+      "non_null_blue": 3299,
+      "non_null_heritability": 3299,
+      "metadata": {
+        "trait_id": [
+          9
+        ],
+        "trait_name": [
+          "Protein content"
+        ],
+        "method_id": [
+          7
+        ],
+        "method_name": [
+          "Measurement of grain protein content using NIRs"
+        ],
+        "si_unit": [
+          "%"
+        ],
+        "responsible": [
+          "treiers",
+          "anjonas",
+          "hundan",
+          "luroth"
+        ]
+      },
+      "value_stats": {
+        "n": 3076,
+        "min": 1.4004,
+        "p05": 10.2969,
+        "p25": 11.5547,
+        "median": 12.5469,
+        "mean": 12.7508,
+        "p75": 13.7422,
+        "p95": 15.8984,
+        "max": 19.2031,
+        "std": 1.7091
+      },
+      "blue_stats": {
+        "n": 3299,
+        "min": 9.9297,
+        "p05": 10.9844,
+        "p25": 11.9375,
+        "median": 12.7812,
+        "mean": 12.8619,
+        "p75": 13.6797,
+        "p95": 15.1016,
+        "max": 17.2031,
+        "std": 1.2502
+      },
+      "heritability_stats": {
+        "n": 3299,
+        "min": 0.5498,
+        "p05": 0.5498,
+        "p25": 0.7998,
+        "median": 0.8101,
+        "mean": 0.7611,
+        "p75": 0.8198,
+        "p95": 0.8599,
+        "max": 0.8599,
+        "std": 0.1201
+      },
+      "by_year": {
+        "2016": {
+          "n": 685,
+          "min": 10.25,
+          "p05": 11.2969,
+          "p25": 12.0703,
+          "median": 12.6172,
+          "mean": 12.7011,
+          "p75": 13.3047,
+          "p95": 14.2422,
+          "max": 16.1562,
+          "std": 0.902
+        },
+        "2017": {
+          "n": 0
+        },
+        "2018": {
+          "n": 674,
+          "min": 8.8438,
+          "p05": 9.7578,
+          "p25": 10.8203,
+          "median": 11.6016,
+          "mean": 11.6679,
+          "p75": 12.375,
+          "p95": 13.9609,
+          "max": 15.3984,
+          "std": 1.2405
+        },
+        "2019": {
+          "n": 144,
+          "min": 10.4766,
+          "p05": 11.0,
+          "p25": 11.9922,
+          "median": 12.7266,
+          "mean": 12.7588,
+          "p75": 13.5703,
+          "p95": 14.5469,
+          "max": 15.4766,
+          "std": 1.1023
+        },
+        "2021": {
+          "n": 781,
+          "min": 1.4004,
+          "p05": 10.1016,
+          "p25": 11.0,
+          "median": 11.7031,
+          "mean": 11.7907,
+          "p75": 12.6016,
+          "p95": 13.7031,
+          "max": 16.9062,
+          "std": 1.1894
+        },
+        "2022": {
+          "n": 792,
+          "min": 10.7969,
+          "p05": 12.3984,
+          "p25": 13.6016,
+          "median": 14.6016,
+          "mean": 14.6605,
+          "p75": 15.6016,
+          "p95": 17.2031,
+          "max": 19.2031,
+          "std": 1.4717
+        }
+      }
+    },
+    "heading": {
+      "non_null_value": 2805,
+      "non_null_pct": 69.12,
+      "non_null_date": 2805,
+      "non_null_blue": 3881,
+      "non_null_heritability": 3883,
+      "metadata": {
+        "trait_id": [
+          50
+        ],
+        "trait_name": [
+          "End of heading"
+        ],
+        "method_id": [
+          314
+        ],
+        "method_name": [
+          "Growth stage determination based on BBCH rating by eye"
+        ],
+        "si_unit": [
+          "deg C d"
+        ],
+        "responsible": [
+          "luroth",
+          "treiers",
+          "anjonas",
+          "hundan"
+        ]
+      },
+      "value_stats": {
+        "n": 2805,
+        "min": 1011.5,
+        "p05": 1163.0,
+        "p25": 1264.0,
+        "median": 1346.0,
+        "mean": 1358.8431,
+        "p75": 1468.0,
+        "p95": 1591.0,
+        "max": 1645.0,
+        "std": 130.2234
+      },
+      "blue_stats": {
+        "n": 3881,
+        "min": 134.375,
+        "p05": 141.625,
+        "p25": 146.625,
+        "median": 151.625,
+        "mean": 151.5285,
+        "p75": 156.0,
+        "p95": 161.125,
+        "max": 165.875,
+        "std": 6.1169
+      },
+      "heritability_stats": {
+        "n": 3883,
+        "min": 0.0,
+        "p05": 0.0,
+        "p25": 0.8101,
+        "median": 0.8999,
+        "mean": 0.7245,
+        "p75": 0.9302,
+        "p95": 0.96,
+        "max": 0.96,
+        "std": 0.3596
+      },
+      "by_year": {
+        "2016": {
+          "n": 710,
+          "min": 1448.0,
+          "p05": 1468.0,
+          "p25": 1501.0,
+          "median": 1545.0,
+          "mean": 1542.2155,
+          "p75": 1576.0,
+          "p95": 1607.0,
+          "max": 1645.0,
+          "std": 44.8727
+        },
+        "2017": {
+          "n": 377,
+          "min": 1011.5,
+          "p05": 1076.0,
+          "p25": 1144.0,
+          "median": 1183.0,
+          "mean": 1168.748,
+          "p75": 1203.0,
+          "p95": 1235.0,
+          "max": 1248.0,
+          "std": 46.0301
+        },
+        "2018": {
+          "n": 369,
+          "min": 1141.0,
+          "p05": 1201.0,
+          "p25": 1231.0,
+          "median": 1264.0,
+          "mean": 1276.2195,
+          "p75": 1321.0,
+          "p95": 1343.0,
+          "max": 1381.0,
+          "std": 45.0878
+        },
+        "2019": {
+          "n": 177,
+          "min": 1264.0,
+          "p05": 1336.0,
+          "p25": 1336.0,
+          "median": 1380.0,
+          "mean": 1387.1977,
+          "p75": 1412.0,
+          "p95": 1485.0,
+          "max": 1517.0,
+          "std": 49.2775
+        },
+        "2021": {
+          "n": 453,
+          "min": 1214.0,
+          "p05": 1283.0,
+          "p25": 1330.0,
+          "median": 1346.0,
+          "mean": 1352.9426,
+          "p75": 1380.0,
+          "p95": 1418.0,
+          "max": 1457.0,
+          "std": 35.653
+        },
+        "2022": {
+          "n": 719,
+          "min": 1174.0,
+          "p05": 1253.0,
+          "p25": 1283.0,
+          "median": 1314.0,
+          "mean": 1316.5814,
+          "p75": 1354.0,
+          "p95": 1398.0,
+          "max": 1434.0,
+          "std": 54.3081
+        }
+      }
+    },
+    "height_final": {
+      "non_null_value": 4058,
+      "non_null_pct": 100.0,
+      "non_null_date": 4058,
+      "non_null_blue": 4058,
+      "non_null_heritability": 4058,
+      "metadata": {
+        "trait_id": [
+          119
+        ],
+        "trait_name": [
+          "Final height before lodging"
+        ],
+        "method_id": [
+          376
+        ],
+        "method_name": [
+          "QMER method based on P-splines to determine timing of key stages and quantities at defined time points"
+        ],
+        "si_unit": [
+          "m"
+        ],
+        "responsible": [
+          "luroth"
+        ]
+      },
+      "value_stats": {
+        "n": 4058,
+        "min": 0.1403,
+        "p05": 0.6909,
+        "p25": 0.7686,
+        "median": 0.8506,
+        "mean": 0.8569,
+        "p75": 0.9272,
+        "p95": 1.0664,
+        "max": 1.3457,
+        "std": 0.1189
+      },
+      "blue_stats": {
+        "n": 4058,
+        "min": 0.2294,
+        "p05": 0.7158,
+        "p25": 0.7998,
+        "median": 0.876,
+        "mean": 0.8845,
+        "p75": 0.9541,
+        "p95": 1.0947,
+        "max": 1.3311,
+        "std": 0.1187
+      },
+      "heritability_stats": {
+        "n": 4058,
+        "min": 0.9302,
+        "p05": 0.9302,
+        "p25": 0.96,
+        "median": 0.9702,
+        "mean": 0.9675,
+        "p75": 0.9702,
+        "p95": 0.98,
+        "max": 0.98,
+        "std": 0.0114
+      },
+      "by_year": {
+        "2016": {
+          "n": 710,
+          "min": 0.75,
+          "p05": 0.8208,
+          "p25": 0.897,
+          "median": 0.9624,
+          "mean": 0.9881,
+          "p75": 1.0693,
+          "p95": 1.2188,
+          "max": 1.3457,
+          "std": 0.1205
+        },
+        "2017": {
+          "n": 756,
+          "min": 0.5649,
+          "p05": 0.6724,
+          "p25": 0.7334,
+          "median": 0.7971,
+          "mean": 0.8196,
+          "p75": 0.8965,
+          "p95": 1.0254,
+          "max": 1.2861,
+          "std": 0.1106
+        },
+        "2018": {
+          "n": 756,
+          "min": 0.585,
+          "p05": 0.6689,
+          "p25": 0.7192,
+          "median": 0.7737,
+          "mean": 0.7879,
+          "p75": 0.853,
+          "p95": 0.9443,
+          "max": 1.0664,
+          "std": 0.0876
+        },
+        "2019": {
+          "n": 252,
+          "min": 0.6948,
+          "p05": 0.7593,
+          "p25": 0.853,
+          "median": 0.9041,
+          "mean": 0.897,
+          "p75": 0.9478,
+          "p95": 1.0059,
+          "max": 1.1641,
+          "std": 0.0765
+        },
+        "2021": {
+          "n": 792,
+          "min": 0.1403,
+          "p05": 0.7114,
+          "p25": 0.7827,
+          "median": 0.8369,
+          "mean": 0.8349,
+          "p75": 0.8911,
+          "p95": 0.9688,
+          "max": 1.0703,
+          "std": 0.0876
+        },
+        "2022": {
+          "n": 792,
+          "min": 0.6299,
+          "p05": 0.7012,
+          "p25": 0.7778,
+          "median": 0.8513,
+          "mean": 0.8499,
+          "p75": 0.9136,
+          "p95": 1.0068,
+          "max": 1.0898,
+          "std": 0.0926
+        }
+      }
+    }
+  },
+  "yield_comparison": {
+    "both_non_null": 3873,
+    "only_yield_value": 0,
+    "only_yield_adjusted": 0,
+    "pearson_r": 0.921817,
+    "diff_stats_adj_minus_raw": {
+      "n": 3873,
+      "min": -6.3047,
+      "p05": -4.8203,
+      "p25": -4.1094,
+      "median": -3.6094,
+      "mean": -3.5169,
+      "p75": -3.0938,
+      "p95": -2.0938,
+      "max": 0.0,
+      "std": 0.9837
+    },
+    "yield_value_vs_blue_n": 3873,
+    "yield_value_vs_blue_r": 0.815276
+  },
+  "time_series_traits": {
+    "canopy_cover": {
+      "plots_with_data": 4058,
+      "plots_pct": 100.0,
+      "total_observations": 138699,
+      "obs_per_plot_stats": {
+        "n": 4058,
+        "min": 8.0,
+        "p05": 15.0,
+        "p25": 21.0,
+        "median": 35.0,
+        "mean": 34.1792,
+        "p75": 40.0,
+        "p95": 60.0,
+        "max": 61.0,
+        "std": 14.8033
+      },
+      "value_stats_sample": {
+        "n": 50000,
+        "min": 0.0001,
+        "p05": 0.0216,
+        "p25": 0.1032,
+        "median": 0.2546,
+        "mean": 0.3111,
+        "p75": 0.5,
+        "p95": 0.7368,
+        "max": 0.9702,
+        "std": 0.2349
+      },
+      "post_harvest_observations": 0,
+      "dbh_stats": {
+        "n": 138699,
+        "min": 1.0,
+        "p05": 11.0,
+        "p25": 48.0,
+        "median": 93.0,
+        "mean": 102.7333,
+        "p75": 145.0,
+        "p95": 242.0,
+        "max": 265.0,
+        "std": 69.0789
+      },
+      "metadata": {
+        "trait_id": [
+          38
+        ],
+        "trait_name": [
+          "Canopy coverage"
+        ],
+        "method_id": [
+          323
+        ],
+        "method_name": [
+          "Canopy cover calculation based on FIP image and Zenkel et al. segmentation"
+        ],
+        "si_unit": [
+          "%"
+        ],
+        "responsible": [
+          "luroth"
+        ]
+      }
+    },
+    "height": {
+      "plots_with_data": 4058,
+      "plots_pct": 100.0,
+      "total_observations": 143301,
+      "obs_per_plot_stats": {
+        "n": 4058,
+        "min": 21.0,
+        "p05": 21.0,
+        "p25": 22.0,
+        "median": 42.0,
+        "mean": 35.3132,
+        "p75": 44.0,
+        "p95": 47.0,
+        "max": 48.0,
+        "std": 10.7313
+      },
+      "value_stats_sample": {
+        "n": 50000,
+        "min": -0.0962,
+        "p05": 0.0062,
+        "p25": 0.1434,
+        "median": 0.498,
+        "mean": 0.4848,
+        "p75": 0.7847,
+        "p95": 0.9961,
+        "max": 1.8779,
+        "std": 0.3489
+      },
+      "post_harvest_observations": 0,
+      "dbh_stats": {
+        "n": 143301,
+        "min": 1.0,
+        "p05": 10.0,
+        "p25": 38.0,
+        "median": 64.0,
+        "mean": 67.9489,
+        "p75": 96.0,
+        "p95": 130.0,
+        "max": 260.0,
+        "std": 38.7939
+      },
+      "metadata": {
+        "trait_id": [
+          5
+        ],
+        "trait_name": [
+          "Plant height"
+        ],
+        "method_id": [
+          302,
+          304
+        ],
+        "method_name": [
+          "Canopy height extraction from TLS point clouds",
+          "Remote sensing based canopy height extraction"
+        ],
+        "si_unit": [
+          "m"
+        ],
+        "responsible": [
+          "luroth",
+          "knorbert"
+        ]
+      }
+    },
+    "spike_count": {
+      "plots_with_data": 4033,
+      "plots_pct": 99.38,
+      "total_observations": 66829,
+      "obs_per_plot_stats": {
+        "n": 4033,
+        "min": 1.0,
+        "p05": 3.0,
+        "p25": 9.0,
+        "median": 13.0,
+        "mean": 16.5705,
+        "p75": 22.0,
+        "p95": 36.0,
+        "max": 36.0,
+        "std": 10.3866
+      },
+      "value_stats_sample": {
+        "n": 50000,
+        "min": 0.0,
+        "p05": 0.0,
+        "p25": 0.7617,
+        "median": 189.75,
+        "mean": 164.0224,
+        "p75": 264.5,
+        "p95": 409.25,
+        "max": 845.5,
+        "std": 146.0865
+      },
+      "post_harvest_observations": 39,
+      "dbh_stats": {
+        "n": 66829,
+        "min": -1.0,
+        "p05": 6.0,
+        "p25": 22.0,
+        "median": 43.0,
+        "mean": 42.0749,
+        "p75": 60.0,
+        "p95": 78.0,
+        "max": 87.0,
+        "std": 23.3119
+      },
+      "metadata": {
+        "trait_id": [
+          15
+        ],
+        "trait_name": [
+          "Spike number"
+        ],
+        "method_id": [
+          380
+        ],
+        "method_name": [
+          "Wheat head counts with YOLOv5"
+        ],
+        "si_unit": [
+          "1"
+        ],
+        "responsible": [
+          "luroth"
+        ]
+      }
+    },
+    "senescence": {
+      "plots_with_data": 2215,
+      "plots_pct": 54.58,
+      "total_observations": 22688,
+      "obs_per_plot_stats": {
+        "n": 2215,
+        "min": 1.0,
+        "p05": 9.0,
+        "p25": 9.0,
+        "median": 10.0,
+        "mean": 10.2429,
+        "p75": 12.0,
+        "p95": 12.0,
+        "max": 12.0,
+        "std": 1.5778
+      },
+      "value_stats_sample": {
+        "n": 22688,
+        "min": 0.0,
+        "p05": 0.0,
+        "p25": 1.0,
+        "median": 5.0,
+        "mean": 5.3586,
+        "p75": 10.0,
+        "p95": 10.0,
+        "max": 10.0,
+        "std": 4.0205
+      },
+      "post_harvest_observations": 0,
+      "dbh_stats": {
+        "n": 22688,
+        "min": 2.0,
+        "p05": 2.0,
+        "p25": 8.0,
+        "median": 16.0,
+        "mean": 15.3877,
+        "p75": 23.0,
+        "p95": 29.0,
+        "max": 30.0,
+        "std": 8.5099
+      },
+      "metadata": {
+        "trait_id": [
+          102
+        ],
+        "trait_name": [
+          "Canopy senescence in central plot area"
+        ],
+        "method_id": [
+          353
+        ],
+        "method_name": [
+          "Visual canopy greenness scoring"
+        ],
+        "si_unit": [
+          "1"
+        ],
+        "responsible": [
+          "anjonas"
+        ]
+      }
+    }
+  },
+  "dates": {
+    "sowing_to_harvest_days": {
+      "n": 4058,
+      "min": 259.0,
+      "p05": 259.0,
+      "p25": 267.0,
+      "median": 269.0,
+      "mean": 273.034,
+      "p75": 281.0,
+      "p95": 288.0,
+      "max": 288.0,
+      "std": 10.0319
+    },
+    "heading_days_before_harvest": {
+      "n": 2805,
+      "min": 39.0,
+      "p05": 45.0,
+      "p25": 48.0,
+      "median": 51.0,
+      "mean": 51.6624,
+      "p75": 55.0,
+      "p95": 59.0,
+      "max": 62.0,
+      "std": 4.3844
+    },
+    "orig_images_per_plot": {
+      "n": 4058,
+      "min": 23.0,
+      "p05": 24.0,
+      "p25": 28.0,
+      "median": 35.0,
+      "mean": 39.6185,
+      "p75": 49.0,
+      "p95": 63.0,
+      "max": 63.0,
+      "std": 13.0134
+    },
+    "inner_images_per_plot": {
+      "n": 4058,
+      "min": 9.0,
+      "p05": 15.0,
+      "p25": 27.0,
+      "median": 35.0,
+      "mean": 37.7087,
+      "p75": 48.0,
+      "p95": 63.0,
+      "max": 63.0,
+      "std": 14.876
+    },
+    "distinct_img_dates_per_plot": {
+      "n": 4058,
+      "min": 23.0,
+      "p05": 24.0,
+      "p25": 28.0,
+      "median": 35.0,
+      "mean": 39.155,
+      "p75": 48.0,
+      "p95": 61.0,
+      "max": 61.0,
+      "std": 12.4981
+    },
+    "image_days_before_harvest": {
+      "n": 160772,
+      "min": -1.0,
+      "p05": 10.0,
+      "p25": 42.0,
+      "median": 87.0,
+      "mean": 97.3444,
+      "p75": 139.0,
+      "p95": 238.0,
+      "max": 265.0,
+      "std": 68.3526
+    },
+    "image_days_after_sowing": {
+      "n": 160772,
+      "min": 14.0,
+      "p05": 38.0,
+      "p25": 134.0,
+      "median": 186.0,
+      "mean": 177.146,
+      "p75": 231.0,
+      "p95": 266.0,
+      "max": 282.0,
+      "std": 66.7644
+    },
+    "by_year_inner_imgs_per_plot": {
+      "2016": {
+        "n": 710,
+        "min": 26.0,
+        "p05": 31.0,
+        "p25": 35.0,
+        "median": 36.0,
+        "mean": 36.0085,
+        "p75": 38.0,
+        "p95": 38.0,
+        "max": 39.0,
+        "std": 2.4077
+      },
+      "2017": {
+        "n": 756,
+        "min": 9.0,
+        "p05": 11.0,
+        "p25": 15.0,
+        "median": 19.0,
+        "mean": 19.2249,
+        "p75": 23.0,
+        "p95": 27.0,
+        "max": 29.0,
+        "std": 5.1945
+      },
+      "2018": {
+        "n": 756,
+        "min": 12.0,
+        "p05": 25.0,
+        "p25": 27.0,
+        "median": 27.0,
+        "mean": 28.1296,
+        "p75": 30.0,
+        "p95": 31.0,
+        "max": 31.0,
+        "std": 2.6498
+      },
+      "2019": {
+        "n": 252,
+        "min": 20.0,
+        "p05": 21.0,
+        "p25": 21.0,
+        "median": 26.0,
+        "mean": 25.5754,
+        "p75": 28.0,
+        "p95": 32.0,
+        "max": 34.0,
+        "std": 3.751
+      },
+      "2021": {
+        "n": 792,
+        "min": 56.0,
+        "p05": 59.0,
+        "p25": 59.0,
+        "median": 61.0,
+        "mean": 60.9659,
+        "p75": 63.0,
+        "p95": 63.0,
+        "max": 63.0,
+        "std": 1.7303
+      },
+      "2022": {
+        "n": 792,
+        "min": 36.0,
+        "p05": 44.0,
+        "p25": 45.0,
+        "median": 47.0,
+        "mean": 46.6237,
+        "p75": 49.0,
+        "p95": 50.0,
+        "max": 51.0,
+        "std": 2.2397
+      }
+    },
+    "by_year_dbh": {
+      "2016": {
+        "n": 26237,
+        "min": 6.0,
+        "p05": 16.0,
+        "p25": 71.0,
+        "median": 156.0,
+        "mean": 145.5395,
+        "p75": 226.0,
+        "p95": 254.0,
+        "max": 261.0,
+        "std": 79.9389
+      },
+      "2017": {
+        "n": 19717,
+        "min": -1.0,
+        "p05": 6.0,
+        "p25": 29.0,
+        "median": 69.0,
+        "mean": 75.7625,
+        "p75": 111.0,
+        "p95": 209.0,
+        "max": 230.0,
+        "std": 54.5502
+      },
+      "2018": {
+        "n": 21642,
+        "min": 11.0,
+        "p05": 14.0,
+        "p25": 32.0,
+        "median": 60.0,
+        "mean": 75.5508,
+        "p75": 112.0,
+        "p95": 170.0,
+        "max": 212.0,
+        "std": 52.865
+      },
+      "2019": {
+        "n": 7451,
+        "min": 5.0,
+        "p05": 8.0,
+        "p25": 59.0,
+        "median": 116.0,
+        "mean": 114.6431,
+        "p75": 151.0,
+        "p95": 260.0,
+        "max": 265.0,
+        "std": 70.3806
+      },
+      "2021": {
+        "n": 48451,
+        "min": 3.0,
+        "p05": 8.0,
+        "p25": 41.0,
+        "median": 78.0,
+        "mean": 88.3839,
+        "p75": 126.0,
+        "p95": 224.0,
+        "max": 258.0,
+        "std": 61.3874
+      },
+      "2022": {
+        "n": 37274,
+        "min": 1.0,
+        "p05": 8.0,
+        "p25": 41.0,
+        "median": 85.0,
+        "mean": 95.6795,
+        "p75": 134.0,
+        "p95": 229.0,
+        "max": 242.0,
+        "std": 65.1529
+      }
+    },
+    "by_year_img_date_window": {
+      "2016": {
+        "min_img_date": "2015-11-09",
+        "max_img_date": "2016-07-21"
+      },
+      "2017": {
+        "min_img_date": "2016-11-30",
+        "max_img_date": "2017-07-19"
+      },
+      "2018": {
+        "min_img_date": "2017-12-13",
+        "max_img_date": "2018-07-02"
+      },
+      "2019": {
+        "min_img_date": "2018-10-31",
+        "max_img_date": "2019-07-18"
+      },
+      "2021": {
+        "min_img_date": "2020-11-13",
+        "max_img_date": "2021-07-26"
+      },
+      "2022": {
+        "min_img_date": "2021-11-19",
+        "max_img_date": "2022-07-18"
+      }
+    },
+    "cutoff_coverage_days_before_harvest": {
+      "0": {
+        "plots_with_ge1_img": 4058,
+        "plots_total_with_harvest": 4058,
+        "imgs_before_cutoff": 160718
+      },
+      "7": {
+        "plots_with_ge1_img": 4058,
+        "plots_total_with_harvest": 4058,
+        "imgs_before_cutoff": 155671
+      },
+      "14": {
+        "plots_with_ge1_img": 4058,
+        "plots_total_with_harvest": 4058,
+        "imgs_before_cutoff": 148857
+      },
+      "21": {
+        "plots_with_ge1_img": 4058,
+        "plots_total_with_harvest": 4058,
+        "imgs_before_cutoff": 140824
+      },
+      "30": {
+        "plots_with_ge1_img": 4058,
+        "plots_total_with_harvest": 4058,
+        "imgs_before_cutoff": 130983
+      },
+      "45": {
+        "plots_with_ge1_img": 4058,
+        "plots_total_with_harvest": 4058,
+        "imgs_before_cutoff": 118050
+      },
+      "60": {
+        "plots_with_ge1_img": 4058,
+        "plots_total_with_harvest": 4058,
+        "imgs_before_cutoff": 101827
+      },
+      "75": {
+        "plots_with_ge1_img": 4058,
+        "plots_total_with_harvest": 4058,
+        "imgs_before_cutoff": 88980
+      },
+      "90": {
+        "plots_with_ge1_img": 4058,
+        "plots_total_with_harvest": 4058,
+        "imgs_before_cutoff": 78087
+      }
+    }
+  },
+  "coordinates": {
+    "lat_non_null": 4058,
+    "lon_non_null": 4058,
+    "lat_min": 966418.362235779,
+    "lat_max": 966611.038833605,
+    "lon_min": 5984347.34453615,
+    "lon_max": 5984552.80306732,
+    "unique_lat_lon_pairs": 4058,
+    "unique_lat_lon_rounded_3dp": 4058,
+    "lot_centroids": [
+      {
+        "harvest_year": 2016,
+        "lot": 3,
+        "plots": 355,
+        "lat_mean": 966527.694699,
+        "lon_mean": 5984520.857729
+      },
+      {
+        "harvest_year": 2016,
+        "lot": 4,
+        "plots": 355,
+        "lat_mean": 966501.703951,
+        "lon_mean": 5984379.559156
+      },
+      {
+        "harvest_year": 2017,
+        "lot": 2,
+        "plots": 378,
+        "lat_mean": 966488.565971,
+        "lon_mean": 5984471.532797
+      },
+      {
+        "harvest_year": 2017,
+        "lot": 6,
+        "plots": 378,
+        "lat_mean": 966577.722144,
+        "lon_mean": 5984475.232451
+      },
+      {
+        "harvest_year": 2018,
+        "lot": 1,
+        "plots": 378,
+        "lat_mean": 966451.746131,
+        "lon_mean": 5984425.373057
+      },
+      {
+        "harvest_year": 2018,
+        "lot": 3,
+        "plots": 378,
+        "lat_mean": 966524.356237,
+        "lon_mean": 5984516.213897
+      },
+      {
+        "harvest_year": 2019,
+        "lot": 2,
+        "plots": 126,
+        "lat_mean": 966488.394891,
+        "lon_mean": 5984471.174887
+      },
+      {
+        "harvest_year": 2019,
+        "lot": 4,
+        "plots": 126,
+        "lat_mean": 966503.451546,
+        "lon_mean": 5984382.249088
+      },
+      {
+        "harvest_year": 2021,
+        "lot": 3,
+        "plots": 396,
+        "lat_mean": 966525.072153,
+        "lon_mean": 5984517.09698
+      },
+      {
+        "harvest_year": 2021,
+        "lot": 4,
+        "plots": 396,
+        "lat_mean": 966503.027422,
+        "lon_mean": 5984381.58129
+      },
+      {
+        "harvest_year": 2022,
+        "lot": 2,
+        "plots": 396,
+        "lat_mean": 966487.762113,
+        "lon_mean": 5984470.594947
+      },
+      {
+        "harvest_year": 2022,
+        "lot": 5,
+        "plots": 396,
+        "lat_mean": 966539.804832,
+        "lon_mean": 5984427.766746
+      }
+    ]
+  },
+  "weather": {
+    "temperature_air_10cm": {
+      "non_empty_plots": 4058,
+      "non_empty_pct": 100.0,
+      "len_per_plot_stats": {
+        "n": 4058,
+        "min": 8760.0,
+        "p05": 8760.0,
+        "p25": 8760.0,
+        "median": 8760.0,
+        "mean": 8764.1991,
+        "p75": 8760.0,
+        "p95": 8784.0,
+        "max": 8784.0,
+        "std": 9.1196
+      },
+      "date_range": {
+        "min": "2015-09-01",
+        "max": "2022-08-31"
+      },
+      "distinct_times_sample": [
+        "00:00:00",
+        "01:00:00",
+        "02:00:00",
+        "03:00:00",
+        "04:00:00",
+        "05:00:00",
+        "06:00:00",
+        "07:00:00",
+        "08:00:00",
+        "09:00:00",
+        "10:00:00",
+        "11:00:00",
+        "12:00:00",
+        "13:00:00",
+        "14:00:00",
+        "15:00:00",
+        "16:00:00",
+        "17:00:00",
+        "18:00:00",
+        "19:00:00",
+        "20:00:00",
+        "21:00:00",
+        "22:00:00",
+        "23:00:00"
+      ],
+      "distinct_times_count_sample": 24,
+      "years_captured": [
+        "2016",
+        "2017",
+        "2018",
+        "2019",
+        "2021",
+        "2022"
+      ],
+      "sample_daily_days": 2191,
+      "sample_daily_stats": {
+        "n": 2191,
+        "min": -10.1872,
+        "p05": -1.7002,
+        "p25": 3.0249,
+        "median": 8.8245,
+        "mean": 9.2463,
+        "p75": 15.8542,
+        "p95": 21.2207,
+        "max": 26.751,
+        "std": 7.5206
+      }
+    },
+    "temperature_air_200cm": {
+      "non_empty_plots": 4058,
+      "non_empty_pct": 100.0,
+      "len_per_plot_stats": {
+        "n": 4058,
+        "min": 8760.0,
+        "p05": 8760.0,
+        "p25": 8760.0,
+        "median": 8760.0,
+        "mean": 8764.1991,
+        "p75": 8760.0,
+        "p95": 8784.0,
+        "max": 8784.0,
+        "std": 9.1196
+      },
+      "date_range": {
+        "min": "2015-09-01",
+        "max": "2022-08-31"
+      },
+      "distinct_times_sample": [
+        "00:00:00",
+        "01:00:00",
+        "02:00:00",
+        "03:00:00",
+        "04:00:00",
+        "05:00:00",
+        "06:00:00",
+        "07:00:00",
+        "08:00:00",
+        "09:00:00",
+        "10:00:00",
+        "11:00:00",
+        "12:00:00",
+        "13:00:00",
+        "14:00:00",
+        "15:00:00",
+        "16:00:00",
+        "17:00:00",
+        "18:00:00",
+        "19:00:00",
+        "20:00:00",
+        "21:00:00",
+        "22:00:00",
+        "23:00:00"
+      ],
+      "distinct_times_count_sample": 24,
+      "years_captured": [
+        "2016",
+        "2017",
+        "2018",
+        "2019",
+        "2021",
+        "2022"
+      ],
+      "sample_daily_days": 2191,
+      "sample_daily_stats": {
+        "n": 2191,
+        "min": -10.0833,
+        "p05": -1.3,
+        "p25": 3.8708,
+        "median": 9.7288,
+        "mean": 10.0005,
+        "p75": 16.4043,
+        "p95": 21.9134,
+        "max": 27.1133,
+        "std": 7.5957
+      }
+    },
+    "temperature_soil_5cm": {
+      "non_empty_plots": 4058,
+      "non_empty_pct": 100.0,
+      "len_per_plot_stats": {
+        "n": 4058,
+        "min": 8760.0,
+        "p05": 8760.0,
+        "p25": 8760.0,
+        "median": 8760.0,
+        "mean": 8764.1991,
+        "p75": 8760.0,
+        "p95": 8784.0,
+        "max": 8784.0,
+        "std": 9.1196
+      },
+      "date_range": {
+        "min": "2015-09-01",
+        "max": "2022-08-31"
+      },
+      "distinct_times_sample": [
+        "00:00:00",
+        "01:00:00",
+        "02:00:00",
+        "03:00:00",
+        "04:00:00",
+        "05:00:00",
+        "06:00:00",
+        "07:00:00",
+        "08:00:00",
+        "09:00:00",
+        "10:00:00",
+        "11:00:00",
+        "12:00:00",
+        "13:00:00",
+        "14:00:00",
+        "15:00:00",
+        "16:00:00",
+        "17:00:00",
+        "18:00:00",
+        "19:00:00",
+        "20:00:00",
+        "21:00:00",
+        "22:00:00",
+        "23:00:00"
+      ],
+      "distinct_times_count_sample": 24,
+      "years_captured": [
+        "2016",
+        "2017",
+        "2018",
+        "2019",
+        "2021",
+        "2022"
+      ],
+      "sample_daily_days": 2191,
+      "sample_daily_stats": {
+        "n": 2191,
+        "min": -1.5708,
+        "p05": 1.6791,
+        "p25": 5.0749,
+        "median": 11.4583,
+        "mean": 12.0172,
+        "p75": 19.0345,
+        "p95": 23.5163,
+        "max": 28.2819,
+        "std": 7.4841
+      }
+    },
+    "humidity_air_10cm": {
+      "non_empty_plots": 4058,
+      "non_empty_pct": 100.0,
+      "len_per_plot_stats": {
+        "n": 4058,
+        "min": 8760.0,
+        "p05": 8760.0,
+        "p25": 8760.0,
+        "median": 8760.0,
+        "mean": 8764.1991,
+        "p75": 8760.0,
+        "p95": 8784.0,
+        "max": 8784.0,
+        "std": 9.1196
+      },
+      "date_range": {
+        "min": "2015-09-01",
+        "max": "2022-08-31"
+      },
+      "distinct_times_sample": [
+        "00:00:00",
+        "01:00:00",
+        "02:00:00",
+        "03:00:00",
+        "04:00:00",
+        "05:00:00",
+        "06:00:00",
+        "07:00:00",
+        "08:00:00",
+        "09:00:00",
+        "10:00:00",
+        "11:00:00",
+        "12:00:00",
+        "13:00:00",
+        "14:00:00",
+        "15:00:00",
+        "16:00:00",
+        "17:00:00",
+        "18:00:00",
+        "19:00:00",
+        "20:00:00",
+        "21:00:00",
+        "22:00:00",
+        "23:00:00"
+      ],
+      "distinct_times_count_sample": 24,
+      "years_captured": [
+        "2017",
+        "2018",
+        "2019",
+        "2021",
+        "2022"
+      ],
+      "sample_daily_days": 1517,
+      "sample_daily_stats": {
+        "n": 1517,
+        "min": 49.7116,
+        "p05": 63.6328,
+        "p25": 75.8906,
+        "median": 85.2161,
+        "mean": 83.6268,
+        "p75": 92.5391,
+        "p95": 98.2396,
+        "max": 100.0,
+        "std": 10.8807
+      }
+    },
+    "humidity_air_200cm": {
+      "non_empty_plots": 4058,
+      "non_empty_pct": 100.0,
+      "len_per_plot_stats": {
+        "n": 4058,
+        "min": 8760.0,
+        "p05": 8760.0,
+        "p25": 8760.0,
+        "median": 8760.0,
+        "mean": 8764.1991,
+        "p75": 8760.0,
+        "p95": 8784.0,
+        "max": 8784.0,
+        "std": 9.1196
+      },
+      "date_range": {
+        "min": "2015-09-01",
+        "max": "2022-08-31"
+      },
+      "distinct_times_sample": [
+        "00:00:00",
+        "01:00:00",
+        "02:00:00",
+        "03:00:00",
+        "04:00:00",
+        "05:00:00",
+        "06:00:00",
+        "07:00:00",
+        "08:00:00",
+        "09:00:00",
+        "10:00:00",
+        "11:00:00",
+        "12:00:00",
+        "13:00:00",
+        "14:00:00",
+        "15:00:00",
+        "16:00:00",
+        "17:00:00",
+        "18:00:00",
+        "19:00:00",
+        "20:00:00",
+        "21:00:00",
+        "22:00:00",
+        "23:00:00"
+      ],
+      "distinct_times_count_sample": 24,
+      "years_captured": [
+        "2016",
+        "2017",
+        "2018",
+        "2019",
+        "2021",
+        "2022"
+      ],
+      "sample_daily_days": 2191,
+      "sample_daily_stats": {
+        "n": 2191,
+        "min": 47.4154,
+        "p05": 60.9831,
+        "p25": 75.168,
+        "median": 85.1901,
+        "mean": 83.213,
+        "p75": 93.4609,
+        "p95": 99.401,
+        "max": 100.0,
+        "std": 12.1203
+      }
+    },
+    "precipitation_200cm": {
+      "non_empty_plots": 4058,
+      "non_empty_pct": 100.0,
+      "len_per_plot_stats": {
+        "n": 4058,
+        "min": 8760.0,
+        "p05": 8760.0,
+        "p25": 8760.0,
+        "median": 8760.0,
+        "mean": 8764.1991,
+        "p75": 8760.0,
+        "p95": 8784.0,
+        "max": 8784.0,
+        "std": 9.1196
+      },
+      "date_range": {
+        "min": "2015-09-01",
+        "max": "2022-08-31"
+      },
+      "distinct_times_sample": [
+        "00:00:00",
+        "01:00:00",
+        "02:00:00",
+        "03:00:00",
+        "04:00:00",
+        "05:00:00",
+        "06:00:00",
+        "07:00:00",
+        "08:00:00",
+        "09:00:00",
+        "10:00:00",
+        "11:00:00",
+        "12:00:00",
+        "13:00:00",
+        "14:00:00",
+        "15:00:00",
+        "16:00:00",
+        "17:00:00",
+        "18:00:00",
+        "19:00:00",
+        "20:00:00",
+        "21:00:00",
+        "22:00:00",
+        "23:00:00"
+      ],
+      "distinct_times_count_sample": 24,
+      "years_captured": [
+        "2016",
+        "2017",
+        "2018",
+        "2019",
+        "2021",
+        "2022"
+      ],
+      "sample_daily_days": 2191,
+      "sample_daily_stats": {
+        "n": 2191,
+        "min": 0.0,
+        "p05": 0.0,
+        "p25": 0.0,
+        "median": 0.0,
+        "mean": 2.9218,
+        "p75": 2.6003,
+        "p95": 15.3984,
+        "max": 68.4016,
+        "std": 6.5336
+      }
+    },
+    "irradiance_solar_200cm": {
+      "non_empty_plots": 4058,
+      "non_empty_pct": 100.0,
+      "len_per_plot_stats": {
+        "n": 4058,
+        "min": 8760.0,
+        "p05": 8760.0,
+        "p25": 8760.0,
+        "median": 8760.0,
+        "mean": 8764.1991,
+        "p75": 8760.0,
+        "p95": 8784.0,
+        "max": 8784.0,
+        "std": 9.1196
+      },
+      "date_range": {
+        "min": "2015-09-01",
+        "max": "2022-08-31"
+      },
+      "distinct_times_sample": [
+        "00:00:00",
+        "01:00:00",
+        "02:00:00",
+        "03:00:00",
+        "04:00:00",
+        "05:00:00",
+        "06:00:00",
+        "07:00:00",
+        "08:00:00",
+        "09:00:00",
+        "10:00:00",
+        "11:00:00",
+        "12:00:00",
+        "13:00:00",
+        "14:00:00",
+        "15:00:00",
+        "16:00:00",
+        "17:00:00",
+        "18:00:00",
+        "19:00:00",
+        "20:00:00",
+        "21:00:00",
+        "22:00:00",
+        "23:00:00"
+      ],
+      "distinct_times_count_sample": 24,
+      "years_captured": [
+        "2016",
+        "2017",
+        "2018",
+        "2019",
+        "2021",
+        "2022"
+      ],
+      "sample_daily_days": 2191,
+      "sample_daily_stats": {
+        "n": 2191,
+        "min": 7.1413,
+        "p05": 21.0173,
+        "p25": 59.4277,
+        "median": 129.7365,
+        "mean": 150.2283,
+        "p75": 232.9513,
+        "p95": 333.9596,
+        "max": 374.7046,
+        "std": 101.7371
+      }
+    }
+  },
+  "weather_uniqueness_check": {
+    "file_checked": "train-00000-of-00007.parquet",
+    "signatures_per_yearsite_temp200": {
+      "FPWW012": 1
+    }
+  },
+  "genotypes_and_checks": {
+    "unique_genotypes": 904,
+    "genotypes_in_multiple_plots": 867,
+    "genotypes_in_multiple_years": 391,
+    "genotypes_in_multiple_splits": 293,
+    "top_genotypes_by_plot_count": [
+      {
+        "genotype_id": "c0d1d3d29c35f62e37371a9bbf7505f71f58323844217b27719166bc39cc337a",
+        "plot_rows": 90,
+        "years_present": 6,
+        "splits_present": 2
+      },
+      {
+        "genotype_id": "f5d050885e485acd912f772b0327fbf409be57e103bce988fb4a9f816b192e81",
+        "plot_rows": 66,
+        "years_present": 5,
+        "splits_present": 2
+      },
+      {
+        "genotype_id": "307bac44d4847dcfb57fa754108ec00b9e8ee9d24d215e55f07e592758413cac",
+        "plot_rows": 60,
+        "years_present": 5,
+        "splits_present": 2
+      },
+      {
+        "genotype_id": "a6ed815e0372d7e5b2701f927c0899aeb9dac1548f16a215faa70990353e6b14",
+        "plot_rows": 48,
+        "years_present": 5,
+        "splits_present": 2
+      },
+      {
+        "genotype_id": "38167a386a55f036149239e943f5006a98eca8906b086fe1a74ca48f72089753",
+        "plot_rows": 44,
+        "years_present": 6,
+        "splits_present": 2
+      },
+      {
+        "genotype_id": "65f032ac1ab69d3d436c03941ad50649b679f6e856698a5813a85d387e31551b",
+        "plot_rows": 36,
+        "years_present": 6,
+        "splits_present": 2
+      },
+      {
+        "genotype_id": "fb6d1709a811bfe80dfbf4d5a17b38231de47dd3b38224eaccdef6bb80fa1ec4",
+        "plot_rows": 25,
+        "years_present": 2,
+        "splits_present": 1
+      },
+      {
+        "genotype_id": "d89f304d8f4ef7d442c4ff6152a12c60f787d7ae728fb3845d838c490efa7748",
+        "plot_rows": 22,
+        "years_present": 4,
+        "splits_present": 3
+      },
+      {
+        "genotype_id": "389a6ea834a6a68f9de1644a29045271b13759f6b06214ba6d890f5ea744e75a",
+        "plot_rows": 22,
+        "years_present": 6,
+        "splits_present": 2
+      },
+      {
+        "genotype_id": "314b0dc3c06fedfd9f2532d93f19cb5d723be4a3bb127c5857f22a1272d05679",
+        "plot_rows": 20,
+        "years_present": 6,
+        "splits_present": 3
+      },
+      {
+        "genotype_id": "54f72a20a7bdea5297ef105eb407e1db11e7a20495fd4e4e7d31c6bcaf8e529f",
+        "plot_rows": 20,
+        "years_present": 6,
+        "splits_present": 4
+      },
+      {
+        "genotype_id": "097e1f54829a31a127d7f5e03ac51e3339ce8e0d4d2e0f7431f6bf59e801be98",
+        "plot_rows": 18,
+        "years_present": 6,
+        "splits_present": 2
+      },
+      {
+        "genotype_id": "de1c0482b1ba0a3a189462ae17d0fa589ce6b44070ea8980ea2562effe82639a",
+        "plot_rows": 18,
+        "years_present": 6,
+        "splits_present": 4
+      },
+      {
+        "genotype_id": "9afe60fcd9686b6a3b15e0dced6f9299abe3654887679e693ae03de98df4bb03",
+        "plot_rows": 16,
+        "years_present": 6,
+        "splits_present": 2
+      },
+      {
+        "genotype_id": "05e1899ffd666c40083e74c082b1040aa73aa2891b40476e0ca734755ea71dfa",
+        "plot_rows": 16,
+        "years_present": 6,
+        "splits_present": 2
+      }
+    ],
+    "split_genotype_overlap_with_train": {
+      "test_environment": {
+        "unique_genotypes": 48,
+        "overlap_with_train": 43,
+        "pct_in_train": 89.58
+      },
+      "test_genotype": {
+        "unique_genotypes": 30,
+        "overlap_with_train": 0,
+        "pct_in_train": 0.0
+      },
+      "test_genotype_environment": {
+        "unique_genotypes": 30,
+        "overlap_with_train": 0,
+        "pct_in_train": 0.0
+      },
+      "test_plot": {
+        "unique_genotypes": 164,
+        "overlap_with_train": 164,
+        "pct_in_train": 100.0
+      },
+      "train": {
+        "unique_genotypes": 849,
+        "overlap_with_train": 849,
+        "pct_in_train": 100.0
+      },
+      "validation": {
+        "unique_genotypes": 183,
+        "overlap_with_train": 162,
+        "pct_in_train": 88.52
+      }
+    },
+    "checks": {
+      "spatial_check_distribution": [
+        {
+          "spatial_check": 0,
+          "len": 3753
+        },
+        {
+          "spatial_check": 1,
+          "len": 305
+        }
+      ],
+      "plots_with_spatial_check_gt0": 305,
+      "check_genotypes_unique": 7,
+      "check_top_genotypes": [
+        {
+          "spatial_check": 1,
+          "genotype_id": "c0d1d3d29c35f62e37371a9bbf7505f71f58323844217b27719166bc39cc337a",
+          "plots": 84,
+          "years": [
+            2016,
+            2017,
+            2018,
+            2019
+          ]
+        },
+        {
+          "spatial_check": 1,
+          "genotype_id": "f5d050885e485acd912f772b0327fbf409be57e103bce988fb4a9f816b192e81",
+          "plots": 60,
+          "years": [
+            2017,
+            2018,
+            2019,
+            2021
+          ]
+        },
+        {
+          "spatial_check": 1,
+          "genotype_id": "307bac44d4847dcfb57fa754108ec00b9e8ee9d24d215e55f07e592758413cac",
+          "plots": 49,
+          "years": [
+            2019,
+            2021,
+            2022
+          ]
+        },
+        {
+          "spatial_check": 1,
+          "genotype_id": "38167a386a55f036149239e943f5006a98eca8906b086fe1a74ca48f72089753",
+          "plots": 38,
+          "years": [
+            2017,
+            2018,
+            2019
+          ]
+        },
+        {
+          "spatial_check": 1,
+          "genotype_id": "a6ed815e0372d7e5b2701f927c0899aeb9dac1548f16a215faa70990353e6b14",
+          "plots": 36,
+          "years": [
+            2021,
+            2022
+          ]
+        },
+        {
+          "spatial_check": 1,
+          "genotype_id": "fb6d1709a811bfe80dfbf4d5a17b38231de47dd3b38224eaccdef6bb80fa1ec4",
+          "plots": 20,
+          "years": [
+            2022
+          ]
+        },
+        {
+          "spatial_check": 1,
+          "genotype_id": "65f032ac1ab69d3d436c03941ad50649b679f6e856698a5813a85d387e31551b",
+          "plots": 18,
+          "years": [
+            2021
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,775 @@
+{
+  "meta": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1093/gigascience/giaf051&format=json&resultType=core",
+    "final_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1093/gigascience/giaf051&format=json&resultType=core",
+    "status_code": 200,
+    "fetched_at_utc": "2026-12-25T03:39:39.441436+00:00"
+  },
+  "data": {
+    "version": "6.9",
+    "hitCount": 1,
+    "request": {
+      "queryString": "DOI:10.1093/gigascience/giaf051",
+      "resultType": "core",
+      "cursorMark": "*",
+      "pageSize": 25,
+      "sort": "",
+      "synonym": false
+    },
+    "resultList": {
+      "result": [
+        {
+          "id": "40498535",
+          "source": "MED",
+          "pmid": "40498535",
+          "pmcid": "PMC12153353",
+          "fullTextIdList": {
+            "fullTextId": [
+              "PMC12153353"
+            ]
+          },
+          "doi": "10.1093/gigascience/giaf051",
+          "title": "The FIP 1.0 Data Set: Highly resolved annotated image time series of 4,000 wheat plots grown in 6 years.",
+          "authorString": "Roth L, Boss M, Kirchgessner N, Aasen H, Aguirre-Cuellar BP, Akiina PPA, Anderegg J, Castillo JG, Chen X, Corrado S, Cybulski K, Keller B, Göbel Kortstee S, Kronenberg L, Liebisch F, Nousi P, Oppliger C, Perich G, Pfeifer J, Yu K, Storni N, Tschurr F, Treier S, Volpi M, Zellweger H, Zumsteg O, Hund A, Walter A.",
+          "authorList": {
+            "author": [
+              {
+                "fullName": "Roth L",
+                "lastName": "Roth",
+                "firstName": "Lukas",
+                "initials": "L",
+                "authorId": {
+                  "type": "ORCID",
+                  "value": "0000-0003-1435-9535"
+                },
+                "authorAffiliationDetailsList": {
+                  "authorAffiliation": [
+                    {
+                      "affiliation": "ETH Zürich, Institute of Agricultural Sciences, 8092 Zürich, Switzerland."
+                    }
+                  ]
+                }
+              },
+              {
+                "fullName": "Boss M",
+                "lastName": "Boss",
+                "firstName": "Mike",
+                "initials": "M",
+                "authorId": {
+                  "type": "ORCID",
+                  "value": "0000-0002-7234-3796"
+                },
+                "authorAffiliationDetailsList": {
+                  "authorAffiliation": [
+                    {
+                      "affiliation": "ETH Zürich, Institute of Agricultural Sciences, 8092 Zürich, Switzerland."
+                    }
+                  ]
+                }
+              },
+              {
+                "fullName": "Kirchgessner N",
+                "lastName": "Kirchgessner",
+                "firstName": "Norbert",
+                "initials": "N",
+                "authorId": {
+                  "type": "ORCID",
+                  "value": "0000-0001-8517-6555"
+                },
+                "authorAffiliationDetailsList": {
+                  "authorAffiliation": [
+                    {
+                      "affiliation": "ETH Zürich, Institute of Agricultural Sciences, 8092 Zürich, Switzerland."
+                    }
+                  ]
+                }
+              },
+              {
+                "fullName": "Aasen H",
+                "lastName": "Aasen",
+                "firstName": "Helge",
+                "initials": "H",
+                "authorId": {
+                  "type": "ORCID",
+                  "value": "0000-0003-4343-0476"
+                },
+                "authorAffiliationDetailsList": {
+                  "authorAffiliation": [
+                    {
+                      "affiliation": "ETH Zürich, Institute of Agricultural Sciences, 8092 Zürich, Switzerland."
+                    }
+                  ]
+                }
+              },
+              {
+                "fullName": "Aguirre-Cuellar BP",
+                "lastName": "Aguirre-Cuellar",
+                "firstName": "Brenda Patricia",
+                "initials": "BP",
+                "authorId": {
+                  "type": "ORCID",
+                  "value": "0000-0002-0991-6205"
+                },
+                "authorAffiliationDetailsList": {
+                  "authorAffiliation": [
+                    {
+                      "affiliation": "ETH Zürich, Institute of Agricultural Sciences, 8092 Zürich, Switzerland."
+                    }
+                  ]
+                }
+              },
+              {
+                "fullName": "Akiina PPA",
+                "lastName": "Akiina",
+                "firstName": "Price Pius Atuah",
+                "initials": "PPA",
+                "authorId": {
+                  "type": "ORCID",
+                  "value": "0009-0004-2449-1729"
+                },
+                "authorAffiliationDetailsList": {
+                  "authorAffiliation": [
+                    {
+                      "affiliation": "ETH Zürich, Institute of Agricultural Sciences, 8092 Zürich, Switzerland."
+                    }
+                  ]
+                }
+              },
+              {
+                "fullName": "Anderegg J",
+                "lastName": "Anderegg",
+                "firstName": "Jonas",
+                "initials": "J",
+                "authorId": {
+                  "type": "ORCID",
+                  "value": "0000-0002-3345-4696"
+                },
+                "authorAffiliationDetailsList": {
+                  "authorAffiliation": [
+                    {
+                      "affiliation": "ETH Zürich, Institute of Agricultural Sciences, 8092 Zürich, Switzerland."
+                    }
+                  ]
+                }
+              },
+              {
+                "fullName": "Castillo JG",
+                "lastName": "Castillo",
+                "firstName": "Joaquin Gajardo",
+                "initials": "JG",
+                "authorId": {
+                  "type": "ORCID",
+                  "value": "0000-0001-9144-4384"
+                },
+                "authorAffiliationDetailsList": {
+                  "authorAffiliation": [
+                    {
+                      "affiliation": "ETH Zürich, Institute of Agricultural Sciences, 8092 Zürich, Switzerland."
+                    }
+                  ]
+                }
+              },
+              {
+                "fullName": "Chen X",
+                "lastName": "Chen",
+                "firstName": "Xiaoran",
+                "initials": "X",
+                "authorId": {
+                  "type": "ORCID",
+                  "value": "0000-0002-8314-4047"
+                },
+                "authorAffiliationDetailsList": {
+                  "authorAffiliation": [
+                    {
+                      "affiliation": "ETH Zürich and EPFL, Swiss Data Science Center, 8092 Zürich and 1015 Lausanne, Switzerland."
+                    }
+                  ]
+                }
+              },
+              {
+                "fullName": "Corrado S",
+                "lastName": "Corrado",
+                "firstName": "Simon",
+                "initials": "S",
+                "authorAffiliationDetailsList": {
+                  "authorAffiliation": [
+                    {
+                      "affiliation": "ETH Zürich, Institute of Agricultural Sciences, 8092 Zürich, Switzerland."
+                    }
+                  ]
+                }
+              },
+              {
+                "fullName": "Cybulski K",
+                "lastName": "Cybulski",
+                "firstName": "Krzysztof",
+                "initials": "K",
+                "authorAffiliationDetailsList": {
+                  "authorAffiliation": [
+                    {
+                      "affiliation": "ETH Zürich, Institute of Agricultural Sciences, 8092 Zürich, Switzerland."
+                    }
+                  ]
+                }
+              },
+              {
+                "fullName": "Keller B",
+                "lastName": "Keller",
+                "firstName": "Beat",
+                "initials": "B",
+                "authorId": {
+                  "type": "ORCID",
+                  "value": "0000-0001-5852-6660"
+                },
+                "authorAffiliationDetailsList": {
+                  "authorAffiliation": [
+                    {
+                      "affiliation": "ETH Zürich, Institute of Agricultural Sciences, 8092 Zürich, Switzerland."
+                    }
+                  ]
+                }
+              },
+              {
+                "fullName": "Göbel Kortstee S",
+                "lastName": "Göbel Kortstee",
+                "firstName": "Stefan",
+                "initials": "S",
+                "authorAffiliationDetailsList": {
+                  "authorAffiliation": [
+                    {
+                      "affiliation": "ETH Zürich, Institute of Agricultural Sciences, 8092 Zürich, Switzerland."
+                    }
+                  ]
+                }
+              },
+              {
+                "fullName": "Kronenberg L",
+                "lastName": "Kronenberg",
+                "firstName": "Lukas",
+                "initials": "L",
+                "authorId": {
+                  "type": "ORCID",
+                  "value": "0000-0002-2840-7676"
+                },
+                "authorAffiliationDetailsList": {
+                  "authorAffiliation": [
+                    {
+                      "affiliation": "ETH Zürich, Institute of Agricultural Sciences, 8092 Zürich, Switzerland."
+                    }
+                  ]
+                }
+              },
+              {
+                "fullName": "Liebisch F",
+                "lastName": "Liebisch",
+                "firstName": "Frank",
+                "initials": "F",
+                "authorId": {
+                  "type": "ORCID",
+                  "value": "0000-0003-0000-7491"
+                },
+                "authorAffiliationDetailsList": {
+                  "authorAffiliation": [
+                    {
+                      "affiliation": "ETH Zürich, Institute of Agricultural Sciences, 8092 Zürich, Switzerland."
+                    }
+                  ]
+                }
+              },
+              {
+                "fullName": "Nousi P",
+                "lastName": "Nousi",
+                "firstName": "Paraskevi",
+                "initials": "P",
+                "authorId": {
+                  "type": "ORCID",
+                  "value": "0000-0002-3087-3174"
+                },
+                "authorAffiliationDetailsList": {
+                  "authorAffiliation": [
+                    {
+                      "affiliation": "ETH Zürich and EPFL, Swiss Data Science Center, 8092 Zürich and 1015 Lausanne, Switzerland."
+                    }
+                  ]
+                }
+              },
+              {
+                "fullName": "Oppliger C",
+                "lastName": "Oppliger",
+                "firstName": "Corina",
+                "initials": "C",
+                "authorId": {
+                  "type": "ORCID",
+                  "value": "0000-0002-2866-6061"
+                },
+                "authorAffiliationDetailsList": {
+                  "authorAffiliation": [
+                    {
+                      "affiliation": "ETH Zürich, Institute of Agricultural Sciences, 8092 Zürich, Switzerland."
+                    }
+                  ]
+                }
+              },
+              {
+                "fullName": "Perich G",
+                "lastName": "Perich",
+                "firstName": "Gregor",
+                "initials": "G",
+                "authorId": {
+                  "type": "ORCID",
+                  "value": "0000-0002-5093-5352"
+                },
+                "authorAffiliationDetailsList": {
+                  "authorAffiliation": [
+                    {
+                      "affiliation": "ETH Zürich, Institute of Agricultural Sciences, 8092 Zürich, Switzerland."
+                    }
+                  ]
+                }
+              },
+              {
+                "fullName": "Pfeifer J",
+                "lastName": "Pfeifer",
+                "firstName": "Johannes",
+                "initials": "J",
+                "authorAffiliationDetailsList": {
+                  "authorAffiliation": [
+                    {
+                      "affiliation": "ETH Zürich, Institute of Agricultural Sciences, 8092 Zürich, Switzerland."
+                    }
+                  ]
+                }
+              },
+              {
+                "fullName": "Yu K",
+                "lastName": "Yu",
+                "firstName": "Kang",
+                "initials": "K",
+                "authorId": {
+                  "type": "ORCID",
+                  "value": "0000-0002-0686-6783"
+                },
+                "authorAffiliationDetailsList": {
+                  "authorAffiliation": [
+                    {
+                      "affiliation": "ETH Zürich, Institute of Agricultural Sciences, 8092 Zürich, Switzerland."
+                    }
+                  ]
+                }
+              },
+              {
+                "fullName": "Storni N",
+                "lastName": "Storni",
+                "firstName": "Nicola",
+                "initials": "N",
+                "authorAffiliationDetailsList": {
+                  "authorAffiliation": [
+                    {
+                      "affiliation": "ETH Zürich, Institute of Agricultural Sciences, 8092 Zürich, Switzerland."
+                    }
+                  ]
+                }
+              },
+              {
+                "fullName": "Tschurr F",
+                "lastName": "Tschurr",
+                "firstName": "Flavian",
+                "initials": "F",
+                "authorId": {
+                  "type": "ORCID",
+                  "value": "0000-0001-7986-1556"
+                },
+                "authorAffiliationDetailsList": {
+                  "authorAffiliation": [
+                    {
+                      "affiliation": "ETH Zürich, Institute of Agricultural Sciences, 8092 Zürich, Switzerland."
+                    }
+                  ]
+                }
+              },
+              {
+                "fullName": "Treier S",
+                "lastName": "Treier",
+                "firstName": "Simon",
+                "initials": "S",
+                "authorId": {
+                  "type": "ORCID",
+                  "value": "0009-0002-1333-2197"
+                },
+                "authorAffiliationDetailsList": {
+                  "authorAffiliation": [
+                    {
+                      "affiliation": "ETH Zürich, Institute of Agricultural Sciences, 8092 Zürich, Switzerland."
+                    }
+                  ]
+                }
+              },
+              {
+                "fullName": "Volpi M",
+                "lastName": "Volpi",
+                "firstName": "Michele",
+                "initials": "M",
+                "authorId": {
+                  "type": "ORCID",
+                  "value": "0000-0003-2771-0750"
+                },
+                "authorAffiliationDetailsList": {
+                  "authorAffiliation": [
+                    {
+                      "affiliation": "ETH Zürich and EPFL, Swiss Data Science Center, 8092 Zürich and 1015 Lausanne, Switzerland."
+                    }
+                  ]
+                }
+              },
+              {
+                "fullName": "Zellweger H",
+                "lastName": "Zellweger",
+                "firstName": "Hansueli",
+                "initials": "H",
+                "authorAffiliationDetailsList": {
+                  "authorAffiliation": [
+                    {
+                      "affiliation": "ETH Zürich, Institute of Agricultural Sciences, 8092 Zürich, Switzerland."
+                    }
+                  ]
+                }
+              },
+              {
+                "fullName": "Zumsteg O",
+                "lastName": "Zumsteg",
+                "firstName": "Olivia",
+                "initials": "O",
+                "authorId": {
+                  "type": "ORCID",
+                  "value": "0009-0009-3526-2119"
+                },
+                "authorAffiliationDetailsList": {
+                  "authorAffiliation": [
+                    {
+                      "affiliation": "ETH Zürich, Institute of Agricultural Sciences, 8092 Zürich, Switzerland."
+                    }
+                  ]
+                }
+              },
+              {
+                "fullName": "Hund A",
+                "lastName": "Hund",
+                "firstName": "Andreas",
+                "initials": "A",
+                "authorId": {
+                  "type": "ORCID",
+                  "value": "0000-0002-2309-1625"
+                },
+                "authorAffiliationDetailsList": {
+                  "authorAffiliation": [
+                    {
+                      "affiliation": "ETH Zürich, Institute of Agricultural Sciences, 8092 Zürich, Switzerland."
+                    }
+                  ]
+                }
+              },
+              {
+                "fullName": "Walter A",
+                "lastName": "Walter",
+                "firstName": "Achim",
+                "initials": "A",
+                "authorId": {
+                  "type": "ORCID",
+                  "value": "0000-0001-7753-9643"
+                },
+                "authorAffiliationDetailsList": {
+                  "authorAffiliation": [
+                    {
+                      "affiliation": "ETH Zürich, Institute of Agricultural Sciences, 8092 Zürich, Switzerland."
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          "authorIdList": {
+            "authorId": [
+              {
+                "type": "ORCID",
+                "value": "0000-0001-5852-6660"
+              },
+              {
+                "type": "ORCID",
+                "value": "0000-0001-7753-9643"
+              },
+              {
+                "type": "ORCID",
+                "value": "0000-0001-7986-1556"
+              },
+              {
+                "type": "ORCID",
+                "value": "0000-0001-8517-6555"
+              },
+              {
+                "type": "ORCID",
+                "value": "0000-0001-9144-4384"
+              },
+              {
+                "type": "ORCID",
+                "value": "0000-0002-0686-6783"
+              },
+              {
+                "type": "ORCID",
+                "value": "0000-0002-0991-6205"
+              },
+              {
+                "type": "ORCID",
+                "value": "0000-0002-2309-1625"
+              },
+              {
+                "type": "ORCID",
+                "value": "0000-0002-2840-7676"
+              },
+              {
+                "type": "ORCID",
+                "value": "0000-0002-2866-6061"
+              },
+              {
+                "type": "ORCID",
+                "value": "0000-0002-3087-3174"
+              },
+              {
+                "type": "ORCID",
+                "value": "0000-0002-3345-4696"
+              },
+              {
+                "type": "ORCID",
+                "value": "0000-0002-5093-5352"
+              },
+              {
+                "type": "ORCID",
+                "value": "0000-0002-7234-3796"
+              },
+              {
+                "type": "ORCID",
+                "value": "0000-0002-8314-4047"
+              },
+              {
+                "type": "ORCID",
+                "value": "0000-0003-0000-7491"
+              },
+              {
+                "type": "ORCID",
+                "value": "0000-0003-1435-9535"
+              },
+              {
+                "type": "ORCID",
+                "value": "0000-0003-2771-0750"
+              },
+              {
+                "type": "ORCID",
+                "value": "0000-0003-4343-0476"
+              },
+              {
+                "type": "ORCID",
+                "value": "0009-0002-1333-2197"
+              },
+              {
+                "type": "ORCID",
+                "value": "0009-0004-2449-1729"
+              },
+              {
+                "type": "ORCID",
+                "value": "0009-0009-3526-2119"
+              }
+            ]
+          },
+          "dataLinksTagsList": {
+            "dataLinkstag": [
+              "altmetrics",
+              "supporting_data"
+            ]
+          },
+          "journalInfo": {
+            "volume": "14",
+            "journalIssueId": 3881688,
+            "dateOfPublication": "2025 Jan",
+            "monthOfPublication": 1,
+            "yearOfPublication": 2025,
+            "journal": {
+              "medlineAbbreviation": "Gigascience",
+              "title": "GigaScience",
+              "essn": "2047-217X",
+              "issn": "2047-217X",
+              "nlmid": "101596872",
+              "isoabbreviation": "Gigascience"
+            },
+            "printPublicationDate": "2025-01-01"
+          },
+          "pubYear": "2025",
+          "pageInfo": "giaf051",
+          "abstractText": "<h4>Background</h4>Understanding genotype-environment interactions of plants is crucial for crop improvement, yet limited by the scarcity of quality phenotyping data. This Data Note presents the Field Phenotyping Platform 1.0 data set, a comprehensive resource for winter wheat research that combines imaging, trait, environmental, and genetic data.<h4>Findings</h4>We provide time-series data for more than 4,000 wheat plots, including aligned high-resolution image sequences totaling more than 153,000 aligned images across 6 years. Measurement data for 8 key wheat traits are included-namely, canopy cover values, plant heights, wheat head counts, senescence ratings, heading date, final plant height, grain yield, and protein content. Genetic marker information and environmental data complement the time series. Data quality is demonstrated through heritability analyses and genomic prediction models, achieving accuracies aligned with previous research.<h4>Conclusions</h4>This extensive data set offers opportunities for advancing crop modeling and phenotyping techniques, enabling researchers to develop novel approaches for understanding genotype-environment interactions, analyzing growth dynamics, and predicting crop performance. By making this resource publicly available, we aim to accelerate research in climate-adaptive agriculture and foster collaboration between plant science and machine learning communities.",
+          "affiliation": "ETH Zürich, Institute of Agricultural Sciences, 8092 Zürich, Switzerland.",
+          "publicationStatus": "ppublish",
+          "language": "eng",
+          "pubModel": "Print",
+          "pubTypeList": {
+            "pubType": [
+              "brief-report",
+              "Research Support, Non-U.S. Gov't",
+              "Dataset",
+              "Journal Article"
+            ]
+          },
+          "grantsList": {
+            "grant": [
+              {
+                "agency": "Swiss National Science Foundation",
+                "acronym": "SNSF_",
+                "grantId": "200756",
+                "orderIn": 0
+              },
+              {
+                "agency": "Swiss National Science Foundation",
+                "acronym": "SNSF_",
+                "grantId": "169542",
+                "orderIn": 0
+              }
+            ]
+          },
+          "meshHeadingList": {
+            "meshHeading": [
+              {
+                "majorTopic_YN": "Y",
+                "descriptorName": "Triticum",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "N",
+                      "abbreviation": "GE",
+                      "qualifierName": "genetics"
+                    },
+                    {
+                      "majorTopic_YN": "N",
+                      "abbreviation": "GD",
+                      "qualifierName": "growth & development"
+                    }
+                  ]
+                }
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Crops, Agricultural",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "N",
+                      "abbreviation": "GE",
+                      "qualifierName": "genetics"
+                    },
+                    {
+                      "majorTopic_YN": "N",
+                      "abbreviation": "GD",
+                      "qualifierName": "growth & development"
+                    }
+                  ]
+                }
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Genotype"
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Phenotype"
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Gene-Environment Interaction"
+              }
+            ]
+          },
+          "keywordList": {
+            "keyword": [
+              "Yield",
+              "Winter wheat",
+              "Protein content",
+              "High-throughput Phenotyping",
+              "Image Time Series",
+              "Deep Learning Data Set",
+              "Field Phenotyping Platform"
+            ]
+          },
+          "subsetList": {
+            "subset": [
+              {
+                "code": "IM",
+                "name": "Index Medicus"
+              }
+            ]
+          },
+          "fullTextUrlList": {
+            "fullTextUrl": [
+              {
+                "availability": "Subscription required",
+                "availabilityCode": "S",
+                "documentStyle": "doi",
+                "site": "DOI",
+                "url": "https://doi.org/10.1093/gigascience/giaf051"
+              },
+              {
+                "availability": "Open access",
+                "availabilityCode": "OA",
+                "documentStyle": "html",
+                "site": "Europe_PMC",
+                "url": "https://europepmc.org/articles/PMC12153353"
+              },
+              {
+                "availability": "Open access",
+                "availabilityCode": "OA",
+                "documentStyle": "pdf",
+                "site": "Europe_PMC",
+                "url": "https://europepmc.org/articles/PMC12153353?pdf=render"
+              }
+            ]
+          },
+          "commentCorrectionList": {
+            "commentCorrection": [
+              {
+                "source": "PPR",
+                "id": "PPR920494",
+                "type": "Preprint in",
+                "note": "CrossRef Pre-print loader",
+                "orderIn": 10002
+              }
+            ]
+          },
+          "isOpenAccess": "Y",
+          "inEPMC": "Y",
+          "inPMC": "Y",
+          "citedByCount": 9,
+          "hasReferences": "Y",
+          "hasTextMinedTerms": "Y",
+          "hasDbCrossReferences": "N",
+          "hasPDF": "Y",
+          "hasBook": "N",
+          "hasSuppl": "Y",
+          "hasLabsLinks": "Y",
+          "hasData": "Y",
+          "license": "cc by",
+          "authMan": "N",
+          "epmcAuthMan": "N",
+          "nihAuthMan": "N",
+          "hasTMAccessionNumbers": "Y",
+          "tmAccessionTypeList": {
+            "accessionType": [
+              "doi"
+            ]
+          },
+          "dateOfCompletion": "2025-06-11",
+          "dateOfCreation": "2025-06-11",
+          "dateOfRevision": "2026-09-24",
+          "firstPublicationDate": "2025-01-01",
+          "firstIndexDate": "2025-06-12",
+          "fullTextReceivedDate": "2025-11-29",
+          "hasEvaluations": "N"
+        }
+      ]
+    }
+  }
+}

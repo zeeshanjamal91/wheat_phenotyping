@@ -1,0 +1,1452 @@
+{
+  "meta": {
+    "url": "https://api.crossref.org/works/10.1093/gigascience/giaf051",
+    "final_url": "https://api.crossref.org/works/10.1093/gigascience/giaf051",
+    "status_code": 200,
+    "fetched_at_utc": "2026-12-25T03:39:37.522270+00:00"
+  },
+  "data": {
+    "status": "ok",
+    "message-type": "work",
+    "message-version": "1.0.0",
+    "message": {
+      "indexed": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            27
+          ]
+        ],
+        "date-time": "2026-11-27T21:03:06Z",
+        "timestamp": 1795813386248,
+        "version": "4.11.3"
+      },
+      "reference-count": 66,
+      "publisher": "Oxford University Press (OUP)",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2025,
+                6,
+                11
+              ]
+            ],
+            "date-time": "2025-06-11T00:00:00Z",
+            "timestamp": 1749600000000
+          },
+          "content-version": "vor",
+          "delay-in-days": 161,
+          "URL": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "funder": [
+        {
+          "DOI": "10.13039/501100001711",
+          "name": "Swiss National Science Foundation",
+          "doi-asserted-by": "publisher",
+          "award": [
+            "169542"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "169542"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "10.13039/501100001711",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/501100001711",
+          "name": "Swiss National Science Foundation",
+          "doi-asserted-by": "publisher",
+          "award": [
+            "200756"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "200756"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "10.13039/501100001711",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        }
+      ],
+      "content-domain": {
+        "domain": [],
+        "crossmark-restriction": false
+      },
+      "short-container-title": [],
+      "published-print": {
+        "date-parts": [
+          [
+            2025,
+            1,
+            6
+          ]
+        ]
+      },
+      "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:sec>\n                    <jats:title>Background</jats:title>\n                    <jats:p>Understanding genotype–environment interactions of plants is crucial for crop improvement, yet limited by the scarcity of quality phenotyping data. This Data Note presents the Field Phenotyping Platform 1.0 data set, a comprehensive resource for winter wheat research that combines imaging, trait, environmental, and genetic data.</jats:p>\n                  </jats:sec>\n                  <jats:sec>\n                    <jats:title>Findings</jats:title>\n                    <jats:p>We provide time-series data for more than 4,000 wheat plots, including aligned high-resolution image sequences totaling more than 153,000 aligned images across 6 years. Measurement data for 8 key wheat traits are included—namely, canopy cover values, plant heights, wheat head counts, senescence ratings, heading date, final plant height, grain yield, and protein content. Genetic marker information and environmental data complement the time series. Data quality is demonstrated through heritability analyses and genomic prediction models, achieving accuracies aligned with previous research.</jats:p>\n                  </jats:sec>\n                  <jats:sec>\n                    <jats:title>Conclusions</jats:title>\n                    <jats:p>This extensive data set offers opportunities for advancing crop modeling and phenotyping techniques, enabling researchers to develop novel approaches for understanding genotype–environment interactions, analyzing growth dynamics, and predicting crop performance. By making this resource publicly available, we aim to accelerate research in climate-adaptive agriculture and foster collaboration between plant science and machine learning communities.</jats:p>\n                  </jats:sec>",
+      "DOI": "10.1093/gigascience/giaf051",
+      "type": "journal-article",
+      "created": {
+        "date-parts": [
+          [
+            2025,
+            4,
+            7
+          ]
+        ],
+        "date-time": "2025-04-07T17:52:22Z",
+        "timestamp": 1744048342000
+      },
+      "source": "Crossref",
+      "is-referenced-by-count": 17,
+      "title": [
+        "The FIP 1.0 Data Set: Highly resolved annotated image time series of 4,000 wheat plots grown in 6 years"
+      ],
+      "prefix": "10.1093",
+      "volume": "14",
+      "author": [
+        {
+          "ORCID": "https://orcid.org/0000-0003-1435-9535",
+          "authenticated-orcid": false,
+          "given": "Lukas",
+          "family": "Roth",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "ETH Zürich, Institute of Agricultural Sciences , 8092 Zürich ,",
+              "place": [
+                "Switzerland"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-7234-3796",
+          "authenticated-orcid": false,
+          "given": "Mike",
+          "family": "Boss",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "ETH Zürich, Institute of Agricultural Sciences , 8092 Zürich ,",
+              "place": [
+                "Switzerland"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0001-8517-6555",
+          "authenticated-orcid": false,
+          "given": "Norbert",
+          "family": "Kirchgessner",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "ETH Zürich, Institute of Agricultural Sciences , 8092 Zürich ,",
+              "place": [
+                "Switzerland"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0003-4343-0476",
+          "authenticated-orcid": false,
+          "given": "Helge",
+          "family": "Aasen",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "ETH Zürich, Institute of Agricultural Sciences , 8092 Zürich ,",
+              "place": [
+                "Switzerland"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-0991-6205",
+          "authenticated-orcid": false,
+          "given": "Brenda Patricia",
+          "family": "Aguirre-Cuellar",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "ETH Zürich, Institute of Agricultural Sciences , 8092 Zürich ,",
+              "place": [
+                "Switzerland"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Price Pius Atuah",
+          "family": "Akiina",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "ETH Zürich, Institute of Agricultural Sciences , 8092 Zürich ,",
+              "place": [
+                "Switzerland"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-3345-4696",
+          "authenticated-orcid": false,
+          "given": "Jonas",
+          "family": "Anderegg",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "ETH Zürich, Institute of Agricultural Sciences , 8092 Zürich ,",
+              "place": [
+                "Switzerland"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0001-9144-4384",
+          "authenticated-orcid": false,
+          "given": "Joaquin Gajardo",
+          "family": "Castillo",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "ETH Zürich, Institute of Agricultural Sciences , 8092 Zürich ,",
+              "place": [
+                "Switzerland"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-8314-4047",
+          "authenticated-orcid": false,
+          "given": "Xiaoran",
+          "family": "Chen",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "ETH Zürich and EPFL, Swiss Data Science Center , 8092 Zürich and 1015 Lausanne ,",
+              "place": [
+                "Switzerland"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Simon",
+          "family": "Corrado",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "ETH Zürich, Institute of Agricultural Sciences , 8092 Zürich ,",
+              "place": [
+                "Switzerland"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Krzysztof",
+          "family": "Cybulski",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "ETH Zürich, Institute of Agricultural Sciences , 8092 Zürich ,",
+              "place": [
+                "Switzerland"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0001-5852-6660",
+          "authenticated-orcid": false,
+          "given": "Beat",
+          "family": "Keller",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "ETH Zürich, Institute of Agricultural Sciences , 8092 Zürich ,",
+              "place": [
+                "Switzerland"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Stefan",
+          "family": "Göbel Kortstee",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "ETH Zürich, Institute of Agricultural Sciences , 8092 Zürich ,",
+              "place": [
+                "Switzerland"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-2840-7676",
+          "authenticated-orcid": false,
+          "given": "Lukas",
+          "family": "Kronenberg",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "ETH Zürich, Institute of Agricultural Sciences , 8092 Zürich ,",
+              "place": [
+                "Switzerland"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0003-0000-7491",
+          "authenticated-orcid": false,
+          "given": "Frank",
+          "family": "Liebisch",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "ETH Zürich, Institute of Agricultural Sciences , 8092 Zürich ,",
+              "place": [
+                "Switzerland"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-3087-3174",
+          "authenticated-orcid": false,
+          "given": "Paraskevi",
+          "family": "Nousi",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "ETH Zürich and EPFL, Swiss Data Science Center , 8092 Zürich and 1015 Lausanne ,",
+              "place": [
+                "Switzerland"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-2866-6061",
+          "authenticated-orcid": false,
+          "given": "Corina",
+          "family": "Oppliger",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "ETH Zürich, Institute of Agricultural Sciences , 8092 Zürich ,",
+              "place": [
+                "Switzerland"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-5093-5352",
+          "authenticated-orcid": false,
+          "given": "Gregor",
+          "family": "Perich",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "ETH Zürich, Institute of Agricultural Sciences , 8092 Zürich ,",
+              "place": [
+                "Switzerland"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Johannes",
+          "family": "Pfeifer",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "ETH Zürich, Institute of Agricultural Sciences , 8092 Zürich ,",
+              "place": [
+                "Switzerland"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-0686-6783",
+          "authenticated-orcid": false,
+          "given": "Kang",
+          "family": "Yu",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "ETH Zürich, Institute of Agricultural Sciences , 8092 Zürich ,",
+              "place": [
+                "Switzerland"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Nicola",
+          "family": "Storni",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "ETH Zürich, Institute of Agricultural Sciences , 8092 Zürich ,",
+              "place": [
+                "Switzerland"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0001-7986-1556",
+          "authenticated-orcid": false,
+          "given": "Flavian",
+          "family": "Tschurr",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "ETH Zürich, Institute of Agricultural Sciences , 8092 Zürich ,",
+              "place": [
+                "Switzerland"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0009-0002-1333-2197",
+          "authenticated-orcid": false,
+          "given": "Simon",
+          "family": "Treier",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "ETH Zürich, Institute of Agricultural Sciences , 8092 Zürich ,",
+              "place": [
+                "Switzerland"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0003-2771-0750",
+          "authenticated-orcid": false,
+          "given": "Michele",
+          "family": "Volpi",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "ETH Zürich and EPFL, Swiss Data Science Center , 8092 Zürich and 1015 Lausanne ,",
+              "place": [
+                "Switzerland"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Hansueli",
+          "family": "Zellweger",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "ETH Zürich, Institute of Agricultural Sciences , 8092 Zürich ,",
+              "place": [
+                "Switzerland"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0009-0009-3526-2119",
+          "authenticated-orcid": false,
+          "given": "Olivia",
+          "family": "Zumsteg",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "ETH Zürich, Institute of Agricultural Sciences , 8092 Zürich ,",
+              "place": [
+                "Switzerland"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-2309-1625",
+          "authenticated-orcid": false,
+          "given": "Andreas",
+          "family": "Hund",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "ETH Zürich, Institute of Agricultural Sciences , 8092 Zürich ,",
+              "place": [
+                "Switzerland"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0001-7753-9643",
+          "authenticated-orcid": false,
+          "given": "Achim",
+          "family": "Walter",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "ETH Zürich, Institute of Agricultural Sciences , 8092 Zürich ,",
+              "place": [
+                "Switzerland"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "member": "286",
+      "published-online": {
+        "date-parts": [
+          [
+            2025,
+            6,
+            11
+          ]
+        ]
+      },
+      "reference": [
+        {
+          "issue": "50",
+          "key": "2025061110201443500_bib1",
+          "doi-asserted-by": "publisher",
+          "first-page": "20260",
+          "DOI": "10.1073/pnas.1116437108",
+          "article-title": "Global food demand and the sustainable intensification of agriculture",
+          "volume": "108",
+          "author": "Tilman",
+          "year": "2011",
+          "journal-title": "Proc Natl Acad Sci USA"
+        },
+        {
+          "issue": "4",
+          "key": "2025061110201443500_bib2",
+          "doi-asserted-by": "publisher",
+          "first-page": "219",
+          "DOI": "10.3763/ijas.2010.0534",
+          "article-title": "The top 100 questions of importance to the future of global agriculture",
+          "volume": "8",
+          "author": "Pretty",
+          "year": "2010",
+          "journal-title": "Int J Agr Sustain"
+        },
+        {
+          "issue": "7",
+          "key": "2025061110201443500_bib3",
+          "doi-asserted-by": "publisher",
+          "first-page": "1081",
+          "DOI": "10.1038/s41477-024-01739-3",
+          "article-title": "Global needs for nitrogen fertilizer to improve wheat yield under climate change",
+          "volume": "10",
+          "author": "Martre",
+          "year": "2024",
+          "journal-title": "Nat Plants"
+        },
+        {
+          "issue": "8",
+          "key": "2025061110201443500_bib4",
+          "doi-asserted-by": "publisher",
+          "first-page": "1629",
+          "DOI": "10.1111/pce.12971",
+          "article-title": "Effects of ambient temperature in association with photoperiod on phenology and on the expressions of major plant developmental genes in wheat (Triticum Aestivum L.)",
+          "volume": "40",
+          "author": "Kiss",
+          "year": "2017",
+          "journal-title": "Plant Cell Environ"
+        },
+        {
+          "issue": "3",
+          "key": "2025061110201443500_bib5",
+          "doi-asserted-by": "publisher",
+          "first-page": "357",
+          "DOI": "10.1016/j.fcr.2011.07.001",
+          "article-title": "Methodologies for simulating impacts of climate change on crop production",
+          "volume": "124",
+          "author": "White",
+          "year": "2011",
+          "journal-title": "Field Crops Res"
+        },
+        {
+          "issue": "5",
+          "key": "2025061110201443500_bib6",
+          "doi-asserted-by": "publisher",
+          "first-page": "451",
+          "DOI": "10.1016/j.tplants.2018.02.001",
+          "article-title": "Translating high-throughput phenotyping into genetic gain",
+          "volume": "23",
+          "author": "Araus",
+          "year": "2018",
+          "journal-title": "Trends Plant Sci"
+        },
+        {
+          "key": "2025061110201443500_bib7",
+          "doi-asserted-by": "publisher",
+          "first-page": "154",
+          "DOI": "10.1071/FP16165",
+          "article-title": "The ETH Field Phenotyping Platform FIP: a cable-suspended multi-sensor system",
+          "volume": "44",
+          "author": "Kirchgessner",
+          "year": "2017",
+          "journal-title": "Funct Plant Biol"
+        },
+        {
+          "key": "2025061110201443500_bib8",
+          "doi-asserted-by": "publisher",
+          "first-page": "1",
+          "DOI": "10.1007/s10681-017-1940-2",
+          "article-title": "Monitoring the dynamics of wheat stem elongation: genotypes differ at critical stages",
+          "volume": "213",
+          "author": "Kronenberg",
+          "year": "2017",
+          "journal-title": "Euphytica"
+        },
+        {
+          "issue": "2",
+          "key": "2025061110201443500_bib9",
+          "doi-asserted-by": "publisher",
+          "first-page": "700",
+          "DOI": "10.1093/jxb/eraa471",
+          "article-title": "Temperature response of wheat affects final height and the timing of stem elongation under field conditions",
+          "volume": "72",
+          "author": "Kronenberg",
+          "year": "2020",
+          "journal-title": "J Exp Bot"
+        },
+        {
+          "key": "2025061110201443500_bib10",
+          "doi-asserted-by": "publisher",
+          "first-page": "1",
+          "DOI": "10.1186/s13007-018-0376-6",
+          "article-title": "PhenoFly planning tool: flight planning for high-resolution optical remote sensing with unmanned areal systems",
+          "volume": "14",
+          "author": "Roth",
+          "year": "2018",
+          "journal-title": "Plant Methods"
+        },
+        {
+          "key": "2025061110201443500_bib11",
+          "doi-asserted-by": "publisher",
+          "first-page": "1",
+          "DOI": "10.34133/2020/3729715",
+          "article-title": "Repeated multiview imaging for estimating seedling tiller counts of wheat genotypes using drones",
+          "volume": "2020",
+          "author": "Roth",
+          "year": "2020",
+          "journal-title": "Plant Phenomics"
+        },
+        {
+          "issue": "7",
+          "key": "2025061110201443500_bib12",
+          "doi-asserted-by": "publisher",
+          "first-page": "2084",
+          "DOI": "10.1093/jxb/erad481",
+          "article-title": "High-throughput field phenotyping reveals that selection in breeding has affected the phenology and temperature response of wheat in the stem elongation phase",
+          "volume": "75",
+          "author": "Roth",
+          "year": "2024",
+          "journal-title": "J Exp Bot"
+        },
+        {
+          "issue": "1",
+          "key": "2025061110201443500_bib13",
+          "doi-asserted-by": "publisher",
+          "first-page": "1",
+          "DOI": "10.1038/s41597-022-01651-5",
+          "article-title": "Gabi wheat a panel of European elite lines as central stock for wheat genetic research",
+          "volume": "9",
+          "author": "Gogna",
+          "year": "2022",
+          "journal-title": "Sci Data"
+        },
+        {
+          "issue": "2",
+          "key": "2025061110201443500_bib14",
+          "doi-asserted-by": "publisher",
+          "first-page": "1",
+          "DOI": "10.1371/journal.pone.0057500",
+          "article-title": "Whole genome association mapping of Fusarium head blight resistance in European winter wheat (Triticum Aestivum L.)",
+          "volume": "8",
+          "author": "Kollers",
+          "year": "2013",
+          "journal-title": "PLoS One"
+        },
+        {
+          "key": "2025061110201443500_bib15",
+          "doi-asserted-by": "publisher",
+          "first-page": "1",
+          "DOI": "10.3389/fpls.2019.01355",
+          "article-title": "In-field detection and quantification of septoria tritici blotch in diverse wheat germplasm using spectral–temporal features",
+          "volume": "10",
+          "author": "Anderegg",
+          "year": "2019",
+          "journal-title": "Front Plant Sci"
+        },
+        {
+          "key": "2025061110201443500_bib16",
+          "doi-asserted-by": "publisher",
+          "first-page": "1",
+          "DOI": "10.3389/fpls.2019.01749",
+          "article-title": "Spectral vegetation indices to track senescence dynamics in diverse wheat germplasm",
+          "volume": "10",
+          "author": "Anderegg",
+          "year": "2020",
+          "journal-title": "Front Plant Sci"
+        },
+        {
+          "key": "2025061110201443500_bib17",
+          "doi-asserted-by": "publisher",
+          "first-page": "1",
+          "DOI": "10.1016/j.fcr.2021.108311",
+          "article-title": "Temporal trends in canopy temperature and greenness are potential indicators of late-season drought avoidance and functional stay-green in wheat",
+          "volume": "274",
+          "author": "Anderegg",
+          "year": "2021",
+          "journal-title": "Field Crops Res"
+        },
+        {
+          "issue": "7",
+          "key": "2025061110201443500_bib18",
+          "doi-asserted-by": "publisher",
+          "first-page": "162",
+          "DOI": "10.1007/s00122-023-04395-x",
+          "article-title": "Image-based phenomic prediction can provide valuable decision support in wheat breeding",
+          "volume": "136",
+          "author": "Roth",
+          "year": "2023",
+          "journal-title": "Theor Appl Genet"
+        },
+        {
+          "issue": "1",
+          "key": "2025061110201443500_bib19",
+          "doi-asserted-by": "publisher",
+          "first-page": "1",
+          "DOI": "10.1093/insilicoplants/diac007",
+          "article-title": "Phenomics data processing: extracting dose-response curve parameters from high-resolution temperature courses and repeated field-based wheat height measurements",
+          "volume": "4",
+          "author": "Roth",
+          "year": "2022",
+          "journal-title": "In silico Plants"
+        },
+        {
+          "key": "2025061110201443500_bib20",
+          "doi-asserted-by": "publisher",
+          "first-page": "108314",
+          "DOI": "10.1016/j.fcr.2021.108314",
+          "article-title": "Phenomics data processing: a plot-level model for repeated measurements to extract the timing of key stages and quantities at defined time points",
+          "volume": "274",
+          "author": "Roth",
+          "year": "2021",
+          "journal-title": "Field Crops Res"
+        },
+        {
+          "key": "2025061110201443500_bib21",
+          "doi-asserted-by": "publisher",
+          "first-page": "1",
+          "DOI": "10.1038/s41598-022-06935-9",
+          "article-title": "A two-stage approach for the spatio-temporal analysis of high-throughput phenotyping data",
+          "volume": "12",
+          "author": "Pérez-Valencia",
+          "year": "2022",
+          "journal-title": "Sci Rep"
+        },
+        {
+          "key": "2025061110201443500_bib22",
+          "doi-asserted-by": "publisher",
+          "first-page": "1",
+          "DOI": "10.3389/fpls.2021.774068",
+          "article-title": "Outdoor plant segmentation with deep learning for high-throughput field phenotyping on a diverse wheat dataset",
+          "volume": "12",
+          "author": "Zenkl",
+          "year": "2022",
+          "journal-title": "Front Plant Sci"
+        },
+        {
+          "key": "2025061110201443500_bib23",
+          "doi-asserted-by": "publisher",
+          "first-page": "1",
+          "DOI": "10.34133/plantphenomics.0104",
+          "article-title": "Frost Damage Index: the antipode of growing degree days",
+          "volume": "5",
+          "author": "Tschurr",
+          "year": "2023",
+          "journal-title": "Plant Phenomics"
+        },
+        {
+          "key": "2025061110201443500_bib24",
+          "doi-asserted-by": "publisher",
+          "first-page": "1",
+          "DOI": "10.34133/2020/3521852",
+          "article-title": "Global Wheat Head Detection (GWHD) dataset: a large and diverse dataset of high-resolution rgb-labelled images to develop and Benchmark wheat head detection methods",
+          "volume": "2020",
+          "author": "David",
+          "year": "2020",
+          "journal-title": "Plant Phenomics"
+        },
+        {
+          "key": "2025061110201443500_bib25",
+          "doi-asserted-by": "publisher",
+          "first-page": "0185",
+          "DOI": "10.34133/plantphenomics.0185",
+          "article-title": "From neglecting to including cultivar-specific per se temperature responses: extending the concept of thermal time in field crops",
+          "volume": "6",
+          "author": "Roth",
+          "year": "2024",
+          "journal-title": "Plant Phenomics"
+        },
+        {
+          "key": "2025061110201443500_bib26",
+          "doi-asserted-by": "publisher",
+          "first-page": "1",
+          "DOI": "10.1038/sdata.2016.18",
+          "article-title": "The FAIR guiding principles for scientific data management and stewardship",
+          "volume": "3",
+          "author": "Wilkinson",
+          "year": "2016",
+          "journal-title": "Sci Data"
+        },
+        {
+          "key": "2025061110201443500_bib27",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.57967/hf/3191",
+          "article-title": "FIP1 (Revision 9151926)",
+          "author": "Boss",
+          "year": "2024"
+        },
+        {
+          "key": "2025061110201443500_bib28",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.3929/ethz-b-000697773",
+          "article-title": "FIP 1.0 data",
+          "author": "Boss",
+          "year": "2024"
+        },
+        {
+          "key": "2025061110201443500_bib29",
+          "doi-asserted-by": "publisher",
+          "first-page": "175",
+          "DOI": "10.18653/v1/2021.emnlp-demo.21",
+          "article-title": "Datasets: a community library for natural language processing",
+          "volume-title": "Proceedings of the 2021 Conference on Empirical Methods in Natural Language Processing: System Demonstrations",
+          "author": "Lhoest",
+          "year": "2021"
+        },
+        {
+          "issue": "1",
+          "key": "2025061110201443500_bib30",
+          "doi-asserted-by": "publisher",
+          "first-page": "260",
+          "DOI": "10.1111/nph.16544",
+          "article-title": "Enabling reusability of plant phenomic datasets with MIAPPE 1.1",
+          "volume": "227",
+          "author": "Papoutsoglou",
+          "year": "2020",
+          "journal-title": "New Phytol"
+        },
+        {
+          "key": "2025061110201443500_bib31",
+          "author": "CC0 1.0 Universal (CC0 1.0) Public Domain Dedication"
+        },
+        {
+          "key": "2025061110201443500_bib32",
+          "unstructured": "Gogna A, Börgel AWS, Röder M, et al.  The genotypic data of elite European cultivar panel comprising 358 winter and 14 summer wheat varieties released from 1975 to 2007 at different marker densities. Dryad; 2022. 10.5061/dryad.n02v6wwzc."
+        },
+        {
+          "key": "2025061110201443500_bib33",
+          "first-page": "219",
+          "article-title": "The design and analysis of unreplicated field trials",
+          "volume": "7",
+          "author": "Kempton",
+          "year": "1984",
+          "journal-title": "Vorträge Pflanzenzüchtung"
+        },
+        {
+          "key": "2025061110201443500_bib34",
+          "article-title": "MATLAB version: 9.13.0 (R2022b)",
+          "author": "TM Inc",
+          "year": "2022"
+        },
+        {
+          "key": "2025061110201443500_bib35",
+          "doi-asserted-by": "publisher",
+          "first-page": "161",
+          "DOI": "10.1016/j.isprsjprs.2018.04.012",
+          "article-title": "Extracting leaf area index using viewing geometry effects—a new perspective on high-resolution unmanned aerial system photography",
+          "volume": "141",
+          "author": "Roth",
+          "year": "2018",
+          "journal-title": "ISPRS J Photogramme Remote Sens"
+        },
+        {
+          "key": "2025061110201443500_bib36",
+          "doi-asserted-by": "publisher",
+          "first-page": "1",
+          "DOI": "10.1016/J.RSE.2021.112797",
+          "article-title": "High-throughput field phenotyping of soybean: spotting an ideotype",
+          "volume": "269",
+          "author": "Roth",
+          "year": "2022",
+          "journal-title": "Remote Sens Environ"
+        },
+        {
+          "key": "2025061110201443500_bib37",
+          "doi-asserted-by": "publisher",
+          "first-page": "8922",
+          "DOI": "10.48550/arXiv.2104.00680",
+          "article-title": "LoFTR: detector-free local feature matching with transformers",
+          "volume-title": "Proceedings of the IEEE/CVF conference on computer vision and pattern recognition",
+          "author": "Sun",
+          "year": "2021"
+        },
+        {
+          "key": "2025061110201443500_bib38",
+          "first-page": "122",
+          "article-title": "The opencv library",
+          "volume": "120",
+          "author": "Bradski",
+          "year": "2000",
+          "journal-title": "Dr Dobb’s Journal of Software Tools"
+        },
+        {
+          "key": "2025061110201443500_bib39",
+          "article-title": "rawpy: RAW image processing for Python, a wrapper for libraw",
+          "author": "Rierchert",
+          "year": "2021"
+        },
+        {
+          "key": "2025061110201443500_bib40",
+          "doi-asserted-by": "publisher",
+          "first-page": "93",
+          "DOI": "10.1007/s11119-017-9501-1",
+          "article-title": "Predicting cover crop biomass by lightweight UAS-based RGB and NIR photography: an applied photogrammetric approach",
+          "volume": "19",
+          "author": "Roth",
+          "year": "2018",
+          "journal-title": "Precis Agric"
+        },
+        {
+          "issue": "5",
+          "key": "2025061110201443500_bib41",
+          "doi-asserted-by": "publisher",
+          "first-page": "1",
+          "DOI": "10.3390/atmos11050535",
+          "article-title": "Climate scenarios and agricultural indices: a case study for Switzerland",
+          "volume": "11",
+          "author": "Tschurr",
+          "year": "2020",
+          "journal-title": "Atmosphere"
+        },
+        {
+          "key": "2025061110201443500_bib42",
+          "article-title": "1st place solution of the Global Wheat Challenge 2021",
+          "author": "randomTeamName"
+        },
+        {
+          "key": "2025061110201443500_bib43",
+          "article-title": "Physiological breeding II: a field guide to wheat phenotyping",
+          "author": "Pask",
+          "year": "2012"
+        },
+        {
+          "key": "2025061110201443500_bib44",
+          "doi-asserted-by": "publisher",
+          "first-page": "561",
+          "DOI": "10.1111/j.1744-7348.1991.tb04895.x",
+          "article-title": "A uniform decimal code for growth stages of crops and weeds",
+          "volume": "119",
+          "author": "Lancashire",
+          "year": "1991",
+          "journal-title": "Ann Appl Biol"
+        },
+        {
+          "key": "2025061110201443500_bib45",
+          "doi-asserted-by": "publisher",
+          "first-page": "52",
+          "DOI": "10.1016/j.spasta.2017.10.003",
+          "article-title": "Correcting for spatial heterogeneity in plant breeding experiments with P-splines",
+          "volume": "23",
+          "author": "Rodríguez-Álvarez",
+          "year": "2017",
+          "journal-title": "Spat Stat"
+        },
+        {
+          "key": "2025061110201443500_bib46",
+          "article-title": "Archive of Agroscope (Agrometeo)",
+          "author": "Agroscope"
+        },
+        {
+          "key": "2025061110201443500_bib47",
+          "article-title": "Archive of Swiss Federal Office of Meteorology and Climatology (IDAWEB)",
+          "author": "MeteoSwiss"
+        },
+        {
+          "issue": "23",
+          "key": "2025061110201443500_bib48",
+          "doi-asserted-by": "publisher",
+          "first-page": "3163",
+          "DOI": "10.1093/bioinformatics/bts577",
+          "article-title": "InterMine: a flexible data warehouse system for the integration and analysis of heterogeneous biological data",
+          "volume": "28",
+          "author": "Smith",
+          "year": "2012",
+          "journal-title": "Bioinformatics (Oxford, England)"
+        },
+        {
+          "key": "2025061110201443500_bib49",
+          "article-title": "Unit Resources Genomics-Info URGI",
+          "author": "INRAE"
+        },
+        {
+          "key": "2025061110201443500_bib50",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.32614/CRAN.package.scrime",
+          "article-title": "scrime: analysis of high-dimensional categorical data such as SNP data",
+          "author": "Schwender",
+          "year": "2018"
+        },
+        {
+          "issue": "11",
+          "key": "2025061110201443500_bib51",
+          "doi-asserted-by": "publisher",
+          "first-page": "4414",
+          "DOI": "10.3168/jds.2007-0980",
+          "article-title": "Efficient methods to compute genomic predictions",
+          "volume": "91",
+          "author": "VanRaden",
+          "year": "2008",
+          "journal-title": "J Dairy Sci"
+        },
+        {
+          "issue": "7",
+          "key": "2025061110201443500_bib52",
+          "doi-asserted-by": "publisher",
+          "first-page": "565",
+          "DOI": "10.1038/ng.608",
+          "article-title": "Common SNPs explain a large proportion of the heritability for human height",
+          "volume": "42",
+          "author": "Yang",
+          "year": "2010",
+          "journal-title": "Nat Genet"
+        },
+        {
+          "issue": "5",
+          "key": "2025061110201443500_bib53",
+          "doi-asserted-by": "publisher",
+          "first-page": "2210",
+          "DOI": "10.2135/cropsci2015.05.0311",
+          "article-title": "Predicting responses in multiple environments: issues in relation to genotype x environment interactions",
+          "volume": "56",
+          "author": "Malosetti",
+          "year": "2016",
+          "journal-title": "Crop Sci"
+        },
+        {
+          "issue": "4",
+          "key": "2025061110201443500_bib54",
+          "doi-asserted-by": "publisher",
+          "first-page": "581",
+          "DOI": "10.1016/j.molp.2022.01.018",
+          "article-title": "Prediction of and for new environments: what’s your model?",
+          "volume": "15",
+          "author": "Piepho",
+          "year": "2022",
+          "journal-title": "Mol Plant"
+        },
+        {
+          "issue": "11",
+          "key": "2025061110201443500_bib55",
+          "doi-asserted-by": "publisher",
+          "first-page": "3733",
+          "DOI": "10.1534/g3.116.035410",
+          "article-title": "Improvement of predictive ability by uniform coverage of the target genetic space",
+          "volume": "6",
+          "author": "Bustos-Korts",
+          "year": "2016",
+          "journal-title": "G3 (Bethesda)"
+        },
+        {
+          "key": "2025061110201443500_bib56",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.32614/CRAN.package.STPGA",
+          "article-title": "STPGA: selection of training populations by genetic algorithm",
+          "author": "Akdemir",
+          "year": "2018"
+        },
+        {
+          "issue": "1",
+          "key": "2025061110201443500_bib57",
+          "doi-asserted-by": "publisher",
+          "first-page": "1446",
+          "DOI": "10.1038/s41598-018-38081-6",
+          "article-title": "Design of training populations for selective phenotyping in genomic prediction",
+          "volume": "9",
+          "author": "Akdemir",
+          "year": "2019",
+          "journal-title": "Sci Rep"
+        },
+        {
+          "key": "2025061110201443500_bib58",
+          "doi-asserted-by": "publisher",
+          "first-page": "809",
+          "DOI": "10.1007/s00122-006-0333-z",
+          "article-title": "Joint modeling of additive and non-additive genetic line effects in single field trials",
+          "volume": "113",
+          "author": "Oakey",
+          "year": "2006",
+          "journal-title": "Theor Appl Genet"
+        },
+        {
+          "issue": "3",
+          "key": "2025061110201443500_bib59",
+          "doi-asserted-by": "publisher",
+          "first-page": "595",
+          "DOI": "10.1007/s00122-013-2243-1",
+          "article-title": "A reaction norm model for genomic selection using high-dimensional genomic and environmental data",
+          "volume": "127",
+          "author": "Jarquín",
+          "year": "2014",
+          "journal-title": "Theor Appl Genet"
+        },
+        {
+          "issue": "10",
+          "key": "2025061110201443500_bib60",
+          "doi-asserted-by": "publisher",
+          "first-page": "3001",
+          "DOI": "10.1002/joc.3887",
+          "article-title": "Standardized precipitation evapotranspiration index (SPEI) revisited: parameter fitting, evapotranspiration models, tools, datasets and drought monitoring",
+          "volume": "34",
+          "author": "Beguería",
+          "year": "2014",
+          "journal-title": "Int J Climatol"
+        },
+        {
+          "key": "2025061110201443500_bib61",
+          "doi-asserted-by": "publisher",
+          "first-page": "3393",
+          "DOI": "10.1007/s00122-022-04186-w",
+          "article-title": "Genomic selection using random regressions on known and latent environmental covariates",
+          "volume": "135",
+          "author": "Tolhurst",
+          "year": "2022",
+          "journal-title": "Theor Appl Genet"
+        },
+        {
+          "key": "2025061110201443500_bib62",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.6019/S-BIAD1727",
+          "article-title": "The FIP 1.0 Data Set: highly resolved annotated image time series of 4,000 wheat plots grown in six years",
+          "author": "Boss",
+          "year": "2025"
+        },
+        {
+          "key": "2025061110201443500_bib63",
+          "article-title": "FIP 1.0 Data Set—Traits",
+          "author": "Roth",
+          "year": "2025"
+        },
+        {
+          "key": "2025061110201443500_bib64",
+          "article-title": "fip1-alignment",
+          "author": "Boss",
+          "year": "2025"
+        },
+        {
+          "key": "2025061110201443500_bib65",
+          "article-title": "fip1-dataset",
+          "author": "Boss",
+          "year": "2025"
+        },
+        {
+          "key": "2025061110201443500_bib66",
+          "article-title": "The FIP 1.0 Data Set: highly resolved annotated image time series of 4,000 wheat plots grown in six years [DOME-ML Annotations]",
+          "author": "Roth",
+          "year": "2025"
+        }
+      ],
+      "container-title": [
+        "GigaScience"
+      ],
+      "original-title": [],
+      "language": "en",
+      "link": [
+        {
+          "URL": "https://academic.oup.com/gigascience/article-pdf/doi/10.1093/gigascience/giaf051/63470150/giaf051.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        },
+        {
+          "URL": "https://academic.oup.com/gigascience/article-pdf/doi/10.1093/gigascience/giaf051/63470150/giaf051.pdf",
+          "content-type": "unspecified",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "deposited": {
+        "date-parts": [
+          [
+            2025,
+            6,
+            11
+          ]
+        ],
+        "date-time": "2025-06-11T10:20:23Z",
+        "timestamp": 1749637223000
+      },
+      "score": 1,
+      "resource": {
+        "primary": {
+          "URL": "https://academic.oup.com/gigascience/article/doi/10.1093/gigascience/giaf051/8160322"
+        }
+      },
+      "subtitle": [],
+      "short-title": [],
+      "issued": {
+        "date-parts": [
+          [
+            2025
+          ]
+        ]
+      },
+      "references-count": 66,
+      "URL": "https://doi.org/10.1093/gigascience/giaf051",
+      "relation": {
+        "has-preprint": [
+          {
+            "id-type": "doi",
+            "id": "10.1101/2024.10.04.616624",
+            "asserted-by": "object"
+          }
+        ]
+      },
+      "ISSN": [
+        "2047-217X"
+      ],
+      "issn-type": [
+        {
+          "value": "2047-217X",
+          "type": "electronic"
+        }
+      ],
+      "subject": [],
+      "published-other": {
+        "date-parts": [
+          [
+            2025
+          ]
+        ]
+      },
+      "published": {
+        "date-parts": [
+          [
+            2025
+          ]
+        ]
+      },
+      "article-number": "giaf051"
+    }
+  }
+}

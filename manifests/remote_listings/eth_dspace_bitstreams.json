@@ -1,0 +1,215 @@
+{
+  "meta": {
+    "url": "https://www.research-collection.ethz.ch/server/api/core/items/2c0eef10-3eed-41e2-ab6e-63bfec8af01c/bundles?size=100",
+    "final_url": "https://www.research-collection.ethz.ch/server/api/core/items/2c0eef10-3eed-41e2-ab6e-63bfec8af01c/bundles?size=100",
+    "status_code": 200,
+    "fetched_at_utc": "2026-12-25T03:39:36.044573+00:00"
+  },
+  "bundles": {
+    "_embedded": {
+      "bundles": [
+        {
+          "uuid": "a57a4bac-29f5-46d6-baf5-beff334b9c0d",
+          "name": "LICENSE",
+          "handle": null,
+          "metadata": {
+            "dc.title": [
+              {
+                "value": "LICENSE",
+                "language": null,
+                "authority": null,
+                "confidence": -1,
+                "place": 0
+              }
+            ]
+          },
+          "type": "bundle",
+          "_links": {
+            "item": {
+              "href": "https://www.research-collection.ethz.ch/server/api/core/bundles/a57a4bac-29f5-46d6-baf5-beff334b9c0d/item"
+            },
+            "bitstreams": {
+              "href": "https://www.research-collection.ethz.ch/server/api/core/bundles/a57a4bac-29f5-46d6-baf5-beff334b9c0d/bitstreams"
+            },
+            "primaryBitstream": {
+              "href": "https://www.research-collection.ethz.ch/server/api/core/bundles/a57a4bac-29f5-46d6-baf5-beff334b9c0d/primaryBitstream"
+            },
+            "self": {
+              "href": "https://www.research-collection.ethz.ch/server/api/core/bundles/a57a4bac-29f5-46d6-baf5-beff334b9c0d"
+            }
+          }
+        },
+        {
+          "uuid": "e58358a6-ba88-4674-8e65-8fb35014bbe4",
+          "name": "TEXT",
+          "handle": null,
+          "metadata": {
+            "dc.title": [
+              {
+                "value": "TEXT",
+                "language": null,
+                "authority": null,
+                "confidence": -1,
+                "place": 0
+              }
+            ]
+          },
+          "type": "bundle",
+          "_links": {
+            "item": {
+              "href": "https://www.research-collection.ethz.ch/server/api/core/bundles/e58358a6-ba88-4674-8e65-8fb35014bbe4/item"
+            },
+            "bitstreams": {
+              "href": "https://www.research-collection.ethz.ch/server/api/core/bundles/e58358a6-ba88-4674-8e65-8fb35014bbe4/bitstreams"
+            },
+            "primaryBitstream": {
+              "href": "https://www.research-collection.ethz.ch/server/api/core/bundles/e58358a6-ba88-4674-8e65-8fb35014bbe4/primaryBitstream"
+            },
+            "self": {
+              "href": "https://www.research-collection.ethz.ch/server/api/core/bundles/e58358a6-ba88-4674-8e65-8fb35014bbe4"
+            }
+          }
+        },
+        {
+          "uuid": "ac156a92-40d9-4458-837f-1434e34f278c",
+          "name": "METS",
+          "handle": null,
+          "metadata": {
+            "dc.title": [
+              {
+                "value": "METS",
+                "language": null,
+                "authority": null,
+                "confidence": -1,
+                "place": 0
+              }
+            ]
+          },
+          "type": "bundle",
+          "_links": {
+            "item": {
+              "href": "https://www.research-collection.ethz.ch/server/api/core/bundles/ac156a92-40d9-4458-837f-1434e34f278c/item"
+            },
+            "bitstreams": {
+              "href": "https://www.research-collection.ethz.ch/server/api/core/bundles/ac156a92-40d9-4458-837f-1434e34f278c/bitstreams"
+            },
+            "primaryBitstream": {
+              "href": "https://www.research-collection.ethz.ch/server/api/core/bundles/ac156a92-40d9-4458-837f-1434e34f278c/primaryBitstream"
+            },
+            "self": {
+              "href": "https://www.research-collection.ethz.ch/server/api/core/bundles/ac156a92-40d9-4458-837f-1434e34f278c"
+            }
+          }
+        },
+        {
+          "uuid": "d5281c87-4728-464a-9081-41c55e967be7",
+          "name": "ORIGINAL",
+          "handle": null,
+          "metadata": {
+            "dc.title": [
+              {
+                "value": "ORIGINAL",
+                "language": null,
+                "authority": null,
+                "confidence": -1,
+                "place": 0
+              }
+            ]
+          },
+          "type": "bundle",
+          "_links": {
+            "item": {
+              "href": "https://www.research-collection.ethz.ch/server/api/core/bundles/d5281c87-4728-464a-9081-41c55e967be7/item"
+            },
+            "bitstreams": {
+              "href": "https://www.research-collection.ethz.ch/server/api/core/bundles/d5281c87-4728-464a-9081-41c55e967be7/bitstreams"
+            },
+            "primaryBitstream": {
+              "href": "https://www.research-collection.ethz.ch/server/api/core/bundles/d5281c87-4728-464a-9081-41c55e967be7/primaryBitstream"
+            },
+            "self": {
+              "href": "https://www.research-collection.ethz.ch/server/api/core/bundles/d5281c87-4728-464a-9081-41c55e967be7"
+            }
+          }
+        }
+      ]
+    },
+    "page": {
+      "number": 0,
+      "size": 100,
+      "totalPages": 1,
+      "totalElements": 4
+    },
+    "_links": {
+      "self": {
+        "href": "https://www.research-collection.ethz.ch/server/api/core/items/2c0eef10-3eed-41e2-ab6e-63bfec8af01c/bundles?size=100"
+      }
+    }
+  },
+  "bitstreams": [
+    {
+      "bundle": "LICENSE",
+      "name": "license.txt",
+      "sizeBytes": 3326,
+      "checkSum": {
+        "checkSumAlgorithm": "MD5",
+        "value": "617423e89ff84b7339613ab51b8f38c5"
+      },
+      "mimeType": null,
+      "content_href": "https://www.research-collection.ethz.ch/server/api/core/bitstreams/243bf6d6-ba59-4f56-a551-de879eab90cb/content",
+      "description": null
+    },
+    {
+      "bundle": "TEXT",
+      "name": "readme.txt.txt",
+      "sizeBytes": 602,
+      "checkSum": {
+        "checkSumAlgorithm": "MD5",
+        "value": "596bf8a2897d19202e189d8f88b95463"
+      },
+      "mimeType": null,
+      "content_href": "https://www.research-collection.ethz.ch/server/api/core/bitstreams/afb35b7c-5d39-411b-aa47-c57d4e5ef9ab/content",
+      "description": [
+        {
+          "value": "Extracted text",
+          "language": null,
+          "authority": null,
+          "confidence": -1,
+          "place": 0
+        }
+      ]
+    },
+    {
+      "bundle": "METS",
+      "name": "mets.xml",
+      "sizeBytes": 14683,
+      "checkSum": {
+        "checkSumAlgorithm": "MD5",
+        "value": "330142df7e279fdf31e4f96d75e44465"
+      },
+      "mimeType": null,
+      "content_href": "https://www.research-collection.ethz.ch/server/api/core/bitstreams/6efa53e9-ff48-48b8-b57a-cc9bfe0a470a/content",
+      "description": null
+    },
+    {
+      "bundle": "ORIGINAL",
+      "name": "readme.txt",
+      "sizeBytes": 610,
+      "checkSum": {
+        "checkSumAlgorithm": "MD5",
+        "value": "365994f9f57201600ce4305dfd208abd"
+      },
+      "mimeType": null,
+      "content_href": "https://www.research-collection.ethz.ch/server/api/core/bitstreams/12de3420-692e-437e-9873-c54a104740be/content",
+      "description": [
+        {
+          "value": "",
+          "language": null,
+          "authority": null,
+          "confidence": -1,
+          "place": 0
+        }
+      ]
+    }
+  ]
+}

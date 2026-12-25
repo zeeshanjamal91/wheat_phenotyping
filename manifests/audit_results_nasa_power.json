@@ -1,0 +1,288 @@
+{
+  "request_url": "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=T2M,T2M_MAX,T2M_MIN,PRECTOTCORR,ALLSKY_SFC_SW_DWN,RH2M&community=AG&longitude=8.68235&latitude=47.45064&start=20220501&end=20220731&format=JSON",
+  "download_manifest": {
+    "source": "nasa_power_daily",
+    "artifact_name": "nasa_power_daily_20220501_20220731.json",
+    "url": "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=T2M,T2M_MAX,T2M_MIN,PRECTOTCORR,ALLSKY_SFC_SW_DWN,RH2M&community=AG&longitude=8.68235&latitude=47.45064&start=20220501&end=20220731&format=JSON",
+    "final_url": "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=T2M,T2M_MAX,T2M_MIN,PRECTOTCORR,ALLSKY_SFC_SW_DWN,RH2M&community=AG&longitude=8.68235&latitude=47.45064&start=20220501&end=20220731&format=JSON",
+    "version": "POWER API v2 (daily, community=AG)",
+    "size_bytes": 10141,
+    "sha256": "00da17b6ec36b6f648ffdd6c0da170549b769a73787c6d8cec5f4292dc66fe19",
+    "retrieved_at_utc": "2026-12-25T03:52:00.196019+00:00",
+    "license_claimed": "NASA Open Data / Public Domain (verify API terms)",
+    "local_path": "data/raw/nasa_power/fip_site_20220501_20220731.json"
+  },
+  "requested_coords": {
+    "latitude": 47.45064,
+    "longitude": 8.68235
+  },
+  "returned_geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.682,
+      47.451,
+      566.56
+    ]
+  },
+  "header": {
+    "title": "NASA/POWER Source Native Resolution Daily Data",
+    "api": {
+      "version": "v2.10.6",
+      "name": "POWER Daily API"
+    },
+    "sources": [
+      "MERRA2",
+      "SYN1DEG",
+      "POWER"
+    ],
+    "fill_value": -999.0,
+    "time_standard": "LST",
+    "start": "20220501",
+    "end": "20220731"
+  },
+  "parameters_meta": {
+    "T2M": {
+      "units": "C",
+      "longname": "Temperature at 2 Meters"
+    },
+    "T2M_MAX": {
+      "units": "C",
+      "longname": "Temperature at 2 Meters Maximum"
+    },
+    "T2M_MIN": {
+      "units": "C",
+      "longname": "Temperature at 2 Meters Minimum"
+    },
+    "PRECTOTCORR": {
+      "units": "mm/day",
+      "longname": "Precipitation Corrected"
+    },
+    "ALLSKY_SFC_SW_DWN": {
+      "units": "MJ/m^2/day",
+      "longname": "All Sky Surface Shortwave Downward Irradiance"
+    },
+    "RH2M": {
+      "units": "%",
+      "longname": "Relative Humidity at 2 Meters"
+    }
+  },
+  "nasa_days_returned": 92,
+  "nasa_missing_counts": {
+    "T2M": 0,
+    "T2M_MAX": 0,
+    "T2M_MIN": 0,
+    "PRECTOTCORR": 0,
+    "ALLSKY_SFC_SW_DWN": 0,
+    "RH2M": 0
+  },
+  "fip_plot_used": "FPWW0330023",
+  "fip_obs_per_day_stats": {
+    "min": 24.0,
+    "max": 24.0
+  },
+  "comparisons": [
+    {
+      "fip_var": "temperature_air_200cm",
+      "nasa_var": "T2M",
+      "fip_scale_applied": 1.0,
+      "note": "daily mean \u00b0C vs \u00b0C",
+      "overlap_days": 92,
+      "fip_mean": 18.6052,
+      "nasa_mean": 18.098,
+      "pearson_r": 0.9588,
+      "mae": 0.9699,
+      "bias_fip_minus_nasa": 0.5072,
+      "sample_first_3": [
+        {
+          "date": "2022-05-01",
+          "fip": 10.324,
+          "nasa": 9.87
+        },
+        {
+          "date": "2022-05-02",
+          "fip": 11.4,
+          "nasa": 11.28
+        },
+        {
+          "date": "2022-05-03",
+          "fip": 11.967,
+          "nasa": 11.42
+        }
+      ]
+    },
+    {
+      "fip_var": "temperature_air_200cm_max",
+      "nasa_var": "T2M_MAX",
+      "fip_scale_applied": 1.0,
+      "note": "daily max \u00b0C vs \u00b0C",
+      "overlap_days": 92,
+      "fip_mean": 24.2948,
+      "nasa_mean": 22.7527,
+      "pearson_r": 0.9608,
+      "mae": 1.8315,
+      "bias_fip_minus_nasa": 1.542,
+      "sample_first_3": [
+        {
+          "date": "2022-05-01",
+          "fip": 15.398,
+          "nasa": 14.88
+        },
+        {
+          "date": "2022-05-02",
+          "fip": 18.297,
+          "nasa": 17.29
+        },
+        {
+          "date": "2022-05-03",
+          "fip": 18.297,
+          "nasa": 15.25
+        }
+      ]
+    },
+    {
+      "fip_var": "temperature_air_200cm_min",
+      "nasa_var": "T2M_MIN",
+      "fip_scale_applied": 1.0,
+      "note": "daily min \u00b0C vs \u00b0C",
+      "overlap_days": 92,
+      "fip_mean": 12.9532,
+      "nasa_mean": 13.0257,
+      "pearson_r": 0.8799,
+      "mae": 1.2526,
+      "bias_fip_minus_nasa": -0.0725,
+      "sample_first_3": [
+        {
+          "date": "2022-05-01",
+          "fip": 6.898,
+          "nasa": 6.13
+        },
+        {
+          "date": "2022-05-02",
+          "fip": 5.102,
+          "nasa": 4.81
+        },
+        {
+          "date": "2022-05-03",
+          "fip": 6.398,
+          "nasa": 8.24
+        }
+      ]
+    },
+    {
+      "fip_var": "humidity_air_200cm",
+      "nasa_var": "RH2M",
+      "fip_scale_applied": 1.0,
+      "note": "daily mean % vs %",
+      "overlap_days": 92,
+      "fip_mean": 73.1786,
+      "nasa_mean": 75.9636,
+      "pearson_r": 0.8388,
+      "mae": 6.1414,
+      "bias_fip_minus_nasa": -2.785,
+      "sample_first_3": [
+        {
+          "date": "2022-05-01",
+          "fip": 81.366,
+          "nasa": 82.66
+        },
+        {
+          "date": "2022-05-02",
+          "fip": 75.294,
+          "nasa": 79.2
+        },
+        {
+          "date": "2022-05-03",
+          "fip": 81.578,
+          "nasa": 85.67
+        }
+      ]
+    },
+    {
+      "fip_var": "precipitation_200cm",
+      "nasa_var": "PRECTOTCORR",
+      "fip_scale_applied": 1.0,
+      "note": "daily sum mm vs mm/day",
+      "overlap_days": 92,
+      "fip_mean": 2.626,
+      "nasa_mean": 3.5928,
+      "pearson_r": 0.7464,
+      "mae": 2.2741,
+      "bias_fip_minus_nasa": -0.9668,
+      "sample_first_3": [
+        {
+          "date": "2022-05-01",
+          "fip": 0.0,
+          "nasa": 0.68
+        },
+        {
+          "date": "2022-05-02",
+          "fip": 0.0,
+          "nasa": 0.02
+        },
+        {
+          "date": "2022-05-03",
+          "fip": 1.8,
+          "nasa": 1.34
+        }
+      ]
+    },
+    {
+      "fip_var": "irradiance_solar_200cm",
+      "nasa_var": "ALLSKY_SFC_SW_DWN",
+      "fip_scale_applied": 0.0864,
+      "note": "if FIP daily mean is W/m^2, *0.0864 converts to MJ/m^2/day",
+      "overlap_days": 92,
+      "fip_mean": 23.3323,
+      "nasa_mean": 22.4874,
+      "pearson_r": 0.948,
+      "mae": 1.8448,
+      "bias_fip_minus_nasa": 0.8449,
+      "sample_first_3": [
+        {
+          "date": "2022-05-01",
+          "fip": 24.528,
+          "nasa": 19.19
+        },
+        {
+          "date": "2022-05-02",
+          "fip": 26.265,
+          "nasa": 23.45
+        },
+        {
+          "date": "2022-05-03",
+          "fip": 17.25,
+          "nasa": 17.99
+        }
+      ]
+    },
+    {
+      "fip_var": "irradiance_solar_200cm",
+      "nasa_var": "ALLSKY_SFC_SW_DWN",
+      "fip_scale_applied": 1.0,
+      "note": "raw unscaled comparison (check units)",
+      "overlap_days": 92,
+      "fip_mean": 270.0494,
+      "nasa_mean": 22.4874,
+      "pearson_r": 0.948,
+      "mae": 247.562,
+      "bias_fip_minus_nasa": 247.562,
+      "sample_first_3": [
+        {
+          "date": "2022-05-01",
+          "fip": 283.887,
+          "nasa": 19.19
+        },
+        {
+          "date": "2022-05-02",
+          "fip": 303.989,
+          "nasa": 23.45
+        },
+        {
+          "date": "2022-05-03",
+          "fip": 199.655,
+          "nasa": 17.99
+        }
+      ]
+    }
+  ]
+}

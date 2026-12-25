@@ -1,0 +1,1310 @@
+{
+  "meta": {
+    "url": "https://api.crossref.org/works/10.34133/2021/9846158",
+    "final_url": "https://api.crossref.org/works/10.34133/2021/9846158",
+    "status_code": 200,
+    "fetched_at_utc": "2026-12-25T03:39:37.834621+00:00"
+  },
+  "data": {
+    "status": "ok",
+    "message-type": "work",
+    "message-version": "1.0.0",
+    "message": {
+      "indexed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            24
+          ]
+        ],
+        "date-time": "2026-12-24T05:21:42Z",
+        "timestamp": 1798089702212,
+        "version": "4.11.3"
+      },
+      "reference-count": 50,
+      "publisher": "Elsevier BV",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2021,
+                1,
+                1
+              ]
+            ],
+            "date-time": "2021-01-01T00:00:00Z",
+            "timestamp": 1609459200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2021,
+                1,
+                1
+              ]
+            ],
+            "date-time": "2021-01-01T00:00:00Z",
+            "timestamp": 1609459200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/legal/tdmrep-license"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2021,
+                9,
+                22
+              ]
+            ],
+            "date-time": "2021-09-22T00:00:00Z",
+            "timestamp": 1632268800000
+          },
+          "content-version": "vor",
+          "delay-in-days": 264,
+          "URL": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "funder": [
+        {
+          "DOI": "10.13039/501100000980",
+          "name": "Grains Research and Development Corporation",
+          "doi-asserted-by": "crossref",
+          "award": [
+            "UOQ2003-011RTX"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "UOQ2003-011RTX"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "10.13039/501100000980",
+              "id-type": "DOI",
+              "asserted-by": "crossref"
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/501100000980",
+          "name": "Grains Research and Development Corporation",
+          "doi-asserted-by": "crossref",
+          "award": [
+            "UOQ2002-008RTX"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "UOQ2002-008RTX"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "10.13039/501100000980",
+              "id-type": "DOI",
+              "asserted-by": "crossref"
+            }
+          ]
+        },
+        {
+          "name": "Kubota"
+        },
+        {
+          "name": "Hiphen"
+        },
+        {
+          "DOI": "10.13039/501100001665",
+          "name": "Agence Nationale de la Recherche",
+          "doi-asserted-by": "crossref",
+          "award": [
+            "ANR-16-CONV-0004"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "ANR-16-CONV-0004"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "10.13039/501100001665",
+              "id-type": "DOI",
+              "asserted-by": "crossref"
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/100008920",
+          "name": "University of Saskatchewan",
+          "doi-asserted-by": "crossref",
+          "id": [
+            {
+              "id": "10.13039/100008920",
+              "id-type": "DOI",
+              "asserted-by": "crossref"
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/501100003032",
+          "name": "ANRT",
+          "doi-asserted-by": "crossref",
+          "id": [
+            {
+              "id": "10.13039/501100003032",
+              "id-type": "DOI",
+              "asserted-by": "crossref"
+            }
+          ]
+        }
+      ],
+      "content-domain": {
+        "domain": [
+          "elsevier.com",
+          "sciencedirect.com"
+        ],
+        "crossmark-restriction": true
+      },
+      "short-container-title": [
+        "Plant Phenomics"
+      ],
+      "published-print": {
+        "date-parts": [
+          [
+            2021
+          ]
+        ]
+      },
+      "DOI": "10.34133/2021/9846158",
+      "type": "journal-article",
+      "created": {
+        "date-parts": [
+          [
+            2021,
+            9,
+            22
+          ]
+        ],
+        "date-time": "2021-09-22T23:46:31Z",
+        "timestamp": 1632354391000
+      },
+      "page": "9846158",
+      "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+      "source": "Crossref",
+      "is-referenced-by-count": 162,
+      "special_numbering": "C",
+      "title": [
+        "Global Wheat Head Detection 2021: An Improved Dataset for Benchmarking Wheat Head Detection Methods"
+      ],
+      "prefix": "10.1016",
+      "volume": "2021",
+      "author": [
+        {
+          "ORCID": "https://orcid.org/0000-0003-1116-5540",
+          "authenticated-orcid": false,
+          "given": "Etienne",
+          "family": "David",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0001-7860-7257",
+          "authenticated-orcid": false,
+          "given": "Mario",
+          "family": "Serouart",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-5867-9613",
+          "authenticated-orcid": false,
+          "given": "Daniel",
+          "family": "Smith",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-5367-184X",
+          "authenticated-orcid": false,
+          "given": "Simon",
+          "family": "Madec",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-4878-2035",
+          "authenticated-orcid": false,
+          "given": "Kaaviya",
+          "family": "Velumani",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0003-4649-4192",
+          "authenticated-orcid": false,
+          "given": "Shouyang",
+          "family": "Liu",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-7144-6865",
+          "authenticated-orcid": false,
+          "given": "Xu",
+          "family": "Wang",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0003-3000-9084",
+          "authenticated-orcid": false,
+          "given": "Francisco",
+          "family": "Pinto",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Shahameh",
+          "family": "Shafiee",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-1711-6961",
+          "authenticated-orcid": false,
+          "given": "Izzat S.A.",
+          "family": "Tahir",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0003-0203-0759",
+          "authenticated-orcid": false,
+          "given": "Hisashi",
+          "family": "Tsujimoto",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-9019-8692",
+          "authenticated-orcid": false,
+          "given": "Shuhei",
+          "family": "Nasuda",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0003-1551-0970",
+          "authenticated-orcid": false,
+          "given": "Bangyou",
+          "family": "Zheng",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0001-8517-6555",
+          "authenticated-orcid": false,
+          "given": "Norbert",
+          "family": "Kirchgessner",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0003-4343-0476",
+          "authenticated-orcid": false,
+          "given": "Helge",
+          "family": "Aasen",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-2309-1625",
+          "authenticated-orcid": false,
+          "given": "Andreas",
+          "family": "Hund",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0003-0352-227X",
+          "authenticated-orcid": false,
+          "given": "Pouria",
+          "family": "Sadhegi-Tehran",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0001-8184-339X",
+          "authenticated-orcid": false,
+          "given": "Koichi",
+          "family": "Nagasawa",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-5199-2308",
+          "authenticated-orcid": false,
+          "given": "Goro",
+          "family": "Ishikawa",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0001-6005-3778",
+          "authenticated-orcid": false,
+          "given": "Sébastien",
+          "family": "Dandrifosse",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0003-4706-3650",
+          "authenticated-orcid": false,
+          "given": "Alexis",
+          "family": "Carlier",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0001-8411-3990",
+          "authenticated-orcid": false,
+          "given": "Benjamin",
+          "family": "Dumont",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-3188-4772",
+          "authenticated-orcid": false,
+          "given": "Benoit",
+          "family": "Mercatoris",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0003-1840-5842",
+          "authenticated-orcid": false,
+          "given": "Byron",
+          "family": "Evers",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-2096-2747",
+          "authenticated-orcid": false,
+          "given": "Ken",
+          "family": "Kuroki",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0001-6135-402X",
+          "authenticated-orcid": false,
+          "given": "Haozhou",
+          "family": "Wang",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Masanori",
+          "family": "Ishii",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-7708-4674",
+          "authenticated-orcid": false,
+          "given": "Minhajul A.",
+          "family": "Badhon",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-7536-3856",
+          "authenticated-orcid": false,
+          "given": "Curtis",
+          "family": "Pozniak",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0001-7228-053X",
+          "authenticated-orcid": false,
+          "given": "David Shaner",
+          "family": "LeBauer",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-8594-8794",
+          "authenticated-orcid": false,
+          "given": "Morten",
+          "family": "Lillemo",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-7856-1399",
+          "authenticated-orcid": false,
+          "given": "Jesse",
+          "family": "Poland",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0003-4732-8452",
+          "authenticated-orcid": false,
+          "given": "Scott",
+          "family": "Chapman",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-6162-2562",
+          "authenticated-orcid": false,
+          "given": "Benoit",
+          "family": "de Solan",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-7655-8997",
+          "authenticated-orcid": false,
+          "given": "Frédéric",
+          "family": "Baret",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-2044-2565",
+          "authenticated-orcid": false,
+          "given": "Ian",
+          "family": "Stavness",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-3017-5464",
+          "authenticated-orcid": false,
+          "given": "Wei",
+          "family": "Guo",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "member": "78",
+      "reference": [
+        {
+          "key": "10.34133/2021/9846158_bib1",
+          "doi-asserted-by": "crossref",
+          "unstructured": "N. Sambasivan, S. Kapania, H. Highfill, D. Akrong, P. Paritosh, and L. M. Aroyo, Everyone wants to do the model work, not the data work: data cascades in high-stakes AI, New York, NY, USA, 2021.",
+          "DOI": "10.1145/3411764.3445518"
+        },
+        {
+          "key": "10.34133/2021/9846158_bib2",
+          "series-title": "2009 IEEE Conference on Computer Vision and Pattern Recognition",
+          "first-page": "248",
+          "article-title": "“ImageNet: a large-scale hierarchical image database",
+          "author": "Deng",
+          "year": "2009"
+        },
+        {
+          "key": "10.34133/2021/9846158_bib3",
+          "first-page": "740",
+          "article-title": "“Microsoft coco: common objects in context,”",
+          "author": "Lin",
+          "year": "2014",
+          "journal-title": "European conference on computer vision"
+        },
+        {
+          "issue": "5",
+          "key": "10.34133/2021/9846158_bib4",
+          "doi-asserted-by": "crossref",
+          "first-page": "735",
+          "DOI": "10.1007/s00138-015-0734-6",
+          "article-title": "“Multi-modality imagery database for plant phenotyping,”",
+          "volume": "27",
+          "author": "Cruz",
+          "year": "2016",
+          "journal-title": "Machine Vision and Applications"
+        },
+        {
+          "key": "10.34133/2021/9846158_bib5",
+          "doi-asserted-by": "crossref",
+          "first-page": "1544",
+          "DOI": "10.3389/fpls.2018.01544",
+          "article-title": "“Aerial imagery analysis – quantifying appearance and number of sorghum heads for applications in breeding and agronomy,”",
+          "volume": "9",
+          "author": "Guo",
+          "year": "2018",
+          "journal-title": "Frontiers in Plant Science"
+        },
+        {
+          "key": "10.34133/2021/9846158_bib6",
+          "series-title": "“An open access repository of images on plant health to enable the development of mobile disease diagnostics through machine learning and crowdsourcing,”",
+          "author": "Hughes",
+          "year": "2015"
+        },
+        {
+          "key": "10.34133/2021/9846158_bib7",
+          "article-title": "“Data from: TERRA-REF, an open reference data set from high resolution genomics, phenomics, and imaging sensors,”",
+          "author": "LeBauer",
+          "year": "2020",
+          "journal-title": "Dryad"
+        },
+        {
+          "issue": "8",
+          "key": "10.34133/2021/9846158_bib8",
+          "doi-asserted-by": "crossref",
+          "first-page": "1246",
+          "DOI": "10.3390/rs12081246",
+          "article-title": "“Open plant phenotype database of common weeds in Denmark,”",
+          "volume": "12",
+          "author": "Leminen Madsen",
+          "year": "2020",
+          "journal-title": "Remote Sensing"
+        },
+        {
+          "issue": "1",
+          "key": "10.34133/2021/9846158_bib9",
+          "doi-asserted-by": "crossref",
+          "first-page": "79",
+          "DOI": "10.1186/s13007-017-0224-0",
+          "article-title": "“TasselNet: counting maize tassels in the wild via local counts regression network,”",
+          "volume": "13",
+          "author": "Lu",
+          "year": "2017",
+          "journal-title": "Plant Methods"
+        },
+        {
+          "key": "10.34133/2021/9846158_bib10",
+          "author": "Madec"
+        },
+        {
+          "issue": "4",
+          "key": "10.34133/2021/9846158_bib11",
+          "doi-asserted-by": "crossref",
+          "first-page": "585",
+          "DOI": "10.1007/s00138-015-0737-3",
+          "article-title": "“Leaf segmentation in plant phenotyping: a collation study,”",
+          "volume": "27",
+          "author": "Scharr",
+          "year": "2016",
+          "journal-title": "Machine Vision and Applications"
+        },
+        {
+          "issue": "9",
+          "key": "10.34133/2021/9846158_bib12",
+          "doi-asserted-by": "crossref",
+          "DOI": "10.1002/aps3.11390",
+          "article-title": "“The Plant Pathology challenge 2020 data set to classify foliar disease of apples,”",
+          "volume": "8",
+          "author": "Thapa",
+          "year": "2020",
+          "journal-title": "Applications in Plant Sciences"
+        },
+        {
+          "issue": "1",
+          "key": "10.34133/2021/9846158_bib13",
+          "doi-asserted-by": "crossref",
+          "first-page": "440",
+          "DOI": "10.1186/s13104-018-3548-6",
+          "article-title": "“Image set for deep learning: field images of maize annotated with disease symptoms,”",
+          "volume": "11",
+          "author": "Wiesner-Hanks",
+          "year": "2018",
+          "journal-title": "BMC Research Notes"
+        },
+        {
+          "key": "10.34133/2021/9846158_bib14",
+          "unstructured": "E. David, F. Ogidi, W. Guo, F. Baret, and I. Stavness, Global Wheat Challenge 2020: analysis of the competition design and winning models, 2021."
+        },
+        {
+          "issue": "2",
+          "key": "10.34133/2021/9846158_bib15",
+          "doi-asserted-by": "crossref",
+          "first-page": "852",
+          "DOI": "10.1109/LRA.2020.2965061",
+          "article-title": "“MinneApple: a benchmark dataset for apple detection and segmentation,”",
+          "volume": "5",
+          "author": "Hani",
+          "year": "2020",
+          "journal-title": "IEEE Robotics and Automation Letters"
+        },
+        {
+          "key": "10.34133/2021/9846158_bib16",
+          "doi-asserted-by": "crossref",
+          "first-page": "80",
+          "DOI": "10.1016/j.patrec.2015.10.013",
+          "article-title": "“Finely-grained annotated datasets for image-based plant phenotyping,”",
+          "volume": "81",
+          "author": "Minervini",
+          "year": "2016",
+          "journal-title": "Pattern Recognition Letters"
+        },
+        {
+          "issue": "2",
+          "key": "10.34133/2021/9846158_bib17",
+          "doi-asserted-by": "crossref",
+          "first-page": "99",
+          "DOI": "10.1016/j.tplants.2018.10.016",
+          "article-title": "“Sharing the right data right: a symbiosis with machine learning,”",
+          "volume": "24",
+          "author": "Tsaftaris",
+          "year": "2019",
+          "journal-title": "Trends in Plant Science"
+        },
+        {
+          "key": "10.34133/2021/9846158_bib18",
+          "doi-asserted-by": "crossref",
+          "DOI": "10.34133/2020/3521852",
+          "article-title": "“Global Wheat Head Detection (GWHD) dataset: a large and diverse dataset of high-resolution RGB-labelled images to develop and benchmark wheat head detection methods,”",
+          "volume": "2020",
+          "author": "David",
+          "year": "2020",
+          "journal-title": "Plant Phenomics"
+        },
+        {
+          "key": "10.34133/2021/9846158_bib19",
+          "doi-asserted-by": "crossref",
+          "first-page": "13",
+          "DOI": "10.1155/2021/6685954",
+          "article-title": "“A novel pyramid network with feature fusion and disentanglement for object detection,”",
+          "volume": "2021",
+          "author": "Yu",
+          "year": "2021",
+          "journal-title": "Computational Intelligence and Neuroscience"
+        },
+        {
+          "key": "10.34133/2021/9846158_bib20",
+          "first-page": "330",
+          "article-title": "“Unsupervised domain adaptation for plant organ counting,”",
+          "author": "Ayalew",
+          "year": "2020",
+          "journal-title": "European conference on computer vision"
+        },
+        {
+          "key": "10.34133/2021/9846158_bib21",
+          "first-page": "5641",
+          "article-title": "“Wheat heads detection using deep learning algorithms,”",
+          "author": "Datta",
+          "year": "2021",
+          "journal-title": "Annals of the Romanian Society for Cell Biology"
+        },
+        {
+          "issue": "2",
+          "key": "10.34133/2021/9846158_bib22",
+          "doi-asserted-by": "crossref",
+          "first-page": "198",
+          "DOI": "10.1080/07038992.2021.1906213",
+          "article-title": "“Wheat head detection using deep, semi-supervised and ensemble learning,”",
+          "volume": "47",
+          "author": "Fourati",
+          "year": "2021",
+          "journal-title": "Canadian Journal of Remote Sensing"
+        },
+        {
+          "key": "10.34133/2021/9846158_bib23",
+          "author": "Fourati"
+        },
+        {
+          "issue": "2",
+          "key": "10.34133/2021/9846158_bib24",
+          "doi-asserted-by": "crossref",
+          "first-page": "2902",
+          "DOI": "10.1109/LRA.2021.3062586",
+          "article-title": "“Deep regression versus detection for counting in robotic phenotyping,”",
+          "volume": "6",
+          "author": "Gomez",
+          "year": "2021",
+          "journal-title": "IEEE Robotics and Automation Letters"
+        },
+        {
+          "issue": "1",
+          "key": "10.34133/2021/9846158_bib25",
+          "doi-asserted-by": "crossref",
+          "first-page": "191",
+          "DOI": "10.3390/s21010191",
+          "article-title": "“Real-time detection for wheat head applying deep neural network,”",
+          "volume": "21",
+          "author": "Gong",
+          "year": "2021",
+          "journal-title": "Sensors"
+        },
+        {
+          "key": "10.34133/2021/9846158_bib26",
+          "doi-asserted-by": "crossref",
+          "first-page": "189043",
+          "DOI": "10.1109/ACCESS.2020.3031896",
+          "article-title": "“A robust method for wheatear detection using UAV in natural scenes,”",
+          "volume": "8",
+          "author": "He",
+          "year": "2020",
+          "journal-title": "IEEE Access"
+        },
+        {
+          "issue": "1",
+          "key": "10.34133/2021/9846158_bib27",
+          "doi-asserted-by": "crossref",
+          "first-page": "156",
+          "DOI": "10.1186/s13007-020-00698-y",
+          "article-title": "“DeepFlower: a deep learning-based approach to characterize flowering patterns of cotton plants in the field,”",
+          "volume": "16",
+          "author": "Jiang",
+          "year": "2020",
+          "journal-title": "Plant Methods"
+        },
+        {
+          "key": "10.34133/2021/9846158_bib28",
+          "series-title": "Proceedings of the 2020 4th International Conference on Electronic Information Technology and Computer Engineering",
+          "first-page": "579",
+          "article-title": "“Few training data for objection detection",
+          "author": "Jiang",
+          "year": "2020"
+        },
+        {
+          "key": "10.34133/2021/9846158_bib29",
+          "series-title": "Machine Learning and Information Processing: Proceedings of ICMLIP 2020",
+          "first-page": "403",
+          "article-title": "“Computer vision-based wheat grading and breed classification system: a design approach,”",
+          "volume": "vol. 1311",
+          "author": "Karwande",
+          "year": "2021"
+        },
+        {
+          "key": "10.34133/2021/9846158_bib30",
+          "doi-asserted-by": "crossref",
+          "first-page": "24",
+          "DOI": "10.1016/j.isprsjprs.2020.12.010",
+          "article-title": "“Review on convolutional neural networks (CNN) in vegetation remote sensing,”",
+          "volume": "173",
+          "author": "Kattenborn",
+          "year": "2021",
+          "journal-title": "ISPRS Journal of Photogrammetry and Remote Sensing"
+        },
+        {
+          "key": "10.34133/2021/9846158_bib31",
+          "author": "Khaki"
+        },
+        {
+          "key": "10.34133/2021/9846158_bib32",
+          "unstructured": "S. U. Kolhar, and J. Jagtap, Bibliometric Review on Image Based Plant Phenotyping, p. 16."
+        },
+        {
+          "issue": "14",
+          "key": "10.34133/2021/9846158_bib33",
+          "doi-asserted-by": "crossref",
+          "first-page": "4845",
+          "DOI": "10.3390/s21144845",
+          "article-title": "“Wheat ear recognition based on RetinaNet and transfer learning,”",
+          "volume": "21",
+          "author": "Li",
+          "year": "2021",
+          "journal-title": "Sensors"
+        },
+        {
+          "key": "10.34133/2021/9846158_bib34",
+          "series-title": "Detektion von Weizenähren mithilfe neuronaler Netze und synthetisch erzeugter Trainingsdaten",
+          "author": "Lucks",
+          "year": "2021"
+        },
+        {
+          "key": "10.34133/2021/9846158_bib35",
+          "doi-asserted-by": "crossref",
+          "first-page": "76235",
+          "DOI": "10.1109/ACCESS.2021.3080836",
+          "article-title": "“Web-SpikeSegNet: deep learning framework for recognition and counting of spikes from visual images of wheat plants,”",
+          "volume": "9",
+          "author": "Misra",
+          "year": "2021",
+          "journal-title": "IEEE Access"
+        },
+        {
+          "key": "10.34133/2021/9846158_bib36",
+          "doi-asserted-by": "crossref",
+          "DOI": "10.34133/2021/9846470",
+          "article-title": "“Deep multiview image fusion for soybean yield estimation in breeding applications,”",
+          "volume": "2021",
+          "author": "Riera",
+          "year": "2021",
+          "journal-title": "Plant Phenomics"
+        },
+        {
+          "issue": "6",
+          "key": "10.34133/2021/9846158_bib37",
+          "doi-asserted-by": "crossref",
+          "first-page": "1845",
+          "DOI": "10.1007/s00122-021-03864-5",
+          "article-title": "“Scaling up high-throughput phenotyping for abiotic stress selection in the field,”",
+          "volume": "134",
+          "author": "Smith",
+          "year": "2021",
+          "journal-title": "Theoretical and Applied Genetics"
+        },
+        {
+          "issue": "1",
+          "key": "10.34133/2021/9846158_bib38",
+          "first-page": "1",
+          "article-title": "“Transfer learning algorithm for object detection,”",
+          "volume": "10",
+          "author": "Suzuki",
+          "year": "2021",
+          "journal-title": "Bulletin of Networking, Computing, Systems, and Software"
+        },
+        {
+          "issue": "21",
+          "key": "10.34133/2021/9846158_bib39",
+          "doi-asserted-by": "crossref",
+          "first-page": "3617",
+          "DOI": "10.3390/rs12213617",
+          "article-title": "“High-throughput phenotyping of soybean maturity using time series UAV imagery and convolutional neural networks,”",
+          "volume": "12",
+          "author": "Trevisan",
+          "year": "2020",
+          "journal-title": "Remote Sensing"
+        },
+        {
+          "key": "10.34133/2021/9846158_bib40",
+          "author": "Velumani"
+        },
+        {
+          "key": "10.34133/2021/9846158_bib41",
+          "series-title": "European Conference on Computer Vision",
+          "first-page": "450",
+          "article-title": "“BTWD: bag of tricks for wheat detection,”",
+          "author": "Wu",
+          "year": "2020"
+        },
+        {
+          "issue": "13",
+          "key": "10.34133/2021/9846158_bib42",
+          "doi-asserted-by": "crossref",
+          "first-page": "2622",
+          "DOI": "10.3390/rs13132622",
+          "article-title": "“EasyIDP: a Python package for intermediate data processing in UAV-based plant phenotyping,”",
+          "volume": "13",
+          "author": "Wang",
+          "year": "2021",
+          "journal-title": "Remote Sensing"
+        },
+        {
+          "key": "10.34133/2021/9846158_bib43",
+          "first-page": "1139",
+          "article-title": "“Occlusion robust wheat ear counting algorithm based on deep learning,”",
+          "volume": "12",
+          "author": "Wang",
+          "year": "2021",
+          "journal-title": "Frontiers in Plant Science"
+        },
+        {
+          "issue": "6",
+          "key": "10.34133/2021/9846158_bib44",
+          "doi-asserted-by": "crossref",
+          "first-page": "1202",
+          "DOI": "10.3390/agronomy11061202",
+          "article-title": "“Rapid detection and counting of wheat ears in the field using YOLOv4 with attention module,”",
+          "volume": "11",
+          "author": "Yang",
+          "year": "2021",
+          "journal-title": "Agronomy"
+        },
+        {
+          "key": "10.34133/2021/9846158_bib45",
+          "first-page": "1",
+          "article-title": "“TasselNetV3: Explainable Plant Counting With Guided Upsampling and Background Suppression,”",
+          "author": "Lu",
+          "year": "2021",
+          "journal-title": "IEEE Transactions on Geoscience and Remote Sensing"
+        },
+        {
+          "issue": "7",
+          "key": "10.34133/2021/9846158_bib46",
+          "doi-asserted-by": "crossref",
+          "first-page": "1380",
+          "DOI": "10.3390/rs13071380",
+          "article-title": "“Registration and fusion of close-range multimodal wheat images in field conditions,”",
+          "volume": "13",
+          "author": "Dandrifosse",
+          "year": "2021",
+          "journal-title": "Remote Sensing"
+        },
+        {
+          "issue": "giz120",
+          "key": "10.34133/2021/9846158_bib47",
+          "article-title": "“High-throughput phenotyping with deep learning gives insight into the genetic architecture of flowering time in wheat,”",
+          "volume": "8",
+          "author": "Wang",
+          "year": "2019",
+          "journal-title": "GigaScience"
+        },
+        {
+          "key": "10.34133/2021/9846158_bib48",
+          "author": "Tolias"
+        },
+        {
+          "key": "10.34133/2021/9846158_bib49",
+          "unstructured": "L. McInnes, J. Healy, and J. Melville, UMAP: Uuniform manifold approximation and projection for dimension reduction., 2020."
+        },
+        {
+          "key": "10.34133/2021/9846158_bib50",
+          "author": "Koh"
+        }
+      ],
+      "container-title": [
+        "Plant Phenomics"
+      ],
+      "original-title": [],
+      "language": "en",
+      "link": [
+        {
+          "URL": "http://downloads.spj.sciencemag.org/plantphenomics/2021/9846158.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "http://downloads.spj.sciencemag.org/plantphenomics/2021/9846158.xml",
+          "content-type": "application/xml",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://api.elsevier.com/content/article/PII:S2643651524000591?httpAccept=text/xml",
+          "content-type": "text/xml",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://api.elsevier.com/content/article/PII:S2643651524000591?httpAccept=text/plain",
+          "content-type": "text/plain",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://spj.science.org/doi/pdf/10.34133/2021/9846158",
+          "content-type": "unspecified",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "deposited": {
+        "date-parts": [
+          [
+            2025,
+            1,
+            29
+          ]
+        ],
+        "date-time": "2025-01-29T10:44:23Z",
+        "timestamp": 1738147463000
+      },
+      "score": 1,
+      "resource": {
+        "primary": {
+          "URL": "https://linkinghub.elsevier.com/retrieve/pii/S2643651524000591"
+        }
+      },
+      "subtitle": [],
+      "short-title": [],
+      "issued": {
+        "date-parts": [
+          [
+            2021
+          ]
+        ]
+      },
+      "references-count": 50,
+      "alternative-id": [
+        "S2643651524000591"
+      ],
+      "URL": "https://doi.org/10.34133/2021/9846158",
+      "relation": {},
+      "ISSN": [
+        "2643-6515"
+      ],
+      "issn-type": [
+        {
+          "value": "2643-6515",
+          "type": "print"
+        }
+      ],
+      "subject": [],
+      "published": {
+        "date-parts": [
+          [
+            2021
+          ]
+        ]
+      },
+      "assertion": [
+        {
+          "value": "Elsevier",
+          "name": "publisher",
+          "label": "This article is maintained by"
+        },
+        {
+          "value": "Global Wheat Head Detection 2021: An Improved Dataset for Benchmarking Wheat Head Detection Methods",
+          "name": "articletitle",
+          "label": "Article Title"
+        },
+        {
+          "value": "Plant Phenomics",
+          "name": "journaltitle",
+          "label": "Journal Title"
+        },
+        {
+          "value": "https://doi.org/10.34133/2021/9846158",
+          "name": "articlelink",
+          "label": "CrossRef DOI link to publisher maintained version"
+        },
+        {
+          "value": "article",
+          "name": "content_type",
+          "label": "Content Type"
+        },
+        {
+          "value": "Copyright © 2021 Etienne David et al",
+          "name": "copyright",
+          "label": "Copyright"
+        }
+      ],
+      "article-number": "9846158"
+    }
+  }
+}

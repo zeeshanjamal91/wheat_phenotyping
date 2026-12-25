@@ -1,0 +1,124 @@
+{
+  "meta": {
+    "url": "https://zenodo.org/api/records/5092309",
+    "final_url": "https://zenodo.org/api/records/5092309",
+    "status_code": 200,
+    "fetched_at_utc": "2026-12-25T03:40:26.676349+00:00"
+  },
+  "data": {
+    "created": "2021-07-12T15:14:08.044906+00:00",
+    "modified": "2021-07-13T01:48:28.164668+00:00",
+    "id": 5092309,
+    "conceptrecid": "5092308",
+    "doi": "10.5281/zenodo.5092309",
+    "conceptdoi": "10.5281/zenodo.5092308",
+    "doi_url": "https://doi.org/10.5281/zenodo.5092309",
+    "metadata": {
+      "title": "Global Wheat Head Dataset 2021",
+      "doi": "10.5281/zenodo.5092309",
+      "publication_date": "2021-07-12",
+      "description": "<p>This is the full Global Wheat Head Dataset 2021. Labels are included in csv.</p>\n\n<p>Tutorials available here: https://www.aicrowd.com/challenges/global-wheat-challenge-2021</p>\n\n<p>&nbsp;</p>\n\n<p>🕵️ Introduction</p>\n\n<p>Wheat is the basis of the diet of a large part of humanity. Therefore, this cereal is widely studied by scientists to ensure food security. A tedious, yet important part of this&nbsp;research is the measurement of different characteristics of the plants, also known as&nbsp;Plant Phenotyping. Monitoring plant architectural characteristics allow the breeders to grow better varieties and the farmers to make better decisions, but this critical step is still done manually. The emergence of UAV, camera and smartphone makes in-field RGB images more available and could be a solution to manual measurement. For instance, the counting of the wheat head can be done with Deep Learning.&nbsp; However, this task can be visually challenging. There is often an overlap of dense wheat plants, and the wind can blur the photographs, making identify single heads difficult. Additionally, appearances vary due to maturity, colour, genotype, and head orientation. Finally, because wheat is grown worldwide, different varieties, planting densities, patterns, and field conditions must be considered. To end manual counting, a robust algorithm must be created to address all these issues.&nbsp;</p>\n\n<p>💾 Dataset</p>\n\n<p>The dataset&nbsp;is composed of more than 6000 images of 1024x1024 pixels containing 300k+ unique wheat heads, with the corresponding bounding boxes. The images come from 11 countries and covers 44 unique measurement sessions. A measurement session is a set of images acquired at the same location, during a coherent timestamp (usually a few hours), with a specific sensor. In comparison to the 2020 competition on Kaggle, it represents 4 new countries, 22 new measurements sessions, 1200 new images and 120k new wheat heads. This amount of new situations will help to reinforce the quality of the test dataset. The 2020 dataset was labelled by researchers and students from 9 institutions across 7 countries. The additional data have been labelled by Human in the Loop, an ethical AI labelling company. We hope these changes will help in&nbsp;finding the most robust algorithms possible!</p>\n\n<p>The task is to localize the wheat head contained in each image. The goal is to obtain a model which is robust to variation in shape, illumination, sensor and locations. A set of boxes coordinates is provided for each image.</p>\n\n<p>The training dataset will be the images acquired in Europe and Canada, which cover approximately 4000 images and the test dataset will be composed of the images from North America (except Canada), Asia, Oceania and Africa and covers approximately 2000 images. It represents 7 new measurements sessions available for training but 17 new measurements sessions for the test!</p>\n\n<p>📁 Files</p>\n\n<p>Following files are available in the <code>resources</code> section:</p>\n\n<ul>\n\t<li>\n\t<p><code>images: the folder contains all images</code></p>\n\t</li>\n\t<li>\n\t<p><code>competition_train.csv , competition_val.csv, competition_test.csv : contains the splits used for the 2021 Global Wheat Challenge</code></p>\n\n\t<ul>\n\t\t<li>\n\t\t<p><code>Val contains the &quot;public test&quot;, which is the test set of Global Wheat Head 2020</code></p>\n\t\t</li>\n\t\t<li>\n\t\t<p><code>Test contains the &quot;private test&quot;.</code></p>\n\t\t</li>\n\t</ul>\n\t</li>\n\t<li>\n\t<p><code>Metadata.csv : contains additional metadatas for each domain</code></p>\n\t</li>\n</ul>\n\n<p>💻&nbsp;Labels</p>\n\n<ul>\n\t<li>All boxes are contained in a csv with three columns <code>image_name</code>, BoxesString&nbsp;and domain</li>\n\t<li><code>image_name</code>&nbsp;is the name of the image, without the suffix. All images have a .png extension</li>\n\t<li>BoxesString&nbsp;is a string containing all predicted boxes with the format [x_min,y_min, x_max,y_max]. To concatenate a list of boxes into a PredString, please concatenate all list of coordinates with one space (&quot; &quot;) and all boxes with one semi-column &quot;;&quot;. If there is no box, BoxesString is equal to &quot;no_box&quot;.</li>\n\t<li>domain give the domain for each image</li>\n</ul>\n\n<p>&nbsp;</p>\n\n<p>If you use the dataset for your research, please do not forget to quote:</p>\n\n<pre>@article{david2020global,\n  title={Global Wheat Head Detection (GWHD) dataset: a large and diverse dataset of high-resolution RGB-labelled images to develop and benchmark wheat head detection methods},\n  author={David, Etienne and Madec, Simon and Sadeghi-Tehran, Pouria and Aasen, Helge and Zheng, Bangyou and Liu, Shouyang and Kirchgessner, Norbert and Ishikawa, Goro and Nagasawa, Koichi and Badhon, Minhajul A and others},\n  journal={Plant Phenomics},\n  volume={2020},\n  year={2020},\n  publisher={Science Partner Journal}\n}\n</pre>\n\n<p>@misc{david2021global,<br>\n&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; title={Global Wheat Head Dataset 2021: more diversity to improve the benchmarking of wheat head localization methods},<br>\n&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; author={Etienne David and Mario Serouart and Daniel Smith and Simon Madec and Kaaviya Velumani and Shouyang Liu and Xu Wang and Francisco Pinto Espinosa and Shahameh Shafiee and Izzat S. A. Tahir and Hisashi Tsujimoto and Shuhei Nasuda and Bangyou Zheng and Norbert Kichgessner and Helge Aasen and Andreas Hund and Pouria Sadhegi-Tehran and Koichi Nagasawa and Goro Ishikawa and S&eacute;bastien Dandrifosse and Alexis Carlier and Benoit Mercatoris and Ken Kuroki and Haozhou Wang and Masanori Ishii and Minhajul A. Badhon and Curtis Pozniak and David Shaner LeBauer and Morten Lilimo and Jesse Poland and Scott Chapman and Benoit de Solan and Fr&eacute;d&eacute;ric Baret and Ian Stavness and Wei Guo},<br>\n&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; year={2021},<br>\n&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; eprint={2105.07660},<br>\n&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; archivePrefix={arXiv},<br>\n&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; primaryClass={cs.CV}<br>\n}</p>",
+      "access_right": "open",
+      "creators": [
+        {
+          "name": "DAVID Etienne",
+          "affiliation": "INRAe"
+        }
+      ],
+      "keywords": [
+        "deep learning",
+        "wheat counting",
+        "plant phenotyping"
+      ],
+      "version": "1.0",
+      "references": [
+        "Global Wheat Head Dataset 2021: more diversity to improve the benchmarking of wheat head localization methods, David et al, https://arxiv.org/abs/2105.07660"
+      ],
+      "resource_type": {
+        "title": "Dataset",
+        "type": "dataset"
+      },
+      "license": {
+        "id": "cc-by-4.0"
+      },
+      "relations": {
+        "version": [
+          {
+            "index": 0,
+            "is_last": true,
+            "parent": {
+              "pid_type": "recid",
+              "pid_value": "5092308"
+            }
+          }
+        ]
+      }
+    },
+    "title": "Global Wheat Head Dataset 2021",
+    "links": {
+      "self": "https://zenodo.org/api/records/5092309",
+      "self_html": "https://zenodo.org/records/5092309",
+      "preview_html": "https://zenodo.org/records/5092309?preview=1",
+      "doi": "https://doi.org/10.5281/zenodo.5092309",
+      "self_doi": "https://doi.org/10.5281/zenodo.5092309",
+      "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.5092309",
+      "reserve_doi": "https://zenodo.org/api/records/5092309/draft/pids/doi",
+      "parent": "https://zenodo.org/api/records/5092308",
+      "parent_html": "https://zenodo.org/records/5092308",
+      "parent_doi": "https://doi.org/10.5281/zenodo.5092308",
+      "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.5092308",
+      "self_iiif_manifest": "https://zenodo.org/api/iiif/record:5092309/manifest",
+      "self_iiif_sequence": "https://zenodo.org/api/iiif/record:5092309/sequence/default",
+      "files": "https://zenodo.org/api/records/5092309/files",
+      "media_files": "https://zenodo.org/api/records/5092309/media-files",
+      "latest": "https://zenodo.org/api/records/5092309/versions/latest",
+      "latest_html": "https://zenodo.org/records/5092309/latest",
+      "versions": "https://zenodo.org/api/records/5092309/versions",
+      "draft": "https://zenodo.org/api/records/5092309/draft",
+      "access_links": "https://zenodo.org/api/records/5092309/access/links",
+      "access_grants": "https://zenodo.org/api/records/5092309/access/grants",
+      "access_users": "https://zenodo.org/api/records/5092309/access/users",
+      "access_request": "https://zenodo.org/api/records/5092309/access/request",
+      "access": "https://zenodo.org/api/records/5092309/access",
+      "communities": "https://zenodo.org/api/records/5092309/communities",
+      "communities-suggestions": "https://zenodo.org/api/records/5092309/communities-suggestions",
+      "request_deletion": "https://zenodo.org/api/records/5092309/request-deletion",
+      "file_modification": "https://zenodo.org/api/records/5092309/file-modification",
+      "quota_increase": "https://zenodo.org/api/records/5092309/quota-increase",
+      "requests": "https://zenodo.org/api/records/5092309/requests"
+    },
+    "updated": "2021-07-13T01:48:28.164668+00:00",
+    "recid": "5092309",
+    "revision": 2,
+    "files": [
+      {
+        "id": "4860d80a-e4b5-461d-8881-5fa343fe497b",
+        "key": "gwhd_2021.zip",
+        "size": 10215190132,
+        "checksum": "md5:22b4b542c9ae7e056d7fcdeae9ecaed5",
+        "links": {
+          "self": "https://zenodo.org/api/records/5092309/files/gwhd_2021.zip/content"
+        }
+      }
+    ],
+    "swh": {},
+    "owners": [
+      {
+        "id": "153939"
+      }
+    ],
+    "status": "published",
+    "stats": {
+      "downloads": 32602,
+      "unique_downloads": 11142,
+      "views": 17458,
+      "unique_views": 15378,
+      "version_downloads": 32577,
+      "version_unique_downloads": 11119,
+      "version_unique_views": 15326,
+      "version_views": 17405
+    },
+    "state": "done",
+    "submitted": true
+  }
+}
