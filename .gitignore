@@ -1,6 +1,10 @@
 # Data & raw artifacts (never commit datasets or sample images)
 data/
 
+# Large remote metadata listings (keep out of git; re-fetchable via 01_inspect_remote.py)
+manifests/remote_listings/hf_fip1_tree.json
+manifests/remote_listings/hf_fip1_dataset_info.json
+
 # Python virtual environments & caches
 .venv/
 venv/

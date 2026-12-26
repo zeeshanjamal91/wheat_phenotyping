@@ -1,0 +1,671 @@
+{
+  "source_columns_used": [
+    "inner_plot_images",
+    "alignment_dates"
+  ],
+  "deduplicated_on": "(plot_uid, normalized_image_path)",
+  "total_plots": 4058,
+  "check_genotype_count": 7,
+  "check_genotype_ids": [
+    "307bac44d4847dcfb57fa754108ec00b9e8ee9d24d215e55f07e592758413cac",
+    "38167a386a55f036149239e943f5006a98eca8906b086fe1a74ca48f72089753",
+    "65f032ac1ab69d3d436c03941ad50649b679f6e856698a5813a85d387e31551b",
+    "a6ed815e0372d7e5b2701f927c0899aeb9dac1548f16a215faa70990353e6b14",
+    "c0d1d3d29c35f62e37371a9bbf7505f71f58323844217b27719166bc39cc337a",
+    "f5d050885e485acd912f772b0327fbf409be57e103bce988fb4a9f816b192e81",
+    "fb6d1709a811bfe80dfbf4d5a17b38231de47dd3b38224eaccdef6bb80fa1ec4"
+  ],
+  "plots_belonging_to_7_check_genotypes": 369,
+  "total_dedup_aligned_imgs_by_year": {
+    "2016": 25566,
+    "2017": 14534,
+    "2018": 21105,
+    "2019": 6362,
+    "2021": 47056,
+    "2022": 36527
+  },
+  "total_raw_aligned_refs_by_year": {
+    "2016": 25566,
+    "2017": 14534,
+    "2018": 21266,
+    "2019": 6445,
+    "2021": 48285,
+    "2022": 36926
+  },
+  "ethz1_2018_06_06_aligned_images": 736,
+  "ethz1_2018_06_06_plots": 736,
+  "heading_grain_fill_pool_may20_jul10_excl_20180606": {
+    "2016": {
+      "dedup_imgs": 4385,
+      "plots": 700
+    },
+    "2017": {
+      "dedup_imgs": 4200,
+      "plots": 682
+    },
+    "2018": {
+      "dedup_imgs": 8728,
+      "plots": 754
+    },
+    "2019": {
+      "dedup_imgs": 735,
+      "plots": 172
+    },
+    "2021": {
+      "dedup_imgs": 16169,
+      "plots": 792
+    },
+    "2022": {
+      "dedup_imgs": 11073,
+      "plots": 792
+    }
+  },
+  "table1_vs_measured_dates": [
+    {
+      "harvest_year": 2016,
+      "measured_sowing_date": "2015-10-13",
+      "paper_sowing_date": "2015-10-13",
+      "sowing_diff_days_paper_minus_measured": 0,
+      "measured_harvest_date": "2016-07-27",
+      "paper_harvest_date": "2016-07-27",
+      "harvest_diff_days_paper_minus_measured": 0,
+      "earliest_aligned_image_date": "2015-11-09",
+      "latest_aligned_image_date": "2016-07-21",
+      "earliest_img_minus_paper_sowing_days": 27
+    },
+    {
+      "harvest_year": 2017,
+      "measured_sowing_date": "2016-11-01",
+      "paper_sowing_date": "2016-11-01",
+      "sowing_diff_days_paper_minus_measured": 0,
+      "measured_harvest_date": "2017-07-18",
+      "paper_harvest_date": "2017-07-19",
+      "harvest_diff_days_paper_minus_measured": 1,
+      "earliest_aligned_image_date": "2016-11-30",
+      "latest_aligned_image_date": "2017-07-19",
+      "earliest_img_minus_paper_sowing_days": 29
+    },
+    {
+      "harvest_year": 2018,
+      "measured_sowing_date": "2017-10-17",
+      "paper_sowing_date": "2017-11-02",
+      "sowing_diff_days_paper_minus_measured": 16,
+      "measured_harvest_date": "2018-07-13",
+      "paper_harvest_date": "2018-07-14",
+      "harvest_diff_days_paper_minus_measured": 1,
+      "earliest_aligned_image_date": "2017-12-13",
+      "latest_aligned_image_date": "2018-07-02",
+      "earliest_img_minus_paper_sowing_days": 41
+    },
+    {
+      "harvest_year": 2019,
+      "measured_sowing_date": "2018-10-17",
+      "paper_sowing_date": "2018-10-17",
+      "sowing_diff_days_paper_minus_measured": 0,
+      "measured_harvest_date": "2019-07-23",
+      "paper_harvest_date": "2019-07-23",
+      "harvest_diff_days_paper_minus_measured": 0,
+      "earliest_aligned_image_date": "2018-10-31",
+      "latest_aligned_image_date": "2019-07-18",
+      "earliest_img_minus_paper_sowing_days": 14
+    },
+    {
+      "harvest_year": 2021,
+      "measured_sowing_date": "2020-10-21",
+      "paper_sowing_date": "2020-10-21",
+      "sowing_diff_days_paper_minus_measured": 0,
+      "measured_harvest_date": "2021-07-29",
+      "paper_harvest_date": "2021-07-29",
+      "harvest_diff_days_paper_minus_measured": 0,
+      "earliest_aligned_image_date": "2020-11-13",
+      "latest_aligned_image_date": "2021-07-26",
+      "earliest_img_minus_paper_sowing_days": 23
+    },
+    {
+      "harvest_year": 2022,
+      "measured_sowing_date": "2021-10-25",
+      "paper_sowing_date": "2021-11-25",
+      "sowing_diff_days_paper_minus_measured": 31,
+      "measured_harvest_date": "2022-07-19",
+      "paper_harvest_date": "2022-07-19",
+      "harvest_diff_days_paper_minus_measured": 0,
+      "earliest_aligned_image_date": "2021-11-19",
+      "latest_aligned_image_date": "2022-07-18",
+      "earliest_img_minus_paper_sowing_days": -6
+    }
+  ],
+  "calendar_cutoffs": {
+    "05-20": {
+      "total": {
+        "plots_total": 4058,
+        "plots_with_ge1_img": 4058,
+        "dedup_imgs": 97176,
+        "raw_refs": 97630,
+        "plots_covered_pct": 100.0
+      },
+      "by_year": {
+        "2016": {
+          "plots_total": 710,
+          "plots_with_ge1_img": 710,
+          "dedup_imgs": 19522,
+          "raw_refs": 19522,
+          "plots_covered_pct": 100.0
+        },
+        "2017": {
+          "plots_total": 756,
+          "plots_with_ge1_img": 756,
+          "dedup_imgs": 9703,
+          "raw_refs": 9703,
+          "plots_covered_pct": 100.0
+        },
+        "2018": {
+          "plots_total": 756,
+          "plots_with_ge1_img": 756,
+          "dedup_imgs": 11641,
+          "raw_refs": 11641,
+          "plots_covered_pct": 100.0
+        },
+        "2019": {
+          "plots_total": 252,
+          "plots_with_ge1_img": 252,
+          "dedup_imgs": 5398,
+          "raw_refs": 5398,
+          "plots_covered_pct": 100.0
+        },
+        "2021": {
+          "plots_total": 792,
+          "plots_with_ge1_img": 792,
+          "dedup_imgs": 26664,
+          "raw_refs": 27116,
+          "plots_covered_pct": 100.0
+        },
+        "2022": {
+          "plots_total": 792,
+          "plots_with_ge1_img": 792,
+          "dedup_imgs": 24248,
+          "raw_refs": 24250,
+          "plots_covered_pct": 100.0
+        }
+      }
+    },
+    "06-01": {
+      "total": {
+        "plots_total": 4058,
+        "plots_with_ge1_img": 4058,
+        "dedup_imgs": 108716,
+        "raw_refs": 109269,
+        "plots_covered_pct": 100.0
+      },
+      "by_year": {
+        "2016": {
+          "plots_total": 710,
+          "plots_with_ge1_img": 710,
+          "dedup_imgs": 20898,
+          "raw_refs": 20898,
+          "plots_covered_pct": 100.0
+        },
+        "2017": {
+          "plots_total": 756,
+          "plots_with_ge1_img": 756,
+          "dedup_imgs": 11595,
+          "raw_refs": 11595,
+          "plots_covered_pct": 100.0
+        },
+        "2018": {
+          "plots_total": 756,
+          "plots_with_ge1_img": 756,
+          "dedup_imgs": 14626,
+          "raw_refs": 14626,
+          "plots_covered_pct": 100.0
+        },
+        "2019": {
+          "plots_total": 252,
+          "plots_with_ge1_img": 252,
+          "dedup_imgs": 5526,
+          "raw_refs": 5609,
+          "plots_covered_pct": 100.0
+        },
+        "2021": {
+          "plots_total": 792,
+          "plots_with_ge1_img": 792,
+          "dedup_imgs": 29832,
+          "raw_refs": 30300,
+          "plots_covered_pct": 100.0
+        },
+        "2022": {
+          "plots_total": 792,
+          "plots_with_ge1_img": 792,
+          "dedup_imgs": 26239,
+          "raw_refs": 26241,
+          "plots_covered_pct": 100.0
+        }
+      }
+    },
+    "06-15": {
+      "total": {
+        "plots_total": 4058,
+        "plots_with_ge1_img": 4058,
+        "dedup_imgs": 121150,
+        "raw_refs": 122069,
+        "plots_covered_pct": 100.0
+      },
+      "by_year": {
+        "2016": {
+          "plots_total": 710,
+          "plots_with_ge1_img": 710,
+          "dedup_imgs": 22252,
+          "raw_refs": 22252,
+          "plots_covered_pct": 100.0
+        },
+        "2017": {
+          "plots_total": 756,
+          "plots_with_ge1_img": 756,
+          "dedup_imgs": 12340,
+          "raw_refs": 12340,
+          "plots_covered_pct": 100.0
+        },
+        "2018": {
+          "plots_total": 756,
+          "plots_with_ge1_img": 756,
+          "dedup_imgs": 17195,
+          "raw_refs": 17195,
+          "plots_covered_pct": 100.0
+        },
+        "2019": {
+          "plots_total": 252,
+          "plots_with_ge1_img": 252,
+          "dedup_imgs": 5771,
+          "raw_refs": 5854,
+          "plots_covered_pct": 100.0
+        },
+        "2021": {
+          "plots_total": 792,
+          "plots_with_ge1_img": 792,
+          "dedup_imgs": 34535,
+          "raw_refs": 35003,
+          "plots_covered_pct": 100.0
+        },
+        "2022": {
+          "plots_total": 792,
+          "plots_with_ge1_img": 792,
+          "dedup_imgs": 29057,
+          "raw_refs": 29425,
+          "plots_covered_pct": 100.0
+        }
+      }
+    }
+  },
+  "dbh_cutoffs_retrospective": {
+    "90": {
+      "total": {
+        "plots_total": 4058,
+        "plots_with_ge1_img": 4058,
+        "dedup_imgs": 77144,
+        "raw_refs": 77144,
+        "plots_covered_pct": 100.0
+      },
+      "by_year": {
+        "2016": {
+          "plots_total": 710,
+          "plots_with_ge1_img": 710,
+          "dedup_imgs": 18815,
+          "raw_refs": 18815,
+          "plots_covered_pct": 100.0
+        },
+        "2017": {
+          "plots_total": 756,
+          "plots_with_ge1_img": 756,
+          "dedup_imgs": 6430,
+          "raw_refs": 6430,
+          "plots_covered_pct": 100.0
+        },
+        "2018": {
+          "plots_total": 756,
+          "plots_with_ge1_img": 756,
+          "dedup_imgs": 7867,
+          "raw_refs": 7867,
+          "plots_covered_pct": 100.0
+        },
+        "2019": {
+          "plots_total": 252,
+          "plots_with_ge1_img": 252,
+          "dedup_imgs": 5166,
+          "raw_refs": 5166,
+          "plots_covered_pct": 100.0
+        },
+        "2021": {
+          "plots_total": 792,
+          "plots_with_ge1_img": 792,
+          "dedup_imgs": 21374,
+          "raw_refs": 21374,
+          "plots_covered_pct": 100.0
+        },
+        "2022": {
+          "plots_total": 792,
+          "plots_with_ge1_img": 792,
+          "dedup_imgs": 17492,
+          "raw_refs": 17492,
+          "plots_covered_pct": 100.0
+        }
+      }
+    },
+    "75": {
+      "total": {
+        "plots_total": 4058,
+        "plots_with_ge1_img": 4058,
+        "dedup_imgs": 86831,
+        "raw_refs": 87283,
+        "plots_covered_pct": 100.0
+      },
+      "by_year": {
+        "2016": {
+          "plots_total": 710,
+          "plots_with_ge1_img": 710,
+          "dedup_imgs": 18815,
+          "raw_refs": 18815,
+          "plots_covered_pct": 100.0
+        },
+        "2017": {
+          "plots_total": 756,
+          "plots_with_ge1_img": 756,
+          "dedup_imgs": 7505,
+          "raw_refs": 7505,
+          "plots_covered_pct": 100.0
+        },
+        "2018": {
+          "plots_total": 756,
+          "plots_with_ge1_img": 756,
+          "dedup_imgs": 9379,
+          "raw_refs": 9379,
+          "plots_covered_pct": 100.0
+        },
+        "2019": {
+          "plots_total": 252,
+          "plots_with_ge1_img": 252,
+          "dedup_imgs": 5166,
+          "raw_refs": 5166,
+          "plots_covered_pct": 100.0
+        },
+        "2021": {
+          "plots_total": 792,
+          "plots_with_ge1_img": 792,
+          "dedup_imgs": 25476,
+          "raw_refs": 25928,
+          "plots_covered_pct": 100.0
+        },
+        "2022": {
+          "plots_total": 792,
+          "plots_with_ge1_img": 792,
+          "dedup_imgs": 20490,
+          "raw_refs": 20490,
+          "plots_covered_pct": 100.0
+        }
+      }
+    },
+    "60": {
+      "total": {
+        "plots_total": 4058,
+        "plots_with_ge1_img": 4058,
+        "dedup_imgs": 99525,
+        "raw_refs": 99995,
+        "plots_covered_pct": 100.0
+      },
+      "by_year": {
+        "2016": {
+          "plots_total": 710,
+          "plots_with_ge1_img": 710,
+          "dedup_imgs": 20215,
+          "raw_refs": 20215,
+          "plots_covered_pct": 100.0
+        },
+        "2017": {
+          "plots_total": 756,
+          "plots_with_ge1_img": 756,
+          "dedup_imgs": 9703,
+          "raw_refs": 9703,
+          "plots_covered_pct": 100.0
+        },
+        "2018": {
+          "plots_total": 756,
+          "plots_with_ge1_img": 756,
+          "dedup_imgs": 10887,
+          "raw_refs": 10887,
+          "plots_covered_pct": 100.0
+        },
+        "2019": {
+          "plots_total": 252,
+          "plots_with_ge1_img": 252,
+          "dedup_imgs": 5432,
+          "raw_refs": 5432,
+          "plots_covered_pct": 100.0
+        },
+        "2021": {
+          "plots_total": 792,
+          "plots_with_ge1_img": 792,
+          "dedup_imgs": 29040,
+          "raw_refs": 29508,
+          "plots_covered_pct": 100.0
+        },
+        "2022": {
+          "plots_total": 792,
+          "plots_with_ge1_img": 792,
+          "dedup_imgs": 24248,
+          "raw_refs": 24250,
+          "plots_covered_pct": 100.0
+        }
+      }
+    },
+    "45": {
+      "total": {
+        "plots_total": 4058,
+        "plots_with_ge1_img": 4058,
+        "dedup_imgs": 114676,
+        "raw_refs": 115229,
+        "plots_covered_pct": 100.0
+      },
+      "by_year": {
+        "2016": {
+          "plots_total": 710,
+          "plots_with_ge1_img": 710,
+          "dedup_imgs": 21576,
+          "raw_refs": 21576,
+          "plots_covered_pct": 100.0
+        },
+        "2017": {
+          "plots_total": 756,
+          "plots_with_ge1_img": 756,
+          "dedup_imgs": 12000,
+          "raw_refs": 12000,
+          "plots_covered_pct": 100.0
+        },
+        "2018": {
+          "plots_total": 756,
+          "plots_with_ge1_img": 756,
+          "dedup_imgs": 13889,
+          "raw_refs": 13889,
+          "plots_covered_pct": 100.0
+        },
+        "2019": {
+          "plots_total": 252,
+          "plots_with_ge1_img": 252,
+          "dedup_imgs": 5646,
+          "raw_refs": 5729,
+          "plots_covered_pct": 100.0
+        },
+        "2021": {
+          "plots_total": 792,
+          "plots_with_ge1_img": 792,
+          "dedup_imgs": 34535,
+          "raw_refs": 35003,
+          "plots_covered_pct": 100.0
+        },
+        "2022": {
+          "plots_total": 792,
+          "plots_with_ge1_img": 792,
+          "dedup_imgs": 27030,
+          "raw_refs": 27032,
+          "plots_covered_pct": 100.0
+        }
+      }
+    },
+    "30": {
+      "total": {
+        "plots_total": 4058,
+        "plots_with_ge1_img": 4058,
+        "dedup_imgs": 126072,
+        "raw_refs": 127372,
+        "plots_covered_pct": 100.0
+      },
+      "by_year": {
+        "2016": {
+          "plots_total": 710,
+          "plots_with_ge1_img": 710,
+          "dedup_imgs": 22252,
+          "raw_refs": 22252,
+          "plots_covered_pct": 100.0
+        },
+        "2017": {
+          "plots_total": 756,
+          "plots_with_ge1_img": 756,
+          "dedup_imgs": 12340,
+          "raw_refs": 12340,
+          "plots_covered_pct": 100.0
+        },
+        "2018": {
+          "plots_total": 756,
+          "plots_with_ge1_img": 756,
+          "dedup_imgs": 16468,
+          "raw_refs": 16468,
+          "plots_covered_pct": 100.0
+        },
+        "2019": {
+          "plots_total": 252,
+          "plots_with_ge1_img": 252,
+          "dedup_imgs": 5892,
+          "raw_refs": 5975,
+          "plots_covered_pct": 100.0
+        },
+        "2021": {
+          "plots_total": 792,
+          "plots_with_ge1_img": 792,
+          "dedup_imgs": 39286,
+          "raw_refs": 40135,
+          "plots_covered_pct": 100.0
+        },
+        "2022": {
+          "plots_total": 792,
+          "plots_with_ge1_img": 792,
+          "dedup_imgs": 29834,
+          "raw_refs": 30202,
+          "plots_covered_pct": 100.0
+        }
+      }
+    },
+    "14": {
+      "total": {
+        "plots_total": 4058,
+        "plots_with_ge1_img": 4058,
+        "dedup_imgs": 141643,
+        "raw_refs": 143137,
+        "plots_covered_pct": 100.0
+      },
+      "by_year": {
+        "2016": {
+          "plots_total": 710,
+          "plots_with_ge1_img": 710,
+          "dedup_imgs": 24571,
+          "raw_refs": 24571,
+          "plots_covered_pct": 100.0
+        },
+        "2017": {
+          "plots_total": 756,
+          "plots_with_ge1_img": 756,
+          "dedup_imgs": 13553,
+          "raw_refs": 13553,
+          "plots_covered_pct": 100.0
+        },
+        "2018": {
+          "plots_total": 756,
+          "plots_with_ge1_img": 756,
+          "dedup_imgs": 20408,
+          "raw_refs": 20569,
+          "plots_covered_pct": 100.0
+        },
+        "2019": {
+          "plots_total": 252,
+          "plots_with_ge1_img": 252,
+          "dedup_imgs": 6133,
+          "raw_refs": 6216,
+          "plots_covered_pct": 100.0
+        },
+        "2021": {
+          "plots_total": 792,
+          "plots_with_ge1_img": 792,
+          "dedup_imgs": 43226,
+          "raw_refs": 44077,
+          "plots_covered_pct": 100.0
+        },
+        "2022": {
+          "plots_total": 792,
+          "plots_with_ge1_img": 792,
+          "dedup_imgs": 33752,
+          "raw_refs": 34151,
+          "plots_covered_pct": 100.0
+        }
+      }
+    },
+    "0": {
+      "total": {
+        "plots_total": 4058,
+        "plots_with_ge1_img": 4058,
+        "dedup_imgs": 151120,
+        "raw_refs": 152992,
+        "plots_covered_pct": 100.0
+      },
+      "by_year": {
+        "2016": {
+          "plots_total": 710,
+          "plots_with_ge1_img": 710,
+          "dedup_imgs": 25566,
+          "raw_refs": 25566,
+          "plots_covered_pct": 100.0
+        },
+        "2017": {
+          "plots_total": 756,
+          "plots_with_ge1_img": 756,
+          "dedup_imgs": 14504,
+          "raw_refs": 14504,
+          "plots_covered_pct": 100.0
+        },
+        "2018": {
+          "plots_total": 756,
+          "plots_with_ge1_img": 756,
+          "dedup_imgs": 21105,
+          "raw_refs": 21266,
+          "plots_covered_pct": 100.0
+        },
+        "2019": {
+          "plots_total": 252,
+          "plots_with_ge1_img": 252,
+          "dedup_imgs": 6362,
+          "raw_refs": 6445,
+          "plots_covered_pct": 100.0
+        },
+        "2021": {
+          "plots_total": 792,
+          "plots_with_ge1_img": 792,
+          "dedup_imgs": 47056,
+          "raw_refs": 48285,
+          "plots_covered_pct": 100.0
+        },
+        "2022": {
+          "plots_total": 792,
+          "plots_with_ge1_img": 792,
+          "dedup_imgs": 36527,
+          "raw_refs": 36926,
+          "plots_covered_pct": 100.0
+        }
+      }
+    }
+  }
+}

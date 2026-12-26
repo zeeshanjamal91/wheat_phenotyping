@@ -15,8 +15,8 @@ Derived from **actual measured Parquet schemas** (`pyarrow.parquet.read_schema`,
 | `latitude` | `float64` | **Meters (`966418.36..966611.04`)** | **DOC BUG / SWAP**: Actually **EPSG:3395 (World Mercator) Easting X** — *not* latitude in degrees! | Transform → `site.longitude` (WGS84) |
 | `longitude` | `float64` | **Meters (`5984347.34..5984552.80`)** | **DOC BUG / SWAP**: Actually **EPSG:3395 (World Mercator) Northing Y** — *not* longitude in degrees! | Transform → `site.latitude` (WGS84) |
 | `spatial_check` | `int32` | `0` (3,753) or `1` (305) | Binary flag for check/control plots (7 unique genotypes across 2016–2022). | `plot` metadata / leakage flag |
-| `sowing_date` | `date32` | ISO date (`2015-10-13`..`2021-10-25`) | 1 constant date per harvest year (6 distinct). 100% populated. | `plot.sowing_date` |
-| `harvest_date` | `date32` | ISO date (`2016-07-27`..`2022-07-19`) | 1 constant date per harvest year (6 distinct). 100% populated. | `plot` metadata (do NOT leak as feature) |
+| `sowing_date` | `date32` | ISO date (`2015-10-13`..`2021-10-25`) | 1 constant date per harvest year (6 distinct). 100% populated. **Differs from paper Table 1 in 2018 (`-16 d`) and 2022 (`-31 d`).** | `plot.sowing_date` |
+| `harvest_date` | `date32` | ISO date (`2016-07-27`..`2022-07-19`) | 1 constant date per harvest year (6 distinct). 100% populated. **Differs from paper Table 1 in 2017 (`-1 d`) and 2018 (`-1 d`).** (Do NOT leak as feature.) | `plot` metadata |
 | `harvest_year` | `uint16` | `2016, 2017, 2018, 2019, 2021, 2022` | 6 harvest years (**2015 & 2020 excluded**). | `plot.season` |
 | `genotype_id` | `string` | 64-char SHA-256 hex | Anonymized genotype ID (`904` unique; `391` span multiple years). | `plot` metadata / group key |
 | `marker_biallelic_codes` | `list<uint8>` | Biallelic marker array | Genetic markers (public subset only; ~300 GABI-WHEAT genotypes). Not audited in Step 1. | Out of MVP scope |
@@ -95,7 +95,30 @@ All 7 variables cover **`2015-09-01` to `2022-08-31`**, **hourly** (`8,760` rows
 
 Returned geometry for requested `(47.45064 N, 8.68235 E)`: `Point [8.682, 47.451, 566.56]` (grid resolution ~0.5°×0.625° MERRA2 / 1° SYN1DEG).
 
-## 7. Yield Column Recommendation
+## 7. GWHD 2021 Schema (Verified via Kaggle Run, `2026-12-25`)
+
+Full validation details in [gwhd_validation_report.md](gwhd_validation_report.md) and `manifests/gwhd_validation_report.json`. Original CSVs preserved verbatim under `data/subsets/gwhd_v1/original_annotations/` (gitignored).
+
+### Annotation CSVs (`competition_train.csv`, `competition_val.csv`, `competition_test.csv`)
+Delimiter: **`,` (comma)**. Total: **`6,515` rows**, **`275,468` boxes**, **`125` `no_box` rows**, **`47` domains** (`6,515` PNG images in zip; `3` orphan images not in any CSV).
+
+| Column | Type / Format | Meaning & Measured Caveats |
+|---|---|---|
+| `image_name` | `string` (SHA-256 hex `.png`) | Image filename (`1024×1024 RGB`). **`3` duplicate IDs across domains** with different box counts: `Arvalis_10`/`Arvalis_12` (`2` in `train`) and `CIMMYT_1`/`CIMMYT_3` (`1` in `test`). |
+| `BoxesString` | `string` (`x1 y1 x2 y2;...` or `no_box`) | **`xyxy` pixel coordinates**, semicolon-separated. **`19` invalid boxes** (all in `competition_test.csv` / `CIMMYT_3`, `x2 = 1025..1070` exceeding image width). `0` invalid boxes in `train` and `val`. |
+| `domain` | `string` | Source session/site domain (`47` unique). **`ETHZ_1`** = **`747` images / `49,603` boxes** (`competition_train`) — **excluded from training** for FIP transfer evaluation. |
+
+### Domain Metadata CSV (`metadata_dataset.csv`)
+Delimiter: **`;` (semicolon)** — *not comma* (`location` values contain commas such as `Maricopa,AZ`). `47` rows.
+
+| Column | Measured Caveats |
+|---|---|
+| `name` | Case mismatch vs annotation CSVs: **`Ethz_1`** here vs **`ETHZ_1`** in `competition_train.csv`. |
+| `country` | e.g. `Switzerland`, `US`, `France`. |
+| `location` | **Upstream typo**: `Ethz_1` lists **`Usask`** despite `country = Switzerland`; `Terraref_2` has a leading space (`" Maricopa,AZ"`). Do not trust for coordinates. |
+| `development_stage` | e.g. `Filling`, `Ripening`, `Post-flowering`. |
+
+## 8. Yield Column Recommendation
 
 **Use `yield_adjusted_value` (`t ha^{-1}`, 14% moisture basis, `method_id=381`)** as the single target column:
 - `yield_value` and `yield_adjusted_value` have **identical non-null coverage (`3,873 / 4,058 = 95.44%`)**.

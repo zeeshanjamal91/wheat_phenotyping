@@ -1,15 +1,21 @@
 # Wheat Phenotyping & Yield Intelligence Platform
 
-Research prototype implementing the baseline in [Wheat_Phenotyping_Platform_SRS.md](Wheat_Phenotyping_Platform_SRS.md).
-**Current status**: Step 1 complete (dataset, license, storage, linkage audit, data dictionary, and feasibility report). No database, ETL, models, API, or dashboard have been built yet.
+Research prototype implementing the baseline in [docs/SRS.md](docs/SRS.md) (v1.1).
+Project code is licensed under **GNU AGPL-3.0** ([LICENSE](LICENSE)); dataset licenses are tracked separately in [docs/license_register.md](docs/license_register.md).
+**Current status**: Step 1 (audit) + Part A fixes + Step 2 (200-image FIP subset, GWHD Kaggle notebook, manifests, and offline `pytest` suite) complete. No database, ETL, models, API, or dashboard have been built yet.
 
-## Audit Reports (Step 1)
+## Documentation & Reports
+- [docs/SRS.md](docs/SRS.md) — updated Software Requirements Specification (v1.1)
 - [docs/data_inventory.md](docs/data_inventory.md) — sources, versions, remote/downloaded sizes, doc vs. measured discrepancies
 - [docs/data_dictionary.md](docs/data_dictionary.md) — actual Parquet/MIAPPE/NASA POWER schema, units, caveats, yield recommendation
-- [docs/license_register.md](docs/license_register.md) — per-artifact licenses, flagged conflicts, detector library licenses
-- [docs/missingness_report.md](docs/missingness_report.md) — plot linkage, per-season/per-trait completeness, duplicates, check plots, date cutoffs
-- [docs/feasibility_report.md](docs/feasibility_report.md) — PASS / PARTIAL / FAIL verdicts & SRS Section 3 fallbacks
-- [manifests/audit_downloads.jsonl](manifests/audit_downloads.jsonl) — SHA-256 checksums, sizes, URLs, timestamps for every downloaded file
+- [docs/license_register.md](docs/license_register.md) — project license (AGPL-3.0) + separate dataset licenses & conflicts
+- [docs/missingness_report.md](docs/missingness_report.md) — linkage, per-yearsite missingness, Table 1 vs. Parquet dates, aligned cutoffs, check genotypes
+- [docs/feasibility_report.md](docs/feasibility_report.md) — PASS / PARTIAL / FAIL verdicts, SRS Section 3 fallbacks, approved decisions
+- [docs/kaggle_gwhd_runbook.md](docs/kaggle_gwhd_runbook.md) — step-by-step instructions to run `notebooks/gwhd_2021_audit_and_subset.ipynb` on Kaggle
+- [docs/gwhd_validation_report.md](docs/gwhd_validation_report.md) — verified GWHD 2021 validation report from Kaggle run
+- [manifests/audit_downloads.jsonl](manifests/audit_downloads.jsonl) — SHA-256 manifest for Step 1 downloads
+- [manifests/subsets_downloads.jsonl](manifests/subsets_downloads.jsonl) & [manifests/fip_subset_v1.csv](manifests/fip_subset_v1.csv) — Step 2 200-image FIP subset manifest
+- [manifests/gwhd_manifest.jsonl](manifests/gwhd_manifest.jsonl) & [manifests/gwhd_validation_report.json](manifests/gwhd_validation_report.json) — Step 2 300-image GWHD subset manifest & report
 
 ## How to Run the Step 1 Audit
 
@@ -21,10 +27,22 @@ Research prototype implementing the baseline in [Wheat_Phenotyping_Platform_SRS.
 ### 1. Create the virtual environment and install pinned dependencies
 ```bash
 uv venv --python 3.12 .venv
-uv pip install --python .venv/bin/python -r requirements-audit.txt
+uv pip install --python .venv/bin/python -r requirements-audit.txt -r requirements-dev.txt
 ```
 
-### 2. Run the audit scripts
+### 2. Run the Step 2 subset & offline validation tests
+```bash
+# Recompute aligned inner_plot_images cutoffs & Table 1 date comparison (offline)
+.venv/bin/python scripts/audit/03c_recompute_cutoffs.py
+
+# Build & download the stratified 200-image FIP subset (< 500 MB; fixed seed 20261225)
+.venv/bin/python scripts/subsets/build_fip_subset.py
+
+# Run offline pytest validation suite (no network required)
+.venv/bin/pytest -v
+```
+
+### 3. Run the Step 1 audit scripts
 To **download** metadata, MIAPPE TSVs, FIP Parquet shards (1.376 GB), 18 sample PNGs (21 MB), and run 1 NASA POWER API test call (hard-capped at < 2.0 GB total):
 ```bash
 .venv/bin/python scripts/audit/run_all.py --network

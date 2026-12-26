@@ -1,0 +1,51 @@
+{
+  "seed": 20261225,
+  "source": "hf_fip1",
+  "version": "hf-sha:11cdd84bc0ba",
+  "license": "cc-by-4.0",
+  "total_images": 200,
+  "total_bytes": 226628830,
+  "total_mb": 226.63,
+  "excluded_dates": [
+    "2018-06-06"
+  ],
+  "disjoint_check": {
+    "disjoint": true,
+    "dev_unique": 120,
+    "holdout_unique": 80,
+    "overlap_count": 0,
+    "overlap_uids": []
+  },
+  "check_genotype_ids_excluded_from_holdout": [
+    "307bac44d4847dcfb57fa754108ec00b9e8ee9d24d215e55f07e592758413cac",
+    "38167a386a55f036149239e943f5006a98eca8906b086fe1a74ca48f72089753",
+    "65f032ac1ab69d3d436c03941ad50649b679f6e856698a5813a85d387e31551b",
+    "a6ed815e0372d7e5b2701f927c0899aeb9dac1548f16a215faa70990353e6b14",
+    "c0d1d3d29c35f62e37371a9bbf7505f71f58323844217b27719166bc39cc337a",
+    "f5d050885e485acd912f772b0327fbf409be57e103bce988fb4a9f816b192e81",
+    "fb6d1709a811bfe80dfbf4d5a17b38231de47dd3b38224eaccdef6bb80fa1ec4"
+  ],
+  "holdout_check_genotype_count": 0,
+  "dev_check_genotype_count": 13,
+  "counts_by_role_year": {
+    "dev_2016": 20,
+    "dev_2017": 20,
+    "dev_2018": 20,
+    "dev_2019": 20,
+    "dev_2021": 20,
+    "dev_2022": 20,
+    "holdout_annot_2016": 14,
+    "holdout_annot_2017": 14,
+    "holdout_annot_2018": 13,
+    "holdout_annot_2019": 13,
+    "holdout_annot_2021": 13,
+    "holdout_annot_2022": 13
+  },
+  "counts_by_role_stage": {
+    "dev_grain_fill": 60,
+    "dev_heading": 60,
+    "holdout_annot_grain_fill": 42,
+    "holdout_annot_heading": 38
+  },
+  "unique_sha256_count": 200
+}

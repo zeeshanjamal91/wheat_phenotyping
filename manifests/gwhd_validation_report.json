@@ -1,0 +1,695 @@
+{
+  "source": "gwhd_2021_zenodo",
+  "version": "zenodo:5092309 v1.0 (2021-07-12)",
+  "license_zenodo": "CC-BY-4.0",
+  "download_started_utc": "2026-12-25T06:12:03.151599+00:00",
+  "download_finished_utc": "2026-12-25T07:17:24.621885+00:00",
+  "zip_size_bytes": 10215190132,
+  "zip_md5": "22b4b542c9ae7e056d7fcdeae9ecaed5",
+  "zip_sha256": "87649215c9dd413af26d295cbf54f6f245da8d49747a2f13058133ff64b01f68",
+  "zip_total_images": 6515,
+  "orphan_images_in_zip": 3,
+  "extracted_original_files": [
+    {
+      "zip_member": "gwhd_2021/competition_test.csv",
+      "local_rel_path": "original_annotations/gwhd_2021__competition_test.csv",
+      "size_bytes": 1160939,
+      "sha256": "8c801e485a34ccf2b9ae2e05bc3bcb2e2043a4df572921d4bf35e1de2b273baa"
+    },
+    {
+      "zip_member": "gwhd_2021/competition_train.csv",
+      "local_rel_path": "original_annotations/gwhd_2021__competition_train.csv",
+      "size_bytes": 2841482,
+      "sha256": "1af1d8e386643afe8cd1b41d89ca2634d3212908bdbe58a9d7cd5b32e4048176"
+    },
+    {
+      "zip_member": "gwhd_2021/competition_val.csv",
+      "local_rel_path": "original_annotations/gwhd_2021__competition_val.csv",
+      "size_bytes": 804813,
+      "sha256": "1e7ed76fdf67c4f01de1b3ac30ddeddb62577c580c3b0f882101b99e4b24ff2d"
+    },
+    {
+      "zip_member": "gwhd_2021/metadata_dataset.csv",
+      "local_rel_path": "original_annotations/gwhd_2021__metadata_dataset.csv",
+      "size_bytes": 1708,
+      "sha256": "1fb0a498a4a2d3fff2424b65ecbc41f0ca10d5fc26137b09ffc42c8f3f92d49a"
+    }
+  ],
+  "csv_reports": {
+    "gwhd_2021/competition_test.csv": {
+      "rows": 1382,
+      "columns": [
+        "image_name",
+        "BoxesString",
+        "domain"
+      ],
+      "detected_columns": {
+        "img": "image_name",
+        "domain": "domain",
+        "boxes_string": "BoxesString",
+        "bbox": null
+      },
+      "duplicate_rows_exact": 0,
+      "duplicate_image_ids": 1,
+      "missing_in_zip": 0,
+      "missing_in_zip_examples": [],
+      "total_boxes": 67431,
+      "invalid_boxes": 19,
+      "invalid_box_reasons": {
+        "exceeds_image_bounds": 19
+      },
+      "duplicate_image_boxes": 1,
+      "no_box_rows": 47,
+      "domains": {
+        "UQ_7": 17,
+        "UQ_8": 41,
+        "UQ_9": 33,
+        "UQ_10": 106,
+        "UQ_11": 84,
+        "Terraref_1": 144,
+        "Terraref_2": 106,
+        "KSU_1": 100,
+        "KSU_2": 100,
+        "KSU_3": 95,
+        "KSU_4": 60,
+        "CIMMYT_1": 69,
+        "CIMMYT_2": 77,
+        "CIMMYT_3": 60,
+        "Ukyoto_1": 60,
+        "NAU_2": 100,
+        "NAU_3": 100,
+        "ARC_1": 30
+      },
+      "detected_bbox_format": "xyxy"
+    },
+    "gwhd_2021/competition_train.csv": {
+      "rows": 3657,
+      "columns": [
+        "image_name",
+        "BoxesString",
+        "domain"
+      ],
+      "detected_columns": {
+        "img": "image_name",
+        "domain": "domain",
+        "boxes_string": "BoxesString",
+        "bbox": null
+      },
+      "duplicate_rows_exact": 0,
+      "duplicate_image_ids": 2,
+      "missing_in_zip": 0,
+      "missing_in_zip_examples": [],
+      "total_boxes": 163690,
+      "invalid_boxes": 0,
+      "invalid_box_reasons": {},
+      "duplicate_image_boxes": 5,
+      "no_box_rows": 50,
+      "domains": {
+        "Arvalis_1": 66,
+        "Arvalis_2": 401,
+        "Arvalis_3": 588,
+        "Arvalis_4": 204,
+        "Arvalis_5": 448,
+        "Arvalis_6": 160,
+        "Arvalis_7": 24,
+        "Arvalis_8": 20,
+        "Arvalis_9": 32,
+        "Arvalis_10": 60,
+        "Arvalis_11": 60,
+        "Arvalis_12": 29,
+        "ETHZ_1": 747,
+        "Inrae_1": 176,
+        "NMBU_1": 82,
+        "NMBU_2": 98,
+        "Rres_1": 432,
+        "ULiège-GxABT_1": 30
+      },
+      "detected_bbox_format": "xyxy"
+    },
+    "gwhd_2021/competition_val.csv": {
+      "rows": 1476,
+      "columns": [
+        "image_name",
+        "BoxesString",
+        "domain"
+      ],
+      "detected_columns": {
+        "img": "image_name",
+        "domain": "domain",
+        "boxes_string": "BoxesString",
+        "bbox": null
+      },
+      "duplicate_rows_exact": 0,
+      "duplicate_image_ids": 0,
+      "missing_in_zip": 0,
+      "missing_in_zip_examples": [],
+      "total_boxes": 44347,
+      "invalid_boxes": 0,
+      "invalid_box_reasons": {},
+      "duplicate_image_boxes": 0,
+      "no_box_rows": 28,
+      "domains": {
+        "Usask_1": 200,
+        "Utokyo_1": 538,
+        "Utokyo_2": 456,
+        "Utokyo_3": 120,
+        "NAU_1": 20,
+        "UQ_1": 22,
+        "UQ_2": 16,
+        "UQ_3": 14,
+        "UQ_4": 30,
+        "UQ_5": 30,
+        "UQ_6": 30
+      },
+      "detected_bbox_format": "xyxy"
+    }
+  },
+  "domain_table": [
+    {
+      "domain": "ARC_1",
+      "rows": 30,
+      "unique_images": 30,
+      "boxes": 1169,
+      "no_box_images": 0,
+      "splits": [
+        "competition_test"
+      ],
+      "excluded_from_train": false
+    },
+    {
+      "domain": "Arvalis_1",
+      "rows": 66,
+      "unique_images": 66,
+      "boxes": 2935,
+      "no_box_images": 0,
+      "splits": [
+        "competition_train"
+      ],
+      "excluded_from_train": false
+    },
+    {
+      "domain": "Arvalis_10",
+      "rows": 60,
+      "unique_images": 60,
+      "boxes": 1563,
+      "no_box_images": 2,
+      "splits": [
+        "competition_train"
+      ],
+      "excluded_from_train": false
+    },
+    {
+      "domain": "Arvalis_11",
+      "rows": 60,
+      "unique_images": 60,
+      "boxes": 2818,
+      "no_box_images": 0,
+      "splits": [
+        "competition_train"
+      ],
+      "excluded_from_train": false
+    },
+    {
+      "domain": "Arvalis_12",
+      "rows": 29,
+      "unique_images": 29,
+      "boxes": 1277,
+      "no_box_images": 0,
+      "splits": [
+        "competition_train"
+      ],
+      "excluded_from_train": false
+    },
+    {
+      "domain": "Arvalis_2",
+      "rows": 401,
+      "unique_images": 401,
+      "boxes": 21003,
+      "no_box_images": 0,
+      "splits": [
+        "competition_train"
+      ],
+      "excluded_from_train": false
+    },
+    {
+      "domain": "Arvalis_3",
+      "rows": 588,
+      "unique_images": 588,
+      "boxes": 21893,
+      "no_box_images": 0,
+      "splits": [
+        "competition_train"
+      ],
+      "excluded_from_train": false
+    },
+    {
+      "domain": "Arvalis_4",
+      "rows": 204,
+      "unique_images": 204,
+      "boxes": 4270,
+      "no_box_images": 0,
+      "splits": [
+        "competition_train"
+      ],
+      "excluded_from_train": false
+    },
+    {
+      "domain": "Arvalis_5",
+      "rows": 448,
+      "unique_images": 448,
+      "boxes": 8180,
+      "no_box_images": 46,
+      "splits": [
+        "competition_train"
+      ],
+      "excluded_from_train": false
+    },
+    {
+      "domain": "Arvalis_6",
+      "rows": 160,
+      "unique_images": 160,
+      "boxes": 8698,
+      "no_box_images": 0,
+      "splits": [
+        "competition_train"
+      ],
+      "excluded_from_train": false
+    },
+    {
+      "domain": "Arvalis_7",
+      "rows": 24,
+      "unique_images": 24,
+      "boxes": 1247,
+      "no_box_images": 0,
+      "splits": [
+        "competition_train"
+      ],
+      "excluded_from_train": false
+    },
+    {
+      "domain": "Arvalis_8",
+      "rows": 20,
+      "unique_images": 20,
+      "boxes": 1062,
+      "no_box_images": 0,
+      "splits": [
+        "competition_train"
+      ],
+      "excluded_from_train": false
+    },
+    {
+      "domain": "Arvalis_9",
+      "rows": 32,
+      "unique_images": 32,
+      "boxes": 1894,
+      "no_box_images": 0,
+      "splits": [
+        "competition_train"
+      ],
+      "excluded_from_train": false
+    },
+    {
+      "domain": "CIMMYT_1",
+      "rows": 69,
+      "unique_images": 69,
+      "boxes": 2843,
+      "no_box_images": 3,
+      "splits": [
+        "competition_test"
+      ],
+      "excluded_from_train": false
+    },
+    {
+      "domain": "CIMMYT_2",
+      "rows": 77,
+      "unique_images": 77,
+      "boxes": 2771,
+      "no_box_images": 3,
+      "splits": [
+        "competition_test"
+      ],
+      "excluded_from_train": false
+    },
+    {
+      "domain": "CIMMYT_3",
+      "rows": 60,
+      "unique_images": 60,
+      "boxes": 1561,
+      "no_box_images": 8,
+      "splits": [
+        "competition_test"
+      ],
+      "excluded_from_train": false
+    },
+    {
+      "domain": "ETHZ_1",
+      "rows": 747,
+      "unique_images": 747,
+      "boxes": 49603,
+      "no_box_images": 0,
+      "splits": [
+        "competition_train"
+      ],
+      "excluded_from_train": true
+    },
+    {
+      "domain": "Inrae_1",
+      "rows": 176,
+      "unique_images": 176,
+      "boxes": 3634,
+      "no_box_images": 0,
+      "splits": [
+        "competition_train"
+      ],
+      "excluded_from_train": false
+    },
+    {
+      "domain": "KSU_1",
+      "rows": 100,
+      "unique_images": 100,
+      "boxes": 6435,
+      "no_box_images": 0,
+      "splits": [
+        "competition_test"
+      ],
+      "excluded_from_train": false
+    },
+    {
+      "domain": "KSU_2",
+      "rows": 100,
+      "unique_images": 100,
+      "boxes": 5302,
+      "no_box_images": 0,
+      "splits": [
+        "competition_test"
+      ],
+      "excluded_from_train": false
+    },
+    {
+      "domain": "KSU_3",
+      "rows": 95,
+      "unique_images": 95,
+      "boxes": 5217,
+      "no_box_images": 0,
+      "splits": [
+        "competition_test"
+      ],
+      "excluded_from_train": false
+    },
+    {
+      "domain": "KSU_4",
+      "rows": 60,
+      "unique_images": 60,
+      "boxes": 3285,
+      "no_box_images": 0,
+      "splits": [
+        "competition_test"
+      ],
+      "excluded_from_train": false
+    },
+    {
+      "domain": "NAU_1",
+      "rows": 20,
+      "unique_images": 20,
+      "boxes": 1240,
+      "no_box_images": 0,
+      "splits": [
+        "competition_val"
+      ],
+      "excluded_from_train": false
+    },
+    {
+      "domain": "NAU_2",
+      "rows": 100,
+      "unique_images": 100,
+      "boxes": 4918,
+      "no_box_images": 0,
+      "splits": [
+        "competition_test"
+      ],
+      "excluded_from_train": false
+    },
+    {
+      "domain": "NAU_3",
+      "rows": 100,
+      "unique_images": 100,
+      "boxes": 4596,
+      "no_box_images": 0,
+      "splits": [
+        "competition_test"
+      ],
+      "excluded_from_train": false
+    },
+    {
+      "domain": "NMBU_1",
+      "rows": 82,
+      "unique_images": 82,
+      "boxes": 7345,
+      "no_box_images": 0,
+      "splits": [
+        "competition_train"
+      ],
+      "excluded_from_train": false
+    },
+    {
+      "domain": "NMBU_2",
+      "rows": 98,
+      "unique_images": 98,
+      "boxes": 5211,
+      "no_box_images": 2,
+      "splits": [
+        "competition_train"
+      ],
+      "excluded_from_train": false
+    },
+    {
+      "domain": "Rres_1",
+      "rows": 432,
+      "unique_images": 432,
+      "boxes": 19210,
+      "no_box_images": 0,
+      "splits": [
+        "competition_train"
+      ],
+      "excluded_from_train": false
+    },
+    {
+      "domain": "Terraref_1",
+      "rows": 144,
+      "unique_images": 144,
+      "boxes": 3360,
+      "no_box_images": 11,
+      "splits": [
+        "competition_test"
+      ],
+      "excluded_from_train": false
+    },
+    {
+      "domain": "Terraref_2",
+      "rows": 106,
+      "unique_images": 106,
+      "boxes": 1274,
+      "no_box_images": 20,
+      "splits": [
+        "competition_test"
+      ],
+      "excluded_from_train": false
+    },
+    {
+      "domain": "ULiège-GxABT_1",
+      "rows": 30,
+      "unique_images": 30,
+      "boxes": 1847,
+      "no_box_images": 0,
+      "splits": [
+        "competition_train"
+      ],
+      "excluded_from_train": false
+    },
+    {
+      "domain": "UQ_1",
+      "rows": 22,
+      "unique_images": 22,
+      "boxes": 640,
+      "no_box_images": 1,
+      "splits": [
+        "competition_val"
+      ],
+      "excluded_from_train": false
+    },
+    {
+      "domain": "UQ_10",
+      "rows": 106,
+      "unique_images": 106,
+      "boxes": 8629,
+      "no_box_images": 0,
+      "splits": [
+        "competition_test"
+      ],
+      "excluded_from_train": false
+    },
+    {
+      "domain": "UQ_11",
+      "rows": 84,
+      "unique_images": 84,
+      "boxes": 4345,
+      "no_box_images": 0,
+      "splits": [
+        "competition_test"
+      ],
+      "excluded_from_train": false
+    },
+    {
+      "domain": "UQ_2",
+      "rows": 16,
+      "unique_images": 16,
+      "boxes": 39,
+      "no_box_images": 13,
+      "splits": [
+        "competition_val"
+      ],
+      "excluded_from_train": false
+    },
+    {
+      "domain": "UQ_3",
+      "rows": 14,
+      "unique_images": 14,
+      "boxes": 297,
+      "no_box_images": 4,
+      "splits": [
+        "competition_val"
+      ],
+      "excluded_from_train": false
+    },
+    {
+      "domain": "UQ_4",
+      "rows": 30,
+      "unique_images": 30,
+      "boxes": 1039,
+      "no_box_images": 1,
+      "splits": [
+        "competition_val"
+      ],
+      "excluded_from_train": false
+    },
+    {
+      "domain": "UQ_5",
+      "rows": 30,
+      "unique_images": 30,
+      "boxes": 3680,
+      "no_box_images": 1,
+      "splits": [
+        "competition_val"
+      ],
+      "excluded_from_train": false
+    },
+    {
+      "domain": "UQ_6",
+      "rows": 30,
+      "unique_images": 30,
+      "boxes": 1147,
+      "no_box_images": 2,
+      "splits": [
+        "competition_val"
+      ],
+      "excluded_from_train": false
+    },
+    {
+      "domain": "UQ_7",
+      "rows": 17,
+      "unique_images": 17,
+      "boxes": 1335,
+      "no_box_images": 0,
+      "splits": [
+        "competition_test"
+      ],
+      "excluded_from_train": false
+    },
+    {
+      "domain": "UQ_8",
+      "rows": 41,
+      "unique_images": 41,
+      "boxes": 4835,
+      "no_box_images": 0,
+      "splits": [
+        "competition_test"
+      ],
+      "excluded_from_train": false
+    },
+    {
+      "domain": "UQ_9",
+      "rows": 33,
+      "unique_images": 33,
+      "boxes": 2886,
+      "no_box_images": 0,
+      "splits": [
+        "competition_test"
+      ],
+      "excluded_from_train": false
+    },
+    {
+      "domain": "Ukyoto_1",
+      "rows": 60,
+      "unique_images": 60,
+      "boxes": 2670,
+      "no_box_images": 2,
+      "splits": [
+        "competition_test"
+      ],
+      "excluded_from_train": false
+    },
+    {
+      "domain": "Usask_1",
+      "rows": 200,
+      "unique_images": 200,
+      "boxes": 5985,
+      "no_box_images": 0,
+      "splits": [
+        "competition_val"
+      ],
+      "excluded_from_train": false
+    },
+    {
+      "domain": "Utokyo_1",
+      "rows": 538,
+      "unique_images": 538,
+      "boxes": 14185,
+      "no_box_images": 0,
+      "splits": [
+        "competition_val"
+      ],
+      "excluded_from_train": false
+    },
+    {
+      "domain": "Utokyo_2",
+      "rows": 456,
+      "unique_images": 456,
+      "boxes": 13010,
+      "no_box_images": 0,
+      "splits": [
+        "competition_val"
+      ],
+      "excluded_from_train": false
+    },
+    {
+      "domain": "Utokyo_3",
+      "rows": 120,
+      "unique_images": 120,
+      "boxes": 3085,
+      "no_box_images": 6,
+      "splits": [
+        "competition_val"
+      ],
+      "excluded_from_train": false
+    }
+  ],
+  "ethz_domains_found": [
+    "ETHZ_1"
+  ],
+  "excluded_from_subset": [
+    "ETHZ_1"
+  ],
+  "subset_seed": 20261225,
+  "subset_image_count": 300,
+  "subset_bytes": 357218425
+}
