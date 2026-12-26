@@ -300,12 +300,12 @@ def run_load(conn, paths, run_id, local_manifest):
     }
 
 
-def main():
+def main(dbname=None):
     t0 = time.perf_counter()
     paths, _, checksum = verify_shards()
     local_manifest = load_local_manifest()
 
-    with connect() as conn:
+    with connect(dbname=dbname) as conn:
         run_id = conn.execute(
             "INSERT INTO ops.ingestion_run (source_id, job, status, checksum) "
             "VALUES (%s, 'load_images', 'running', %s) RETURNING run_id",

@@ -276,11 +276,11 @@ def run_load(conn, paths, run_id):
     }
 
 
-def main():
+def main(dbname=None):
     t0 = time.perf_counter()
     paths, _, checksum = verify_shards()
 
-    with connect() as conn:
+    with connect(dbname=dbname) as conn:
         run_id = conn.execute(
             "INSERT INTO ops.ingestion_run (source_id, job, status, checksum) "
             "VALUES (%s, 'load_traits', 'running', %s) RETURNING run_id",

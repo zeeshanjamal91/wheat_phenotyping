@@ -33,9 +33,10 @@ def read_env(path=".env"):
     return {k.strip(): v.strip() for k, v in pairs}
 
 
-def connect():
+def connect(dbname=None):
     env = read_env()
-    return psycopg.connect(host="127.0.0.1", port=5433, dbname=env["POSTGRES_DB"],
+    target_db = dbname or env["POSTGRES_DB"]
+    return psycopg.connect(host="127.0.0.1", port=5433, dbname=target_db,
                            user=env["POSTGRES_USER"], password=env["POSTGRES_PASSWORD"],
                            autocommit=True)
 
@@ -131,9 +132,9 @@ def load(conn, plots, rejected, run_id):
     return inserted
 
 
-def main():
+def main(dbname=None):
     paths, version, checksum = verify_shards()
-    with connect() as conn:
+    with connect(dbname=dbname) as conn:
         conn.execute(
             "INSERT INTO ops.source (source_id, name, version, license, uri) "
             "VALUES (%s, 'FIP 1.0 Hugging Face extract', %s, 'CC-BY-4.0', "
