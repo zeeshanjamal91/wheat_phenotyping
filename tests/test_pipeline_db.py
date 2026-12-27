@@ -14,10 +14,24 @@ import psycopg
 import pytest
 from psycopg import errors, sql
 
+from src.ingestion.load_nasa_power import CACHE_DIR as NASA_CACHE_DIR
 from src.ingestion.load_plots import DATA_DIR, connect
 from src.pipeline import run_pipeline
 
 pytestmark = pytest.mark.integration
+
+SEASON_WINDOWS = (
+    ("20150901", "20160831"),
+    ("20160901", "20170831"),
+    ("20170901", "20180831"),
+    ("20180901", "20190831"),
+    ("20200901", "20210831"),
+    ("20210901", "20220831"),
+)
+
+
+def _has_nasa_cache():
+    return all((NASA_CACHE_DIR / f"eschikon_{s}_{e}.json").is_file() for s, e in SEASON_WINDOWS)
 
 
 def _check_prereqs():
@@ -64,26 +78,32 @@ def _assert_rejected(conn, exc_type, query, params=None):
 
 
 def test_full_pipeline_idempotent_and_constraints(temp_db):
-    # 1. Build from empty database
-    run_pipeline(dbname=temp_db)
+    has_nasa = _has_nasa_cache()
+
+    # 1. Build from empty database (never call network: skip NASA if cache missing)
+    run_pipeline(dbname=temp_db, skip_nasa_power=not has_nasa)
+
+    expected_sources = 2 if has_nasa else 1
+    expected_weather = 28483 + (13146 if has_nasa else 0)
+    expected_runs_per_pass = 5 if has_nasa else 4
 
     with connect(dbname=temp_db) as conn:
         counts_1 = _table_counts(conn)
         assert counts_1 == {
-            "source": 1,
+            "source": expected_sources,
             "site": 1,
             "plot": 4058,
             "image": 151150,
             "trait": 389202,
-            "weather_daily": 28483,
+            "weather_daily": expected_weather,
         }
         assert conn.execute("SELECT count(*) FROM curated.trait WHERE right(trait_name, 5) = '_blue'").fetchone()[0] == 0
         assert conn.execute("SELECT count(*) FROM ops.quarantine").fetchone()[0] == 0
         assert conn.execute("SELECT count(*) FROM curated.weather_daily WHERE n_obs = 0 AND value IS NOT NULL").fetchone()[0] == 0
-        assert conn.execute("SELECT count(*) FROM curated.weather_daily WHERE is_complete AND n_obs <> 24").fetchone()[0] == 0
+        assert conn.execute("SELECT count(*) FROM curated.weather_daily WHERE source_id = 'hf_fip1' AND is_complete AND n_obs <> 24").fetchone()[0] == 0
 
     # 2. Second run must insert 0 rows across all curated & source tables
-    run_pipeline(dbname=temp_db)
+    run_pipeline(dbname=temp_db, skip_nasa_power=not has_nasa)
 
     with connect(dbname=temp_db) as conn:
         counts_2 = _table_counts(conn)
@@ -91,9 +111,9 @@ def test_full_pipeline_idempotent_and_constraints(temp_db):
         runs = conn.execute(
             "SELECT job, status, rows_inserted FROM ops.ingestion_run ORDER BY run_id"
         ).fetchall()
-        assert len(runs) == 8
+        assert len(runs) == 2 * expected_runs_per_pass
         assert all(status == "succeeded" for _, status, _ in runs)
-        assert all(ins == 0 for _, _, ins in runs[4:])  # second pass inserted 0 everywhere
+        assert all(ins == 0 for _, _, ins in runs[expected_runs_per_pass:])  # second pass inserted 0 everywhere
 
         # 3. Verify key constraints reject bad rows (each inside rolled-back tx)
         plot_id, source_id, plot_uid = conn.execute(
