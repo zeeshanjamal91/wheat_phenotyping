@@ -236,3 +236,9 @@ All metrics below are computed from complete `precipitation_sum` rows in `curate
 
 - **FIP hourly weather timestamp time zone**: remains `UNVERIFIED` in source metadata, though lag-0 correlation peaking across all 6 variables indicates no full-day shift relative to NASA POWER `LST`.
 - **Exact NASA POWER API terms-of-use webpage text**: not separately archived.
+
+## 9. Follow-ups (2026-12-28)
+
+- **Link test**: added [tests/test_doc_links.py](../tests/test_doc_links.py). It fails if `README.md` or any `docs/*.md` file contains a `file:` or VS Code link, an absolute path, or a relative link whose target does not exist. All current docs pass.
+- **Precipitation check**: Section 6 was recomputed from `curated.weather_daily`. The overall totals, all 6 season rows, all 72 month rows, and the `2016-12-29`..`2017-03-25` totals (`0.7 mm` FIP vs. `301.4 mm` NASA) match. The cause of the FIP zero run is still `UNVERIFIED`.
+- **Tests**: `63 passed, 1 deselected` offline; `1 passed, 63 deselected in 149.38s` integration.
