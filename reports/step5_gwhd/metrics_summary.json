@@ -1,0 +1,98 @@
+{
+  "smoke_test": false,
+  "test_split_used": "competition_test",
+  "ultralytics_version": "8.4.262",
+  "model_weights": "yolo26n.pt (v8.4.0, AGPL-3.0)",
+  "end2end_model": false,
+  "head_used": "one-to-many + external NMS (nms=None)",
+  "head_nms_arg": null,
+  "eval_iou": 0.7,
+  "eval_max_det": 300,
+  "seed": 20261225,
+  "imgsz": 1024,
+  "train_images": 2906,
+  "train_boxes": 113961,
+  "train_mean_count_baseline": 39.2158,
+  "val_images": 1476,
+  "test_images": 1380,
+  "clipped_boxes_total": 19,
+  "best_conf_by_val_mae": 0.25,
+  "val_conf_sweep": [
+    {
+      "conf": 0.1,
+      "val_count_mae": 14.8537
+    },
+    {
+      "conf": 0.15,
+      "val_count_mae": 7.836
+    },
+    {
+      "conf": 0.2,
+      "val_count_mae": 4.3692
+    },
+    {
+      "conf": 0.25,
+      "val_count_mae": 3.0129
+    },
+    {
+      "conf": 0.3,
+      "val_count_mae": 3.2046
+    },
+    {
+      "conf": 0.35,
+      "val_count_mae": 4.0556
+    },
+    {
+      "conf": 0.4,
+      "val_count_mae": 5.1809
+    },
+    {
+      "conf": 0.45,
+      "val_count_mae": 6.5257
+    },
+    {
+      "conf": 0.5,
+      "val_count_mae": 8.0149
+    },
+    {
+      "conf": 0.55,
+      "val_count_mae": 9.8191
+    },
+    {
+      "conf": 0.6,
+      "val_count_mae": 12.0772
+    },
+    {
+      "conf": 0.65,
+      "val_count_mae": 14.9343
+    }
+  ],
+  "val_baseline_count_mae": 14.5416,
+  "val_ultralytics": {
+    "precision": 0.9149,
+    "recall": 0.8408,
+    "mAP50": 0.8472,
+    "mAP50_95": 0.4784
+  },
+  "test_ultralytics": {
+    "precision": 0.7953,
+    "recall": 0.6368,
+    "mAP50": 0.6267,
+    "mAP50_95": 0.2692,
+    "count_mae": 8.7645,
+    "baseline_count_mae": 22.388
+  },
+  "test_overall_at_best_conf": {
+    "domain": "OVERALL",
+    "images": 1380,
+    "gt_heads": 67342,
+    "pred_heads": 60697,
+    "precision": 0.7266,
+    "recall": 0.6549,
+    "mAP50": 0.6057,
+    "mAP50_95": 0.2543,
+    "count_mae": 8.7645,
+    "baseline_count_mae": 22.388
+  },
+  "evaluated_at_utc": "2026-12-27T13:51:24.811942+00:00"
+}

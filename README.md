@@ -2,7 +2,7 @@
 
 Research prototype implementing the baseline in [docs/SRS.md](docs/SRS.md) (v1.1).
 Project code is licensed under **GNU AGPL-3.0** ([LICENSE](LICENSE)); dataset licenses are tracked separately in [docs/license_register.md](docs/license_register.md).
-**Current status**: Step 1 (audit) + Part A fixes + Step 2 (200-image FIP subset, GWHD Kaggle notebook, manifests, and offline `pytest` suite) complete. No database, ETL, models, API, or dashboard have been built yet.
+**Current status**: Steps 1–4 are complete (data audit, subsets and manifests, PostGIS schema and FIP loaders, NASA POWER weather). Step 5a is complete (YOLO26n head detector trained and evaluated on GWHD 2021). Step 5b (labelling 80 held-out FIP images and testing the detector on them) is pending. The canopy model, yield models, API, and dashboard have not been built yet.
 
 ## Documentation & Reports
 - [docs/SRS.md](docs/SRS.md) — updated Software Requirements Specification (v1.1)
@@ -16,6 +16,9 @@ Project code is licensed under **GNU AGPL-3.0** ([LICENSE](LICENSE)); dataset li
 - [manifests/audit_downloads.jsonl](manifests/audit_downloads.jsonl) — SHA-256 manifest for Step 1 downloads
 - [manifests/subsets_downloads.jsonl](manifests/subsets_downloads.jsonl) & [manifests/fip_subset_v1.csv](manifests/fip_subset_v1.csv) — Step 2 200-image FIP subset manifest
 - [manifests/gwhd_manifest.jsonl](manifests/gwhd_manifest.jsonl) & [manifests/gwhd_validation_report.json](manifests/gwhd_validation_report.json) — Step 2 300-image GWHD subset manifest & report
+- [docs/step2_report.md](docs/step2_report.md), [docs/step3_report.md](docs/step3_report.md), [docs/step4_report.md](docs/step4_report.md), [docs/step5_report.md](docs/step5_report.md) — progress reports for Steps 2–5
+- [docs/kaggle_yolo26n_runbook.md](docs/kaggle_yolo26n_runbook.md) — how to run the YOLO26n training notebook on Kaggle
+- [reports/step5_gwhd/](reports/step5_gwhd/) — Step 5a metrics, per-image test predictions, and training config (no weights)
 
 ## How to Run the Step 1 Audit
 
