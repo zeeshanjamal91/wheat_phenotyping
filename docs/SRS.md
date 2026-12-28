@@ -5,7 +5,7 @@ Version 1.1 | 25 December 2026 | Step 1-audited & approved implementation baseli
 > [!IMPORTANT]
 > **Approved Baseline Decisions (25 December 2026):**
 > - **Project code license**: **GNU AGPL-3.0** (see root [LICENSE](../LICENSE); dataset licenses tracked separately in [license_register.md](license_register.md)).
-> - **Head detector**: **Ultralytics YOLO26n** (exact package/weight release to be verified upon installation in Step 5 — currently `UNVERIFIED`).
+> - **Head detector**: **Ultralytics YOLO26n** (`ultralytics==8.4.262`, `yolo26n.pt` from `ultralytics/assets v8.4.0`, verified **AGPL-3.0**).
 > - **Yield target**: **`yield_adjusted_value`** (`t ha^{-1}`, 14% moisture basis; downscaled to `FPWW024` large-plot area). Do **not** use `yield_blue` as target or feature.
 > - **Prediction cutoffs**: Fixed calendar dates **`20 May`**, **`1 June`**, and **`15 June`** of the `harvest_year` (no `harvest_date` leakage at inference time).
 > - **Evaluation protocol**: **Leave-one-harvest-year-out (LOYO)** primary; **official Hugging Face splits** (`test_plot`, `test_genotype`, `test_environment`, `test_genotype_environment`) secondary.
@@ -112,7 +112,7 @@ Join FIP images and traits by documented plot identifier and dates. Join weather
 
 ## 6. ML requirements
 ### 6.1 Head detection
-Use **Ultralytics YOLO26n** (project licensed under **AGPL-3.0**; verify exact installed package version & checkpoint license in Step 5). Compare against a simple counting baseline. Report precision, recall, mAP50-95 and count MAE by source domain. Use official GWHD 2021 splits with **`ETHZ_1` removed from `train`**, **clip the `19` `CIMMYT_3` out-of-bounds boxes in converted labels only**, and **exclude the `3` duplicated cross-domain image filenames from training and evaluation**. Use the 300-image local GWHD subset for smoke tests only (full training on Kaggle). Evaluate transfer on independently annotated held-out FIP images (no `2018-06-06` images, no shared `plot_uid` with dev images); do not claim FIP accuracy from GWHD scores or FIP's YOLOv5 `spike_count_values`.
+Use **Ultralytics YOLO26n** (`ultralytics==8.4.262`, `yolo26n.pt` `v8.4.0`, project licensed under **AGPL-3.0**; explicitly state the `end2end` / `nms` head setting used and keep it identical across val, test, and later inference). Compare against a simple counting baseline (`train` mean heads/image computed after exclusions). Report precision, recall, mAP50, mAP50-95 and count MAE overall and by source domain (selecting confidence threshold on `val` by lowest count MAE only). Use official GWHD 2021 splits with **`ETHZ_1` removed from `train`**, **clip the `19` `CIMMYT_3` out-of-bounds boxes in converted labels only**, and **exclude the `3` duplicated cross-domain image filenames from training and evaluation**. Use the 300-image local GWHD subset for smoke tests only (full training on Kaggle). Evaluate transfer on independently annotated held-out FIP images (no `2018-06-06` images, no shared `plot_uid` with dev images); do not claim FIP accuracy from GWHD scores or FIP's YOLOv5 `spike_count_values`.
 
 ### 6.2 Canopy estimation
 Start with a color-threshold baseline, then train a segmentation model if masks are available. Evaluate IoU, Dice and canopy fraction MAE on held-out masks. Report fraction as percentage of image area; physical area requires calibration.

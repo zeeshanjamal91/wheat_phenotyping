@@ -8,7 +8,7 @@ Retrieved and verified on **2026-12-25** (UTC metadata timestamps recorded under
 | Component | Source / Choice | License | Status / Notes |
 |---|---|---|---|
 | **This repository (`wheat_phenotyping`)** | Root [LICENSE](../LICENSE) | **GNU AGPL-3.0** | Adopted 2026-12-25 (copyleft, including network/API service obligations under Section 13). Copy of verbatim official AGPL-3.0 text. |
-| **Chosen detector: Ultralytics YOLO26n** | `ultralytics/ultralytics` (`LICENSE`) | **AGPL-3.0** (repo verified) | Repo LICENSE verified verbatim GNU AGPL-3.0 (`manifests/remote_listings/license_ultralytics.txt`). Exact **`yolo26n` weight/release availability & package version: `UNVERIFIED`** until `ultralytics` is installed in Step 5. |
+| **Chosen detector: Ultralytics YOLO26n** | `ultralytics==8.4.262` (PyPI) & `yolo26n.pt` (`ultralytics/assets` `v8.4.0`, `5,544,453 B`) | **AGPL-3.0** / Ultralytics Enterprise | **Verified** (`2026-12-27`): PyPI JSON `license = AGPL-3.0`; `v8.4.0/yolo26n.pt` HTTP `200`; `ultralytics/ultralytics` `LICENSE` verbatim GNU AGPL-3.0. |
 
 > [!NOTE]
 > AGPL-3.0 applies to the **project code and Ultralytics dependency**, **not** to the upstream datasets below. Upstream datasets retain their own licenses and attribution requirements (especially **CC BY 4.0** for HF `mikeboss/FIP1` and GWHD 2021).
